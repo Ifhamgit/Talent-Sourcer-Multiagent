@@ -33,7 +33,7 @@ Report: [eval/reports/20261204-201713-live](../eval/reports/20261204-201713-live
   including the 18 cue-free ones the scorer misses, and falsely disputed **0/72** genuine.
 - **Agentic journeys** E1–E12 (clarify, adapt, scenarios, proposals, feedback, failure recovery, injection,
   duplicates, budget): **55/55** hard checks pass ([outputs/](../outputs/)).
-- **Tests:** 207, offline, one command. **Traceability:** 117/117 requirement IDs covered.
+- **Tests:** 209, offline, one command. **Traceability:** 117/117 requirement IDs covered.
 
 
 ---

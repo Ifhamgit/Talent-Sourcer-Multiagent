@@ -209,7 +209,7 @@ def parse_brief_rules(text: str) -> BriefSpec:
 # ---------------------------------------------------------------- clarifying questions (BRIEF-04)
 QUESTION_BANK = {
     "stack": ("Which role and tech stack are must-haves (languages, frameworks, cloud provider)?",
-              "Any backend stack; cloud experience required, any major provider."),
+              "No specific stack beyond what the brief states."),
     "location": ("Where should the candidate be based, and is remote acceptable?",
                  "Anywhere in India, remote acceptable."),
     "seniority": ("What seniority or minimum years of experience do you need?", "3+ years of experience."),

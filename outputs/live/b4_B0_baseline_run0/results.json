@@ -1,0 +1,167 @@
+{
+ "shortlist": [
+  {
+   "rank": 1,
+   "profile_id": "P214",
+   "name": "Harsh Hegde",
+   "verdicts": [
+    {
+     "req_id": "location",
+     "requirement": "Chennai",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P214:llm",
+       "source_path": "city",
+       "quote": "city: \"Chennai\"",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "years",
+     "requirement": "6+ years",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P214:llm",
+       "source_path": "years_experience",
+       "quote": "years_experience: 10",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "rust",
+     "requirement": "Rust",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P214:llm",
+       "source_path": "skills",
+       "quote": "skills: [\"Rust\", \"Linux\", \"DPDK\", \"Networking\"]",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "low_latency_trading",
+     "requirement": "low-latency trading or matching-engine systems",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P214:llm",
+       "source_path": "jobs[0].description",
+       "quote": "Built a matching engine in Rust handling 12M orders per second with microsecond latency. Owned the low-latency trading gateway and order book for equity derivatives.",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "kernel_bypass",
+     "requirement": "kernel-bypass networking (DPDK or similar)",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P214:llm",
+       "source_path": "jobs[0].description",
+       "quote": "Implemented kernel-bypass networking with DPDK, reaching line rate on 25GbE.",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    }
+   ],
+   "preference_hits": [],
+   "score": 1.0,
+   "confidence": 0.7,
+   "confidence_level": "medium",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "All must-have requirements are satisfied with clear evidence in the profile.",
+   "bucket": "qualified",
+   "feedback_adjustment": 0.0
+  }
+ ],
+ "also_qualified": [],
+ "provisional": [],
+ "excluded_count": 8,
+ "excluded_reasons": {
+  "kernel_bypass:llm_b0": 4,
+  "rust:llm_b0": 3,
+  "low_latency_trading:llm_b0": 2,
+  "location:llm_b0": 1
+ },
+ "excluded_ids": [
+  "P046",
+  "P063",
+  "P110",
+  "P111",
+  "P135",
+  "P174",
+  "P178",
+  "P210"
+ ],
+ "stop_reason": "baseline_single_pass",
+ "flags": [],
+ "unassessable": [],
+ "totals": {
+  "llm_calls": 11,
+  "tokens_in": 6720,
+  "tokens_out": 3631,
+  "cost_usd": 0.0019686,
+  "tool_calls": 10,
+  "llm_latency_ms": 10043.43,
+  "fallbacks": 0,
+  "strategy_changes": 0
+ },
+ "metrics": {
+  "ndcg5": 0.5874,
+  "violations_total": 0,
+  "verdict_agreement": 1.0,
+  "exact_quote_rate": 0.5,
+  "supported_quote_rate": 1.0,
+  "tokens": 10351,
+  "llm_calls": 11,
+  "latency_s": 64.749
+ }
+}

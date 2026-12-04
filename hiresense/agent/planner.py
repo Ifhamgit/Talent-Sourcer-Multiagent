@@ -215,6 +215,11 @@ class LLMPlanner:
                 if self.tracer:
                     self.tracer.event("fallback", "plan", chooser="fallback", error=e.kind, reason="planner LLM failed")
                 break
+            except Exception as e:  # noqa: BLE001 - never let an unexpected client error crash a run
+                if self.tracer:
+                    self.tracer.event("fallback", "plan", chooser="fallback", error=type(e).__name__,
+                                      reason="unexpected planner error; policy decides")
+                break
             if out.action in allowed:
                 args = {"reason": out.stop_reason} if out.action == "stop" else {}
                 return Decision(out.action, args, out.reason[:200], "llm")

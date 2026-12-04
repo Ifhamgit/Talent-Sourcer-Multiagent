@@ -25,7 +25,7 @@ Live on the Groq free tier (gpt-oss-120b / gpt-oss-20b), 5 briefs × 2 runs per 
 | B1: adaptive agent + evidence scorer | **0.804** | **0** | **0.986** | **1.00** | **3,009 (−82%)** | **6.1 s** |
 
 Offline (deterministic, n=3): B1 nDCG 0.986 vs B0-keyword 0.577. On held-out labels the evidence scorer reaches
-macro-F1 1.00 against keyword matching's 0.61. All 12 agentic journeys pass (55/55 checks). There are 207 tests. Three
+macro-F1 1.00 against keyword matching's 0.61. All 12 agentic journeys pass (55/55 checks). There are 209 tests. Three
 live B1 runs were affected by two issues that are now fixed and covered by regression tests, but not yet re-measured
 live because the daily quota ran out. See [docs/ENGINEERING_NOTE.md](docs/ENGINEERING_NOTE.md).
 
@@ -37,7 +37,7 @@ Requires Python 3.11+.
 python -m venv .venv
 .venv\Scripts\activate            # Windows   (macOS/Linux: source .venv/bin/activate)
 pip install -e ".[dev]"
-python -m pytest                   # 207 tests, offline, deterministic (about 3-4 minutes)
+python -m pytest                   # 209 tests, offline, deterministic (about 3-4 minutes)
 ```
 
 Everything runs **offline by default**. With no API key, the LLM-dependent steps use deterministic fallbacks: a rule
@@ -81,6 +81,22 @@ Endpoints:
 
 All mutating calls accept an `Idempotency-Key` header.
 
+## Run your own (unseen) inputs
+
+Put a `profiles.json` and a `briefs.json` in the same format into a folder, then:
+
+```bash
+python -m hiresense.run_briefs --data-dir path/to/folder [--approve-proposals]
+```
+
+It first reports whether the LLM is reachable (live) or that it's running offline. A bad key or model name is shown
+up front, not silently replaced by fallbacks. It then runs every brief through the HTTP API with a scripted
+recruiter: vague briefs are skipped to stated defaults, which are listed as assumptions, and agent requirement-change
+proposals are rejected unless you pass `--approve-proposals`. It prints each shortlist with confidence, provisional
+candidates with their unknown must-haves, and token use. `run.json`, `results.json` and `trace.jsonl` are written per
+brief. Nothing is approved or saved. For interactive use (answer questions, give feedback, approve), start the API.
+To serve your corpus from the API itself, set `HIRESENSE_DATA_DIR=path/to/folder`.
+
 ## Live mode (your own key)
 
 ```bash
@@ -101,7 +117,7 @@ hiresense/   agent/{brief,planner,loop,judge}.py  evidence/{units,features,score
 data/        profiles.json (250)  briefs.json (5)  brief_meta.json  messy_manifest.json  silver_truth.json
 eval/        labels/ (rubric, 150 gold labels, 20/10 split)  run_eval.py  scenarios.py  scorer_eval.py  reports/
 models/      evidence_scorer_{onnx,hash}.json   (plain JSON weights, no pickle)
-outputs/     E1..E12 journeys: run view, results, trace.jsonl
+outputs/     live/ (real gpt-oss runs, all 5 briefs) + E1..E12 journeys; see outputs/README.md
 tools/       gen_data.py (seeded generator)  select_label_pool.py  label_view.py
 clients/     mcp_client_demo.py (independent MCP client)
 ```

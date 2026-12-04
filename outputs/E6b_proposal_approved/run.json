@@ -1,5 +1,5 @@
 {
- "run_id": "run_2bb67945ee81",
+ "run_id": "run_c919866d23b5",
  "state": "awaiting_approval",
  "version": 3,
  "variant": "improved",
@@ -247,16 +247,16 @@
   {
    "target": "proposal",
    "approver": "hm",
-   "at": 1796391939.8605132,
+   "at": 1796398433.9777367,
    "shortlist_version": 1,
    "spec_version": 2,
-   "proposal_id": "prop_6028eaa4",
+   "proposal_id": "prop_4879f77a",
    "decision": "approved"
   }
  ],
  "proposals": [
   {
-   "proposal_id": "prop_6028eaa4",
+   "proposal_id": "prop_4879f77a",
    "req_id": "rust",
    "change": {
     "type": "add_adjacent_terms",
@@ -274,10 +274,10 @@
    "spec_version": 1,
    "decision": "approved",
    "approver": "hm",
-   "at": 1796391939.8605132
+   "at": 1796398433.9777367
   }
  ],
  "error": null,
- "created_at": 1796391939.7806833,
- "updated_at": 1796391939.8765347
+ "created_at": 1796398433.8879356,
+ "updated_at": 1796398433.9985268
 }

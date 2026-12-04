@@ -44,6 +44,10 @@ class TransportError(Exception):
     pass
 
 
+class TransportFatal(Exception):
+    """Not worth retrying: bad key (401/403), unknown model (404), other 4xx. Fails fast to the fallback path."""
+
+
 # ---------------------------------------------------------------- transports
 class OpenAITransport:
     def __init__(self, base_url: str, api_key: str, timeout: float):
@@ -77,6 +81,8 @@ class OpenAITransport:
             if failed:
                 return {"text": failed, "usage": {"prompt_tokens": 0, "completion_tokens": 0}}
             raise TransportError(str(e)) from e
+        except openai.APIStatusError as e:  # 401/403/404/422...: misconfiguration, not transient
+            raise TransportFatal(f"{e.status_code}: {str(e)[:160]}") from e
         msg = r.choices[0].message
         u = r.usage
         return {"text": msg.content or "", "usage": {"prompt_tokens": getattr(u, "prompt_tokens", 0) or 0,
@@ -219,6 +225,10 @@ class LLMClient:
                     raise LLMError("transport", "rate limited") from e
                 self.sleep(wait)
                 continue
+            except TransportFatal as e:
+                self.tracer.event("error", f"{task}:fatal", error=str(e)[:200],
+                                  reason="provider rejected the request (check key/model/base URL); using fallback")
+                raise LLMError("transport", str(e)[:200]) from e
             except (TransportTimeout, TransportError) as e:
                 attempts += 1
                 self.tracer.event("error", f"{task}:transport", error=type(e).__name__, reason=f"attempt {attempts}")

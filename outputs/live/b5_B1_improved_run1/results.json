@@ -1,0 +1,1438 @@
+{
+ "shortlist": [
+  {
+   "rank": 1,
+   "profile_id": "P082",
+   "name": "Aishwarya Varghese",
+   "verdicts": [
+    {
+     "req_id": "location",
+     "requirement": "Bengaluru or remote within India",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P082:city",
+       "source_path": "city",
+       "quote": "Bengaluru",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "4+ years of experience",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P082:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2019-06",
+       "company": "Shipfast Logistics",
+       "start": "2019-06",
+       "end": null,
+       "score": null
+      },
+      {
+       "unit_id": "P082:jobs[1].start",
+       "source_path": "jobs[1].start",
+       "quote": "2018-06",
+       "company": "Kartique",
+       "start": "2018-06",
+       "end": "2019-05",
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "8.6 years from job history; claims 9",
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "kubernetes",
+     "requirement": "built and operated Kubernetes-based infrastructure",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P082:8",
+       "source_path": "jobs[0].description",
+       "quote": "Built and operated multi-cluster Kubernetes (EKS) infrastructure running 2+ services in production.",
+       "company": "Shipfast Logistics",
+       "start": "2019-06",
+       "end": null,
+       "score": 0.999
+      }
+     ],
+     "confidence": 0.999,
+     "strength": 1.0,
+     "note": "91 months across 1 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "python",
+     "requirement": "strong in Python",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P082:9",
+       "source_path": "jobs[0].description",
+       "quote": "Built Python tooling for deployment automation, capacity planning and incident response.",
+       "company": "Shipfast Logistics",
+       "start": "2019-06",
+       "end": null,
+       "score": 0.996
+      }
+     ],
+     "confidence": 0.996,
+     "strength": 1.0,
+     "note": "91 months across 1 job(s)",
+     "decided_by": "scorer"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "kubeflow",
+     "text": "experience with ML tooling such as Kubeflow, MLflow or feature stores",
+     "weight": 1.0,
+     "hit": false,
+     "why": ""
+    }
+   ],
+   "score": 0.7,
+   "confidence": 0.974,
+   "confidence_level": "high",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "4/4 must-haves met; built and operated Kubernetes-based infrastructure: “Built and operated multi-cluster Kubernetes (EKS) infrastructure running 2+ services in production.” (Shipfast Logistics, 2019-06–now); strong in Python: “Built Python tooling for deployment automation, capacity planning and incident response.” (Shipfast Logistics, 2019-06–now)",
+   "bucket": "qualified",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "rank": 2,
+   "profile_id": "P133",
+   "name": "Pooja Müller",
+   "verdicts": [
+    {
+     "req_id": "location",
+     "requirement": "Bengaluru or remote within India",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P133:city",
+       "source_path": "city",
+       "quote": "Remote",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "4+ years of experience",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P133:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2022-12",
+       "company": "Ridewell",
+       "start": "2022-12",
+       "end": null,
+       "score": null
+      },
+      {
+       "unit_id": "P133:jobs[1].start",
+       "source_path": "jobs[1].start",
+       "quote": "2020-04",
+       "company": "Mobilico",
+       "start": "2020-04",
+       "end": "2022-11",
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "6.8 years from job history; claims 7",
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "kubernetes",
+     "requirement": "built and operated Kubernetes-based infrastructure",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P133:9",
+       "source_path": "jobs[0].description",
+       "quote": "Built and operated multi-cluster Kubernetes (EKS) infrastructure running 2+ services in production.",
+       "company": "Ridewell",
+       "start": "2022-12",
+       "end": null,
+       "score": 0.999
+      },
+      {
+       "unit_id": "P133:10",
+       "source_path": "jobs[0].description",
+       "quote": "Wrote Python operators and controllers that automate Kubernetes operations.",
+       "company": "Ridewell",
+       "start": "2022-12",
+       "end": null,
+       "score": 0.994
+      }
+     ],
+     "confidence": 0.999,
+     "strength": 0.976,
+     "note": "49 months across 1 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "python",
+     "requirement": "strong in Python",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P133:10",
+       "source_path": "jobs[0].description",
+       "quote": "Wrote Python operators and controllers that automate Kubernetes operations.",
+       "company": "Ridewell",
+       "start": "2022-12",
+       "end": null,
+       "score": 0.989
+      }
+     ],
+     "confidence": 0.989,
+     "strength": 0.917,
+     "note": "49 months across 1 job(s)",
+     "decided_by": "scorer"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "kubeflow",
+     "text": "experience with ML tooling such as Kubeflow, MLflow or feature stores",
+     "weight": 1.0,
+     "hit": false,
+     "why": ""
+    }
+   ],
+   "score": 0.6813,
+   "confidence": 0.972,
+   "confidence_level": "high",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "4/4 must-haves met; built and operated Kubernetes-based infrastructure: “Built and operated multi-cluster Kubernetes (EKS) infrastructure running 2+ services in production.” (Ridewell, 2022-12–now); strong in Python: “Wrote Python operators and controllers that automate Kubernetes operations.” (Ridewell, 2022-12–now)",
+   "bucket": "qualified",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "rank": 3,
+   "profile_id": "P138",
+   "name": "Deepak Kaur",
+   "verdicts": [
+    {
+     "req_id": "location",
+     "requirement": "Bengaluru or remote within India",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P138:city",
+       "source_path": "city",
+       "quote": "Remote (India)",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "4+ years of experience",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P138:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2024-07",
+       "company": "Healthora",
+       "start": "2024-07",
+       "end": null,
+       "score": null
+      },
+      {
+       "unit_id": "P138:jobs[1].start",
+       "source_path": "jobs[1].start",
+       "quote": "2019-03",
+       "company": "Cloudnook",
+       "start": "2019-03",
+       "end": "2024-06",
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "7.8 years from job history; claims 8",
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "kubernetes",
+     "requirement": "built and operated Kubernetes-based infrastructure",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P138:8",
+       "source_path": "jobs[0].description",
+       "quote": "Designed the Kubernetes platform: Helm charts, autoscaling, and cluster upgrades with zero downtime.",
+       "company": "Healthora",
+       "start": "2024-07",
+       "end": null,
+       "score": 0.997
+      },
+      {
+       "unit_id": "P138:9",
+       "source_path": "jobs[0].description",
+       "quote": "Wrote Python operators and controllers that automate Kubernetes operations.",
+       "company": "Healthora",
+       "start": "2024-07",
+       "end": null,
+       "score": 0.994
+      }
+     ],
+     "confidence": 0.997,
+     "strength": 0.848,
+     "note": "30 months across 1 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "python",
+     "requirement": "strong in Python",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P138:9",
+       "source_path": "jobs[0].description",
+       "quote": "Wrote Python operators and controllers that automate Kubernetes operations.",
+       "company": "Healthora",
+       "start": "2024-07",
+       "end": null,
+       "score": 0.988
+      }
+     ],
+     "confidence": 0.988,
+     "strength": 0.79,
+     "note": "30 months across 1 job(s)",
+     "decided_by": "scorer"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "kubeflow",
+     "text": "experience with ML tooling such as Kubeflow, MLflow or feature stores",
+     "weight": 1.0,
+     "hit": false,
+     "why": ""
+    }
+   ],
+   "score": 0.6366,
+   "confidence": 0.971,
+   "confidence_level": "high",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "4/4 must-haves met; built and operated Kubernetes-based infrastructure: “Designed the Kubernetes platform: Helm charts, autoscaling, and cluster upgrades with zero downtime.” (Healthora, 2024-07–now); strong in Python: “Wrote Python operators and controllers that automate Kubernetes operations.” (Healthora, 2024-07–now)",
+   "bucket": "qualified",
+   "feedback_adjustment": 0.0
+  }
+ ],
+ "also_qualified": [],
+ "provisional": [
+  {
+   "profile_id": "P181",
+   "name": "Aditya Reddy",
+   "verdicts": [
+    {
+     "req_id": "location",
+     "requirement": "Bengaluru or remote within India",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P181:city",
+       "source_path": "city",
+       "quote": "Hyderabad",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "4+ years of experience",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P181:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2025-04",
+       "company": "Trailmint",
+       "start": "2025-04",
+       "end": null,
+       "score": null
+      },
+      {
+       "unit_id": "P181:jobs[1].start",
+       "source_path": "jobs[1].start",
+       "quote": "2021-08",
+       "company": "Streamora",
+       "start": "2021-08",
+       "end": "2025-03",
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "5.4 years from job history; claims 5",
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "kubernetes",
+     "requirement": "built and operated Kubernetes-based infrastructure",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P181:9",
+       "source_path": "jobs[0].description",
+       "quote": "Designed the Kubernetes platform: Helm charts, autoscaling, and cluster upgrades with zero downtime.",
+       "company": "Trailmint",
+       "start": "2025-04",
+       "end": null,
+       "score": 0.997
+      },
+      {
+       "unit_id": "P181:10",
+       "source_path": "jobs[0].description",
+       "quote": "Wrote Python operators and controllers that automate Kubernetes operations.",
+       "company": "Trailmint",
+       "start": "2025-04",
+       "end": null,
+       "score": 0.993
+      }
+     ],
+     "confidence": 0.997,
+     "strength": 0.788,
+     "note": "21 months across 1 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "python",
+     "requirement": "strong in Python",
+     "status": "unknown",
+     "reason_code": "shallow",
+     "evidence": [
+      {
+       "unit_id": "P181:10",
+       "source_path": "jobs[0].description",
+       "quote": "Wrote Python operators and controllers that automate Kubernetes operations.",
+       "company": "Trailmint",
+       "start": "2025-04",
+       "end": null,
+       "score": 0.987
+      }
+     ],
+     "confidence": 0.5,
+     "strength": 0.43818993432722075,
+     "note": "21 months of evidence, no depth signal",
+     "decided_by": "scorer"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "kubeflow",
+     "text": "experience with ML tooling such as Kubeflow, MLflow or feature stores",
+     "weight": 1.0,
+     "hit": true,
+     "why": "Set up MLflow tracking and a Kubeflow pipelines deployment for the data science team."
+    }
+   ],
+   "score": 0.8646,
+   "confidence": 0.849,
+   "confidence_level": "high",
+   "uncertainty": [
+    "strong in Python: unknown (shallow)"
+   ],
+   "flags": [],
+   "rationale": "3/4 must-haves met; built and operated Kubernetes-based infrastructure: “Designed the Kubernetes platform: Helm charts, autoscaling, and cluster upgrades with zero downtime.” (Trailmint, 2025-04–now); preferences: kubeflow; needs confirmation: strong in Python",
+   "bucket": "provisional",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "profile_id": "P191",
+   "name": "Kavya Thomas",
+   "verdicts": [
+    {
+     "req_id": "location",
+     "requirement": "Bengaluru or remote within India",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P191:city",
+       "source_path": "city",
+       "quote": "Pune",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "4+ years of experience",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P191:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2025-05",
+       "company": "Travelique",
+       "start": "2025-05",
+       "end": null,
+       "score": null
+      },
+      {
+       "unit_id": "P191:jobs[1].start",
+       "source_path": "jobs[1].start",
+       "quote": "2021-11",
+       "company": "Ledgerwise",
+       "start": "2021-11",
+       "end": "2025-04",
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "5.2 years from job history; claims 5",
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "kubernetes",
+     "requirement": "built and operated Kubernetes-based infrastructure",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P191:8",
+       "source_path": "jobs[0].description",
+       "quote": "Designed the Kubernetes platform: Helm charts, autoscaling, and cluster upgrades with zero downtime.",
+       "company": "Travelique",
+       "start": "2025-05",
+       "end": null,
+       "score": 0.997
+      },
+      {
+       "unit_id": "P191:9",
+       "source_path": "jobs[0].description",
+       "quote": "Wrote Python operators and controllers that automate Kubernetes operations.",
+       "company": "Travelique",
+       "start": "2025-05",
+       "end": null,
+       "score": 0.993
+      }
+     ],
+     "confidence": 0.997,
+     "strength": 0.781,
+     "note": "20 months across 1 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "python",
+     "requirement": "strong in Python",
+     "status": "unknown",
+     "reason_code": "shallow",
+     "evidence": [
+      {
+       "unit_id": "P191:9",
+       "source_path": "jobs[0].description",
+       "quote": "Wrote Python operators and controllers that automate Kubernetes operations.",
+       "company": "Travelique",
+       "start": "2025-05",
+       "end": null,
+       "score": 0.987
+      }
+     ],
+     "confidence": 0.5,
+     "strength": 0.43420150032631705,
+     "note": "20 months of evidence, no depth signal",
+     "decided_by": "scorer"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "kubeflow",
+     "text": "experience with ML tooling such as Kubeflow, MLflow or feature stores",
+     "weight": 1.0,
+     "hit": false,
+     "why": ""
+    }
+   ],
+   "score": 0.5627,
+   "confidence": 0.849,
+   "confidence_level": "high",
+   "uncertainty": [
+    "strong in Python: unknown (shallow)"
+   ],
+   "flags": [],
+   "rationale": "3/4 must-haves met; built and operated Kubernetes-based infrastructure: “Designed the Kubernetes platform: Helm charts, autoscaling, and cluster upgrades with zero downtime.” (Travelique, 2025-05–now); needs confirmation: strong in Python",
+   "bucket": "provisional",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "profile_id": "P228",
+   "name": "Abhishek Nair",
+   "verdicts": [
+    {
+     "req_id": "location",
+     "requirement": "Bengaluru or remote within India",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P228:city",
+       "source_path": "city",
+       "quote": "Chennai",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "4+ years of experience",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P228:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2026-01",
+       "company": "Adbloom",
+       "start": "2026-01",
+       "end": null,
+       "score": null
+      },
+      {
+       "unit_id": "P228:jobs[1].start",
+       "source_path": "jobs[1].start",
+       "quote": "2022-04",
+       "company": "Foodlane",
+       "start": "2022-04",
+       "end": "2025-12",
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "4.8 years from job history; claims 5",
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "kubernetes",
+     "requirement": "built and operated Kubernetes-based infrastructure",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P228:8",
+       "source_path": "jobs[0].description",
+       "quote": "Designed the Kubernetes platform: Helm charts, autoscaling, and cluster upgrades with zero downtime.",
+       "company": "Adbloom",
+       "start": "2026-01",
+       "end": null,
+       "score": 0.997
+      },
+      {
+       "unit_id": "P228:9",
+       "source_path": "jobs[0].description",
+       "quote": "Wrote Python operators and controllers that automate Kubernetes operations.",
+       "company": "Adbloom",
+       "start": "2026-01",
+       "end": null,
+       "score": 0.993
+      }
+     ],
+     "confidence": 0.997,
+     "strength": 0.728,
+     "note": "12 months across 1 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "python",
+     "requirement": "strong in Python",
+     "status": "unknown",
+     "reason_code": "shallow",
+     "evidence": [
+      {
+       "unit_id": "P228:9",
+       "source_path": "jobs[0].description",
+       "quote": "Wrote Python operators and controllers that automate Kubernetes operations.",
+       "company": "Adbloom",
+       "start": "2026-01",
+       "end": null,
+       "score": 0.986
+      }
+     ],
+     "confidence": 0.5,
+     "strength": 0.40231105553796753,
+     "note": "12 months of evidence, no depth signal",
+     "decided_by": "scorer"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "kubeflow",
+     "text": "experience with ML tooling such as Kubeflow, MLflow or feature stores",
+     "weight": 1.0,
+     "hit": false,
+     "why": ""
+    }
+   ],
+   "score": 0.5478,
+   "confidence": 0.849,
+   "confidence_level": "high",
+   "uncertainty": [
+    "strong in Python: unknown (shallow)"
+   ],
+   "flags": [],
+   "rationale": "3/4 must-haves met; built and operated Kubernetes-based infrastructure: “Designed the Kubernetes platform: Helm charts, autoscaling, and cluster upgrades with zero downtime.” (Adbloom, 2026-01–now); needs confirmation: strong in Python",
+   "bucket": "provisional",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "profile_id": "P041",
+   "name": "Suresh Hegde",
+   "verdicts": [
+    {
+     "req_id": "location",
+     "requirement": "Bengaluru or remote within India",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P041:city",
+       "source_path": "city",
+       "quote": "Kochi",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "4+ years of experience",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P041:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2026-03",
+       "company": "Learnova",
+       "start": "2026-03",
+       "end": null,
+       "score": null
+      },
+      {
+       "unit_id": "P041:jobs[1].start",
+       "source_path": "jobs[1].start",
+       "quote": "2018-12",
+       "company": "Medibridge",
+       "start": "2018-12",
+       "end": "2026-02",
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "8.1 years from job history; claims 8",
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "kubernetes",
+     "requirement": "built and operated Kubernetes-based infrastructure",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P041:8",
+       "source_path": "jobs[0].description",
+       "quote": "Built and operated multi-cluster Kubernetes (EKS) infrastructure running 3+ services in production.",
+       "company": "Learnova",
+       "start": "2026-03",
+       "end": null,
+       "score": 0.999
+      },
+      {
+       "unit_id": "P041:9",
+       "source_path": "jobs[0].description",
+       "quote": "Wrote Python operators and controllers that automate Kubernetes operations.",
+       "company": "Learnova",
+       "start": "2026-03",
+       "end": null,
+       "score": 0.993
+      }
+     ],
+     "confidence": 0.999,
+     "strength": 0.716,
+     "note": "10 months across 1 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "python",
+     "requirement": "strong in Python",
+     "status": "unknown",
+     "reason_code": "shallow",
+     "evidence": [
+      {
+       "unit_id": "P041:9",
+       "source_path": "jobs[0].description",
+       "quote": "Wrote Python operators and controllers that automate Kubernetes operations.",
+       "company": "Learnova",
+       "start": "2026-03",
+       "end": null,
+       "score": 0.986
+      }
+     ],
+     "confidence": 0.5,
+     "strength": 0.3943433976127567,
+     "note": "10 months of evidence, no depth signal",
+     "decided_by": "scorer"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "kubeflow",
+     "text": "experience with ML tooling such as Kubeflow, MLflow or feature stores",
+     "weight": 1.0,
+     "hit": false,
+     "why": ""
+    }
+   ],
+   "score": 0.5443,
+   "confidence": 0.85,
+   "confidence_level": "high",
+   "uncertainty": [
+    "strong in Python: unknown (shallow)"
+   ],
+   "flags": [],
+   "rationale": "3/4 must-haves met; built and operated Kubernetes-based infrastructure: “Built and operated multi-cluster Kubernetes (EKS) infrastructure running 3+ services in production.” (Learnova, 2026-03–now); needs confirmation: strong in Python",
+   "bucket": "provisional",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "profile_id": "P085",
+   "name": "Isha Khan",
+   "verdicts": [
+    {
+     "req_id": "location",
+     "requirement": "Bengaluru or remote within India",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P085:city",
+       "source_path": "city",
+       "quote": "Pune",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "4+ years of experience",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P085:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2024-04",
+       "company": "Hyperloop Labs (Series A startup)",
+       "start": "2024-04",
+       "end": null,
+       "score": null
+      },
+      {
+       "unit_id": "P085:jobs[1].start",
+       "source_path": "jobs[1].start",
+       "quote": "2023-06",
+       "company": "Travelique",
+       "start": "2023-06",
+       "end": "2024-03",
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "3.6 years from job history; claims 4 (borderline, within tolerance)",
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "kubernetes",
+     "requirement": "built and operated Kubernetes-based infrastructure",
+     "status": "unknown",
+     "reason_code": "llm_disputed",
+     "evidence": [
+      {
+       "unit_id": "P085:9",
+       "source_path": "jobs[0].description",
+       "quote": "Designed GCP infrastructure (GKE, Cloud Run, BigQuery) for search.",
+       "company": "Hyperloop Labs (Series A startup)",
+       "start": "2024-04",
+       "end": null,
+       "score": 0.995
+      }
+     ],
+     "confidence": 0.995,
+     "strength": 0.0,
+     "note": "LLM verifier: quote does not show hands-on work",
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "python",
+     "requirement": "strong in Python",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P085:8",
+       "source_path": "jobs[0].description",
+       "quote": "Built Python services and data APIs for user onboarding, owning them in production.",
+       "company": "Hyperloop Labs (Series A startup)",
+       "start": "2024-04",
+       "end": null,
+       "score": 0.996
+      },
+      {
+       "unit_id": "P085:12",
+       "source_path": "jobs[1].description",
+       "quote": "Wrote Python scripts and services for inventory.",
+       "company": "Travelique",
+       "start": "2023-06",
+       "end": "2024-03",
+       "score": 0.99
+      }
+     ],
+     "confidence": 0.996,
+     "strength": 0.934,
+     "note": "43 months across 2 job(s)",
+     "decided_by": "scorer"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "kubeflow",
+     "text": "experience with ML tooling such as Kubeflow, MLflow or feature stores",
+     "weight": 1.0,
+     "hit": false,
+     "why": ""
+    }
+   ],
+   "score": 0.5134,
+   "confidence": 0.973,
+   "confidence_level": "high",
+   "uncertainty": [
+    "4+ years of experience: 3.6 years from job history; claims 4 (borderline, within tolerance)",
+    "built and operated Kubernetes-based infrastructure: unknown (llm disputed)"
+   ],
+   "flags": [],
+   "rationale": "3/4 must-haves met; strong in Python: “Built Python services and data APIs for user onboarding, owning them in production.” (Hyperloop Labs (Series A startup), 2024-04–now); needs confirmation: built and operated Kubernetes-based infrastructure",
+   "bucket": "provisional",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "profile_id": "P078",
+   "name": "Nandini Ghosh",
+   "verdicts": [
+    {
+     "req_id": "location",
+     "requirement": "Bengaluru or remote within India",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P078:city",
+       "source_path": "city",
+       "quote": "Bengaluru",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "4+ years of experience",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P078:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2023-11",
+       "company": "Fintrixa",
+       "start": "2023-11",
+       "end": null,
+       "score": null
+      },
+      {
+       "unit_id": "P078:jobs[1].start",
+       "source_path": "jobs[1].start",
+       "quote": "2021-12",
+       "company": "Kartique",
+       "start": "2021-12",
+       "end": "2023-10",
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "5.1 years from job history; claims 5",
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "kubernetes",
+     "requirement": "built and operated Kubernetes-based infrastructure",
+     "status": "unknown",
+     "reason_code": "llm_disputed",
+     "evidence": [
+      {
+       "unit_id": "P078:9",
+       "source_path": "jobs[0].description",
+       "quote": "Designed the Kubernetes platform: Helm charts, autoscaling, and cluster upgrades with zero downtime.",
+       "company": "Fintrixa",
+       "start": "2023-11",
+       "end": null,
+       "score": 0.997
+      }
+     ],
+     "confidence": 0.997,
+     "strength": 0.0,
+     "note": "LLM verifier: quote does not show hands-on work",
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "python",
+     "requirement": "strong in Python",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P078:10",
+       "source_path": "jobs[0].description",
+       "quote": "Built Python tooling for deployment automation, capacity planning and incident response.",
+       "company": "Fintrixa",
+       "start": "2023-11",
+       "end": null,
+       "score": 0.996
+      }
+     ],
+     "confidence": 0.996,
+     "strength": 0.9,
+     "note": "38 months across 1 job(s)",
+     "decided_by": "scorer"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "kubeflow",
+     "text": "experience with ML tooling such as Kubeflow, MLflow or feature stores",
+     "weight": 1.0,
+     "hit": false,
+     "why": ""
+    }
+   ],
+   "score": 0.5075,
+   "confidence": 0.973,
+   "confidence_level": "high",
+   "uncertainty": [
+    "built and operated Kubernetes-based infrastructure: unknown (llm disputed)"
+   ],
+   "flags": [],
+   "rationale": "3/4 must-haves met; strong in Python: “Built Python tooling for deployment automation, capacity planning and incident response.” (Fintrixa, 2023-11–now); needs confirmation: built and operated Kubernetes-based infrastructure",
+   "bucket": "provisional",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "profile_id": "P013",
+   "name": "Riya Gupta",
+   "verdicts": [
+    {
+     "req_id": "location",
+     "requirement": "Bengaluru or remote within India",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P013:city",
+       "source_path": "city",
+       "quote": "Pune",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "4+ years of experience",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P013:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2025-04",
+       "company": "Zapwise (seed-stage startup)",
+       "start": "2025-04",
+       "end": null,
+       "score": null
+      },
+      {
+       "unit_id": "P013:jobs[1].start",
+       "source_path": "jobs[1].start",
+       "quote": "2021-06",
+       "company": "Bankly",
+       "start": "2021-06",
+       "end": "2025-03",
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "5.6 years from job history; claims 6",
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "kubernetes",
+     "requirement": "built and operated Kubernetes-based infrastructure",
+     "status": "unknown",
+     "reason_code": "llm_disputed",
+     "evidence": [
+      {
+       "unit_id": "P013:9",
+       "source_path": "jobs[0].description",
+       "quote": "Designed GCP infrastructure (GKE, Cloud Run, BigQuery) for pricing.",
+       "company": "Zapwise (seed-stage startup)",
+       "start": "2025-04",
+       "end": null,
+       "score": 0.992
+      }
+     ],
+     "confidence": 0.992,
+     "strength": 0.0,
+     "note": "LLM verifier: quote does not show hands-on work",
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "python",
+     "requirement": "strong in Python",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P013:12",
+       "source_path": "jobs[1].description",
+       "quote": "Wrote Python scripts and services for checkout.",
+       "company": "Bankly",
+       "start": "2021-06",
+       "end": "2025-03",
+       "score": 0.993
+      },
+      {
+       "unit_id": "P013:8",
+       "source_path": "jobs[0].description",
+       "quote": "Designed Python automation and backend services used by 20 internal teams.",
+       "company": "Zapwise (seed-stage startup)",
+       "start": "2025-04",
+       "end": null,
+       "score": 0.992
+      }
+     ],
+     "confidence": 0.993,
+     "strength": 0.894,
+     "note": "67 months across 2 job(s)",
+     "decided_by": "scorer"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "kubeflow",
+     "text": "experience with ML tooling such as Kubeflow, MLflow or feature stores",
+     "weight": 1.0,
+     "hit": false,
+     "why": ""
+    }
+   ],
+   "score": 0.5064,
+   "confidence": 0.971,
+   "confidence_level": "high",
+   "uncertainty": [
+    "built and operated Kubernetes-based infrastructure: unknown (llm disputed)"
+   ],
+   "flags": [],
+   "rationale": "3/4 must-haves met; strong in Python: “Wrote Python scripts and services for checkout.” (Bankly, 2021-06–2025-03); needs confirmation: built and operated Kubernetes-based infrastructure",
+   "bucket": "provisional",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "profile_id": "P161",
+   "name": "Lucas Kapoor",
+   "verdicts": [
+    {
+     "req_id": "location",
+     "requirement": "Bengaluru or remote within India",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P161:city",
+       "source_path": "city",
+       "quote": "Bengaluru",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "4+ years of experience",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P161:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2025-10",
+       "company": "Cloudnook",
+       "start": "2025-10",
+       "end": null,
+       "score": null
+      },
+      {
+       "unit_id": "P161:jobs[1].start",
+       "source_path": "jobs[1].start",
+       "quote": "2020-11",
+       "company": "Mobilico",
+       "start": "2020-11",
+       "end": "2025-09",
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "6.2 years from job history; claims 6",
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "kubernetes",
+     "requirement": "built and operated Kubernetes-based infrastructure",
+     "status": "unknown",
+     "reason_code": "shallow",
+     "evidence": [
+      {
+       "unit_id": "P161:9",
+       "source_path": "jobs[0].description",
+       "quote": "Wrote Python operators and controllers that automate Kubernetes operations.",
+       "company": "Cloudnook",
+       "start": "2025-10",
+       "end": null,
+       "score": 0.993
+      }
+     ],
+     "confidence": 0.5,
+     "strength": 0.4170524442579597,
+     "note": "15 months of evidence, no depth signal",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "python",
+     "requirement": "strong in Python",
+     "status": "unknown",
+     "reason_code": "shallow",
+     "evidence": [
+      {
+       "unit_id": "P161:9",
+       "source_path": "jobs[0].description",
+       "quote": "Wrote Python operators and controllers that automate Kubernetes operations.",
+       "company": "Cloudnook",
+       "start": "2025-10",
+       "end": null,
+       "score": 0.986
+      }
+     ],
+     "confidence": 0.5,
+     "strength": 0.4142663346540474,
+     "note": "15 months of evidence, no depth signal",
+     "decided_by": "scorer"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "kubeflow",
+     "text": "experience with ML tooling such as Kubeflow, MLflow or feature stores",
+     "weight": 1.0,
+     "hit": false,
+     "why": ""
+    }
+   ],
+   "score": 0.4955,
+   "confidence": 0.725,
+   "confidence_level": "medium",
+   "uncertainty": [
+    "built and operated Kubernetes-based infrastructure: unknown (shallow)",
+    "strong in Python: unknown (shallow)"
+   ],
+   "flags": [],
+   "rationale": "2/4 must-haves met; needs confirmation: built and operated Kubernetes-based infrastructure, strong in Python",
+   "bucket": "provisional",
+   "feedback_adjustment": 0.0
+  }
+ ],
+ "excluded_count": 29,
+ "excluded_reasons": {
+  "kubernetes:absent": 23,
+  "location:wrong_city": 4,
+  "python:stale": 4,
+  "years:out_of_range": 3,
+  "python:misleading": 1
+ },
+ "excluded_ids": [
+  "P006",
+  "P007",
+  "P018",
+  "P022",
+  "P036",
+  "P040",
+  "P049",
+  "P057",
+  "P058",
+  "P059",
+  "P073",
+  "P074",
+  "P084",
+  "P099",
+  "P116",
+  "P131",
+  "P132",
+  "P136",
+  "P137",
+  "P144",
+  "P152",
+  "P166",
+  "P184",
+  "P192",
+  "P193",
+  "P203",
+  "P225",
+  "P234",
+  "P250"
+ ],
+ "stop_reason": "enough_qualified",
+ "flags": [],
+ "unassessable": [],
+ "totals": {
+  "llm_calls": 3,
+  "tokens_in": 1549,
+  "tokens_out": 1538,
+  "cost_usd": 0.0007836,
+  "tool_calls": 42,
+  "llm_latency_ms": 4189.39,
+  "fallbacks": 0,
+  "strategy_changes": 0
+ },
+ "metrics": {
+  "ndcg5": 0.6109,
+  "violations_total": 0,
+  "verdict_agreement": 0.9722,
+  "exact_quote_rate": 1.0,
+  "supported_quote_rate": 1.0,
+  "tokens": 3087,
+  "llm_calls": 3,
+  "latency_s": 20.081
+ }
+}

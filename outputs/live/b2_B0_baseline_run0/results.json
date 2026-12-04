@@ -1,0 +1,649 @@
+{
+ "shortlist": [
+  {
+   "rank": 1,
+   "profile_id": "P007",
+   "name": "Zoya Mishra",
+   "verdicts": [
+    {
+     "req_id": "years",
+     "requirement": "At least 3 years",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P007:llm",
+       "source_path": "years_experience",
+       "quote": "5 years of experience",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "location",
+     "requirement": "Pune, on-site.",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P007:llm",
+       "source_path": "city",
+       "quote": "Pune",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "python",
+     "requirement": "Python",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P007:llm",
+       "source_path": "skills[0]",
+       "quote": "Python",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "aws",
+     "requirement": "AWS",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P007:llm",
+       "source_path": "skills[2]",
+       "quote": "AWS",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    }
+   ],
+   "preference_hits": [],
+   "score": 1.0,
+   "confidence": 0.7,
+   "confidence_level": "medium",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "All requirements are satisfied by the candidate's profile.",
+   "bucket": "qualified",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "rank": 2,
+   "profile_id": "P058",
+   "name": "Nisha Mehta",
+   "verdicts": [
+    {
+     "req_id": "years",
+     "requirement": "At least 3 years",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P058:llm",
+       "source_path": "summary",
+       "quote": "Backend engineer with 6 years of experience.",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "location",
+     "requirement": "Pune, on-site.",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P058:llm",
+       "source_path": "city",
+       "quote": "Pune, MH",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "python",
+     "requirement": "Python",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P058:llm",
+       "source_path": "skills[0]",
+       "quote": "Python",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "aws",
+     "requirement": "AWS",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P058:llm",
+       "source_path": "skills[2]",
+       "quote": "AWS",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    }
+   ],
+   "preference_hits": [],
+   "score": 1.0,
+   "confidence": 0.7,
+   "confidence_level": "medium",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "Candidate satisfies all must-have requirements with 6 years of experience, Pune location, and proficiency in Python and AWS.",
+   "bucket": "qualified",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "rank": 3,
+   "profile_id": "P099",
+   "name": "Aishwarya Shetty",
+   "verdicts": [
+    {
+     "req_id": "years",
+     "requirement": "At least 3 years",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P099:llm",
+       "source_path": "years_experience",
+       "quote": "4",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "location",
+     "requirement": "Pune, on-site.",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P099:llm",
+       "source_path": "city",
+       "quote": "Pune",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "python",
+     "requirement": "Python",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P099:llm",
+       "source_path": "skills",
+       "quote": "Python",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "aws",
+     "requirement": "AWS",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P099:llm",
+       "source_path": "skills",
+       "quote": "AWS",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    }
+   ],
+   "preference_hits": [],
+   "score": 1.0,
+   "confidence": 0.7,
+   "confidence_level": "medium",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "Candidate satisfies all must-have requirements.",
+   "bucket": "qualified",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "rank": 4,
+   "profile_id": "P150",
+   "name": "Brinda Müller",
+   "verdicts": [
+    {
+     "req_id": "years",
+     "requirement": "At least 3 years",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P150:llm",
+       "source_path": "years_experience",
+       "quote": "3",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "location",
+     "requirement": "Pune, on-site.",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P150:llm",
+       "source_path": "city",
+       "quote": "Pune",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "python",
+     "requirement": "Python",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P150:llm",
+       "source_path": "skills",
+       "quote": "Python",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "aws",
+     "requirement": "AWS",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P150:llm",
+       "source_path": "skills",
+       "quote": "AWS",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    }
+   ],
+   "preference_hits": [],
+   "score": 1.0,
+   "confidence": 0.7,
+   "confidence_level": "medium",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "All required experience, location, and skill criteria are satisfied by the candidate.",
+   "bucket": "qualified",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "rank": 5,
+   "profile_id": "P152",
+   "name": "Divya Okafor",
+   "verdicts": [
+    {
+     "req_id": "years",
+     "requirement": "At least 3 years",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P152:llm",
+       "source_path": "years_experience",
+       "quote": "6",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "location",
+     "requirement": "Pune, on-site.",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P152:llm",
+       "source_path": "city",
+       "quote": "Pune",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "python",
+     "requirement": "Python",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P152:llm",
+       "source_path": "skills",
+       "quote": "Python",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "aws",
+     "requirement": "AWS",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P152:llm",
+       "source_path": "skills",
+       "quote": "AWS",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    }
+   ],
+   "preference_hits": [],
+   "score": 1.0,
+   "confidence": 0.7,
+   "confidence_level": "medium",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "Candidate satisfies all must-have requirements.",
+   "bucket": "qualified",
+   "feedback_adjustment": 0.0
+  }
+ ],
+ "also_qualified": [
+  "P166",
+  "P192",
+  "P193"
+ ],
+ "provisional": [
+  {
+   "profile_id": "P132",
+   "name": "Irfan Das",
+   "verdicts": [
+    {
+     "req_id": "years",
+     "requirement": "At least 3 years",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P132:llm",
+       "source_path": "years_experience",
+       "quote": "\"years_experience\": 6",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 0.75,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "location",
+     "requirement": "Pune, on-site.",
+     "status": "unknown",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P132:llm",
+       "source_path": "city",
+       "quote": "\"city\": \"Poona\"",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 0.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "python",
+     "requirement": "Python",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P132:llm",
+       "source_path": "skills",
+       "quote": "\"skills\": [\"Python\", \"Django\", \"AWS\", \"PostgreSQL\"]",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 0.75,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "aws",
+     "requirement": "AWS",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P132:llm",
+       "source_path": "skills",
+       "quote": "\"skills\": [\"Python\", \"Django\", \"AWS\", \"PostgreSQL\"]",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 0.75,
+     "note": null,
+     "decided_by": "llm"
+    }
+   ],
+   "preference_hits": [],
+   "score": 0.75,
+   "confidence": 0.7,
+   "confidence_level": "medium",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "Candidate meets experience, Python, and AWS requirements; location is uncertain due to city name variation.",
+   "bucket": "provisional",
+   "feedback_adjustment": 0.0
+  }
+ ],
+ "excluded_count": 8,
+ "excluded_reasons": {
+  "aws:llm_b0": 5,
+  "python:llm_b0": 2,
+  "years:llm_b0": 1
+ },
+ "excluded_ids": [
+  "P013",
+  "P045",
+  "P085",
+  "P180",
+  "P191",
+  "P201",
+  "P225",
+  "P238"
+ ],
+ "stop_reason": "baseline_single_pass",
+ "flags": [],
+ "unassessable": [],
+ "totals": {
+  "llm_calls": 20,
+  "tokens_in": 11877,
+  "tokens_out": 6254,
+  "cost_usd": 0.0028769,
+  "tool_calls": 18,
+  "llm_latency_ms": 15105.67,
+  "fallbacks": 0,
+  "strategy_changes": 0
+ },
+ "metrics": {
+  "ndcg5": 0.6386,
+  "violations_total": 0,
+  "verdict_agreement": 0.875,
+  "exact_quote_rate": 0.7778,
+  "supported_quote_rate": 0.9444,
+  "tokens": 18131,
+  "llm_calls": 20,
+  "latency_s": 177.101
+ }
+}

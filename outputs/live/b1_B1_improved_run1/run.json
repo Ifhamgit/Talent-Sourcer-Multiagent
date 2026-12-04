@@ -1,0 +1,141 @@
+{
+ "run_id": "run_cec4b4f8b861",
+ "state": "awaiting_approval",
+ "variant": "improved",
+ "llm_mode": "live",
+ "brief": {
+  "id": "b1",
+  "text": "Senior backend engineer in Bengaluru, 5–8 years, strong Java and Kafka, preferably product engineering experience, with experience building scalable distributed systems."
+ },
+ "spec": {
+  "requirements": [
+   {
+    "id": "senior_backend_engineer",
+    "kind": "inferred",
+    "type": "title",
+    "text": "Senior backend engineer",
+    "terms": [],
+    "params": {},
+    "source_span": "Senior backend engineer"
+   },
+   {
+    "id": "location",
+    "kind": "must",
+    "type": "location",
+    "text": "Bengaluru",
+    "terms": [],
+    "params": {
+     "cities": [
+      "bengaluru"
+     ],
+     "remote_country": null
+    },
+    "source_span": "Bengaluru"
+   },
+   {
+    "id": "years",
+    "kind": "must",
+    "type": "years",
+    "text": "5–8 years",
+    "terms": [],
+    "params": {
+     "min": 5,
+     "max": 8
+    },
+    "source_span": "5–8 years"
+   },
+   {
+    "id": "java",
+    "kind": "must",
+    "type": "skill",
+    "text": "Java",
+    "terms": [
+     "java"
+    ],
+    "params": {
+     "strong": true
+    },
+    "source_span": "strong Java"
+   },
+   {
+    "id": "kafka",
+    "kind": "must",
+    "type": "skill",
+    "text": "Kafka",
+    "terms": [
+     "kafka"
+    ],
+    "params": {
+     "strong": true
+    },
+    "source_span": "Kafka"
+   },
+   {
+    "id": "distributed_systems",
+    "kind": "must",
+    "type": "skill",
+    "text": "building scalable distributed systems",
+    "terms": [
+     "distributed_systems"
+    ],
+    "params": {
+     "strong": true
+    },
+    "source_span": "building scalable distributed systems"
+   },
+   {
+    "id": "product_engineering",
+    "kind": "preference",
+    "type": "domain",
+    "text": "product engineering experience",
+    "terms": [
+     "product_engineering"
+    ],
+    "params": {
+     "strong": false
+    },
+    "source_span": "preferably product engineering experience"
+   }
+  ],
+  "clarifying_questions": [],
+  "unknowns": [],
+  "assumptions": [
+   "'Senior backend engineer' kept as inferred (cannot be verified as a hard filter)",
+   "Is remote work allowed for this role, or must the candidate be on-site in Bengaluru? -> assumed: on-site only (not a blocking gap, so not asked)"
+  ],
+  "flags": [],
+  "locked": true,
+  "version": 1
+ },
+ "pending_proposal": null,
+ "proposals": [],
+ "approvals": [],
+ "budget_usage": {
+  "steps": 2,
+  "llm_calls": 2,
+  "tokens": 2269,
+  "cost_usd": 0.000588,
+  "elapsed_s": 31.375,
+  "limits": {
+   "max_steps": 15,
+   "max_llm_calls": 12,
+   "max_tokens": 40000,
+   "max_cost_usd": 0.05,
+   "max_wall_s": 180.0
+  }
+ },
+ "shortlist_version": 1,
+ "strategy_history": [],
+ "decisions": [
+  {
+   "step": 1,
+   "action": "continue_paging",
+   "chooser": "code"
+  },
+  {
+   "step": 2,
+   "action": "stop",
+   "chooser": "code"
+  }
+ ]
+}

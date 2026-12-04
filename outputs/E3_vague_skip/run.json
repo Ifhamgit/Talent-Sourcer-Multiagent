@@ -1,5 +1,5 @@
 {
- "run_id": "run_300dd1cc82ac",
+ "run_id": "run_ec4435d727b0",
  "state": "awaiting_approval",
  "version": 3,
  "variant": "improved",
@@ -22,7 +22,7 @@
      "strong": false,
      "weight": 1.0
     },
-    "source_span": null
+    "source_span": "cloud"
    },
    {
     "id": "startup",
@@ -70,7 +70,7 @@
    "vague wording: role and success criteria are not specified"
   ],
   "assumptions": [
-   "stack: Any backend stack; cloud experience required, any major provider. (default; clarification skipped)",
+   "stack: No specific stack beyond what the brief states. (default; clarification skipped)",
    "location: Anywhere in India, remote acceptable. (default; clarification skipped)",
    "seniority: 3+ years of experience. (default; clarification skipped)"
   ],
@@ -158,6 +158,6 @@
  "approvals": [],
  "proposals": [],
  "error": null,
- "created_at": 1796391939.130068,
- "updated_at": 1796391939.241206
+ "created_at": 1796398433.1166184,
+ "updated_at": 1796398433.265521
 }

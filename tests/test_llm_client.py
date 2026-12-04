@@ -129,3 +129,33 @@ def test_budget_exceeded_blocks_llm_call():
     c, _, _ = client(['{"action": "a", "n": 1}'], budget=b)
     with pytest.raises(BudgetExceeded):
         c.json_call("plan", "s", "u", Out)
+
+
+@pytest.mark.reliability
+def test_misconfigured_provider_fails_fast_without_retries():
+    """[REL-02, CFG-01] An evaluator's wrong key/model (401/404) must not crash a run or burn retries."""
+    from hiresense.llm.client import TransportFatal
+    c, tr, sleeps = client([TransportFatal("401: invalid api key")])
+    with pytest.raises(LLMError):
+        c.json_call("plan", "s", "u", Out)
+    assert sleeps == [] and any(e["name"] == "plan:fatal" for e in tr.events)
+
+
+@pytest.mark.reliability
+def test_unexpected_planner_error_falls_back(db_path):
+    """[AGENT-03] Any planner exception -> policy decides; the run completes."""
+    import sys
+    sys.path.insert(0, str(__import__("pathlib").Path(__file__).parent))
+    from agent_helpers import gateway, run_agent, spec_for
+    from hiresense.agent.planner import LLMPlanner
+
+    class Boom:
+        def json_call(self, *a, **k):
+            raise RuntimeError("provider exploded")
+
+    g = gateway(db_path)
+    try:
+        st, tr, *_ = run_agent(g, spec_for("b4"), planner=LLMPlanner(Boom(), tracer=Tracer("x")), allow_proposals=False)
+    finally:
+        g.close()
+    assert st["stop_reason"] and all(d["chooser"] in ("fallback", "code", "policy") for d in st["decisions"])

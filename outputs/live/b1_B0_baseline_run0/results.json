@@ -1,0 +1,897 @@
+{
+ "shortlist": [
+  {
+   "rank": 1,
+   "profile_id": "P004",
+   "name": "Maria Saxena",
+   "verdicts": [
+    {
+     "req_id": "location",
+     "requirement": "Senior backend engineer in Bengaluru",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P004:llm",
+       "source_path": "city",
+       "quote": "\"city\": \"Bengaluru, KA\"",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "years",
+     "requirement": "5–8 years of experience",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P004:llm",
+       "source_path": "years_experience",
+       "quote": "\"years_experience\": 6",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "java",
+     "requirement": "strong Java",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P004:llm",
+       "source_path": "skills",
+       "quote": "\"skills\": [\"Java\", \"Spring Boot\", \"Kafka\", \"Microservices\", \"MySQL\"]",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "kafka",
+     "requirement": "strong Kafka",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P004:llm",
+       "source_path": "skills",
+       "quote": "\"skills\": [\"Java\", \"Spring Boot\", \"Kafka\", \"Microservices\", \"MySQL\"]",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "distributed_systems",
+     "requirement": "building scalable distributed systems",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P004:llm",
+       "source_path": "jobs[0].description",
+       "quote": "\"Re-architected a monolith into fault-tolerant distributed services handling 40K requests per second at peak.\"",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    }
+   ],
+   "preference_hits": [],
+   "score": 1.0,
+   "confidence": 0.7,
+   "confidence_level": "medium",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "All must-have requirements are satisfied by the candidate's profile.",
+   "bucket": "qualified",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "rank": 2,
+   "profile_id": "P027",
+   "name": "Manoj Ghosh",
+   "verdicts": [
+    {
+     "req_id": "location",
+     "requirement": "Senior backend engineer in Bengaluru",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P027:llm",
+       "source_path": "city",
+       "quote": "\"city\": \"Bengaluru\"",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "years",
+     "requirement": "5–8 years of experience",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P027:llm",
+       "source_path": "years_experience",
+       "quote": "\"years_experience\": 7",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "java",
+     "requirement": "strong Java",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P027:llm",
+       "source_path": "skills",
+       "quote": "\"skills\": [\"Java\", \"Spring Boot\", \"Microservices\", \"Microservices\", \"MySQL\", \"Kafka\"]",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "kafka",
+     "requirement": "strong Kafka",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P027:llm",
+       "source_path": "skills",
+       "quote": "\"skills\": [\"Java\", \"Spring Boot\", \"Microservices\", \"Microservices\", \"MySQL\", \"Kafka\"]",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "distributed_systems",
+     "requirement": "building scalable distributed systems",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P027:llm",
+       "source_path": "jobs[0].description",
+       "quote": "\"Re-architected a monolith into fault-tolerant distributed services handling 40K requests per second at peak.\"",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    }
+   ],
+   "preference_hits": [],
+   "score": 1.0,
+   "confidence": 0.7,
+   "confidence_level": "medium",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "All required criteria are satisfied by the candidate's profile.",
+   "bucket": "qualified",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "rank": 3,
+   "profile_id": "P033",
+   "name": "Simran Saxena",
+   "verdicts": [
+    {
+     "req_id": "location",
+     "requirement": "Senior backend engineer in Bengaluru",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P033:llm",
+       "source_path": "root.city",
+       "quote": "\"city\": \"Bengaluru\"",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "years",
+     "requirement": "5–8 years of experience",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P033:llm",
+       "source_path": "root.years_experience",
+       "quote": "\"years_experience\": 8",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "java",
+     "requirement": "strong Java",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P033:llm",
+       "source_path": "root.skills",
+       "quote": "\"Java\"",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "kafka",
+     "requirement": "strong Kafka",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P033:llm",
+       "source_path": "root.skills",
+       "quote": "\"Kafka\"",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "distributed_systems",
+     "requirement": "building scalable distributed systems",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P033:llm",
+       "source_path": "jobs[0].description",
+       "quote": "\"Re-architected a monolith into fault-tolerant distributed services handling 20K requests per second at peak.\"",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    }
+   ],
+   "preference_hits": [],
+   "score": 1.0,
+   "confidence": 0.7,
+   "confidence_level": "medium",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "All required criteria are satisfied by the candidate's profile.",
+   "bucket": "qualified",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "rank": 4,
+   "profile_id": "P038",
+   "name": "Chetan Pandey",
+   "verdicts": [
+    {
+     "req_id": "location",
+     "requirement": "Senior backend engineer in Bengaluru",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P038:llm",
+       "source_path": "city",
+       "quote": "Bengaluru",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "years",
+     "requirement": "5–8 years of experience",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P038:llm",
+       "source_path": "years_experience",
+       "quote": "6",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "java",
+     "requirement": "strong Java",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P038:llm",
+       "source_path": "skills",
+       "quote": "Java",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "kafka",
+     "requirement": "strong Kafka",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P038:llm",
+       "source_path": "skills",
+       "quote": "Kafka",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "distributed_systems",
+     "requirement": "building scalable distributed systems",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P038:llm",
+       "source_path": "jobs[0].description",
+       "quote": "Re-architected a monolith into fault-tolerant distributed services handling 8K requests per second at peak.",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    }
+   ],
+   "preference_hits": [],
+   "score": 1.0,
+   "confidence": 0.7,
+   "confidence_level": "medium",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "All required criteria are satisfied by the candidate's profile.",
+   "bucket": "qualified",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "rank": 5,
+   "profile_id": "P093",
+   "name": "Rahul Rao",
+   "verdicts": [
+    {
+     "req_id": "location",
+     "requirement": "Senior backend engineer in Bengaluru",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P093:llm",
+       "source_path": "city",
+       "quote": "\"city\": \"Bangalore\"",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "years",
+     "requirement": "5–8 years of experience",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P093:llm",
+       "source_path": "years_experience",
+       "quote": "\"years_experience\": 7",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "java",
+     "requirement": "strong Java",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P093:llm",
+       "source_path": "skills",
+       "quote": "\"skills\": [\"Java\", \"Spring Boot\", \"Kafka\", \"Microservices\", \"MySQL\"]",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "kafka",
+     "requirement": "strong Kafka",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P093:llm",
+       "source_path": "skills",
+       "quote": "\"skills\": [\"Java\", \"Spring Boot\", \"Kafka\", \"Microservices\", \"MySQL\"]",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "distributed_systems",
+     "requirement": "building scalable distributed systems",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P093:llm",
+       "source_path": "jobs[0].description",
+       "quote": "\"Designed and built Java and Spring Boot microservices for the inventory platform, serving 40M requests a day. Scaled Kafka clusters and Kafka Streams jobs that power real-time ride matching. Re-architected a monolith into fault-tolerant distributed services handling 2K requests per second at peak.\"",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    }
+   ],
+   "preference_hits": [],
+   "score": 1.0,
+   "confidence": 0.7,
+   "confidence_level": "medium",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "All required qualifications are satisfied by the candidate's profile.",
+   "bucket": "qualified",
+   "feedback_adjustment": 0.0
+  }
+ ],
+ "also_qualified": [
+  "P121",
+  "P122",
+  "P164",
+  "P171",
+  "P185",
+  "P195",
+  "P218",
+  "P221"
+ ],
+ "provisional": [
+  {
+   "profile_id": "P134",
+   "name": "Wei Garcia",
+   "verdicts": [
+    {
+     "req_id": "location",
+     "requirement": "Senior backend engineer in Bengaluru",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P134:llm",
+       "source_path": "city",
+       "quote": "\"city\": \"Bengaluru\"",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 0.6,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "years",
+     "requirement": "5–8 years of experience",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P134:llm",
+       "source_path": "years_experience",
+       "quote": "\"years_experience\": 7",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 0.6,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "java",
+     "requirement": "strong Java",
+     "status": "unknown",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P134:llm",
+       "source_path": "skills",
+       "quote": "\"skills\": [\"Java\", \"Kafka\", \"Python\", \"dbt\"]",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 0.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "kafka",
+     "requirement": "strong Kafka",
+     "status": "unknown",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P134:llm",
+       "source_path": "skills",
+       "quote": "\"skills\": [\"Java\", \"Kafka\", \"Python\", \"dbt\"]",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 0.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "distributed_systems",
+     "requirement": "building scalable distributed systems",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P134:llm",
+       "source_path": "jobs[1].description",
+       "quote": "\"Designed the Kafka streaming backbone for inventory, including partitioning and consumer-group tuning. Built horizontally scalable distributed systems spanning 2 regions with active-active failover.\"",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 0.6,
+     "note": null,
+     "decided_by": "llm"
+    }
+   ],
+   "preference_hits": [],
+   "score": 0.6,
+   "confidence": 0.7,
+   "confidence_level": "medium",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "The candidate meets location, years, and distributed systems requirements, but lacks explicit evidence of strong Java and Kafka skills.",
+   "bucket": "provisional",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "profile_id": "P200",
+   "name": "Ganesh Hegde",
+   "verdicts": [
+    {
+     "req_id": "location",
+     "requirement": "Senior backend engineer in Bengaluru",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P200:llm",
+       "source_path": "city",
+       "quote": "\"city\": \"Bangalore\"",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 0.6,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "years",
+     "requirement": "5–8 years of experience",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P200:llm",
+       "source_path": "years_experience",
+       "quote": "\"years_experience\": 7",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 0.6,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "java",
+     "requirement": "strong Java",
+     "status": "unknown",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P200:llm",
+       "source_path": "skills",
+       "quote": "\"skills\": [\"Java\", \"Spring Boot\", \"Kafka\", \"Microservices\", \"MySQL\"]",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 0.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "kafka",
+     "requirement": "strong Kafka",
+     "status": "unknown",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P200:llm",
+       "source_path": "skills",
+       "quote": "\"skills\": [\"Java\", \"Spring Boot\", \"Kafka\", \"Microservices\", \"MySQL\"]",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 0.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "distributed_systems",
+     "requirement": "building scalable distributed systems",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P200:llm",
+       "source_path": "jobs[0].description",
+       "quote": "\"Re-architected a monolith into fault-tolerant distributed services handling 8K requests per second at peak.\"",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 0.6,
+     "note": null,
+     "decided_by": "llm"
+    }
+   ],
+   "preference_hits": [],
+   "score": 0.6,
+   "confidence": 0.7,
+   "confidence_level": "medium",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "Candidate meets location, experience, and distributed systems requirements; Java and Kafka strength unclear.",
+   "bucket": "provisional",
+   "feedback_adjustment": 0.0
+  }
+ ],
+ "excluded_count": 4,
+ "excluded_reasons": {
+  "years:llm_b0": 3,
+  "location:llm_b0": 1
+ },
+ "excluded_ids": [
+  "P021",
+  "P051",
+  "P109",
+  "P128"
+ ],
+ "stop_reason": "baseline_single_pass",
+ "flags": [
+  "budget_exhausted"
+ ],
+ "unassessable": [],
+ "totals": {
+  "llm_calls": 20,
+  "tokens_in": 12789,
+  "tokens_out": 8846,
+  "cost_usd": 0.00385063,
+  "tool_calls": 21,
+  "llm_latency_ms": 20984.62,
+  "fallbacks": 0,
+  "strategy_changes": 0
+ },
+ "metrics": {
+  "ndcg5": 0.647,
+  "violations_total": 2,
+  "verdict_agreement": 0.76,
+  "exact_quote_rate": 0.1379,
+  "supported_quote_rate": 0.8621,
+  "tokens": 21635,
+  "llm_calls": 20,
+  "latency_s": 184.527
+ }
+}

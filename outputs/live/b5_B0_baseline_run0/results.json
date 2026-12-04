@@ -1,0 +1,653 @@
+{
+ "shortlist": [
+  {
+   "rank": 1,
+   "profile_id": "P013",
+   "name": "Riya Gupta",
+   "verdicts": [
+    {
+     "req_id": "location",
+     "requirement": "Bengaluru or remote within India",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P013:llm",
+       "source_path": "city",
+       "quote": "\"city\": \"Pune\"",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "years",
+     "requirement": "4+ years of experience",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P013:llm",
+       "source_path": "years_experience",
+       "quote": "\"years_experience\": 6",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "kubernetes",
+     "requirement": "Built and operated Kubernetes-based infrastructure",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P013:llm",
+       "source_path": "jobs[0].description",
+       "quote": "\"Designed GCP infrastructure (GKE, Cloud Run, BigQuery)\"",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "python",
+     "requirement": "Strong in Python",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P013:llm",
+       "source_path": "skills",
+       "quote": "\"skills\": [\"Python\", \"Django\", \"GCP\", \"PostgreSQL\"]",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    }
+   ],
+   "preference_hits": [],
+   "score": 1.0,
+   "confidence": 0.7,
+   "confidence_level": "medium",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "All required criteria are satisfied by the candidate’s profile.",
+   "bucket": "qualified",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "rank": 2,
+   "profile_id": "P078",
+   "name": "Nandini Ghosh",
+   "verdicts": [
+    {
+     "req_id": "location",
+     "requirement": "Bengaluru or remote within India",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P078:llm",
+       "source_path": "city",
+       "quote": "\"city\": \"Bengaluru\"",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "years",
+     "requirement": "4+ years of experience",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P078:llm",
+       "source_path": "years_experience",
+       "quote": "\"years_experience\": 5",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "kubernetes",
+     "requirement": "Built and operated Kubernetes-based infrastructure",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P078:llm",
+       "source_path": "jobs[0].description",
+       "quote": "\"Designed the Kubernetes platform: Helm charts, autoscaling, and cluster upgrades with zero downtime.\"",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "python",
+     "requirement": "Strong in Python",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P078:llm",
+       "source_path": "skills",
+       "quote": "\"Python\"",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    }
+   ],
+   "preference_hits": [],
+   "score": 1.0,
+   "confidence": 0.7,
+   "confidence_level": "medium",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "Candidate satisfies all must-have requirements.",
+   "bucket": "qualified",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "rank": 3,
+   "profile_id": "P082",
+   "name": "Aishwarya Varghese",
+   "verdicts": [
+    {
+     "req_id": "location",
+     "requirement": "Bengaluru or remote within India",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P082:llm",
+       "source_path": "city",
+       "quote": "\"city\": \"Bengaluru\"",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "years",
+     "requirement": "4+ years of experience",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P082:llm",
+       "source_path": "years_experience",
+       "quote": "\"years_experience\": 9",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "kubernetes",
+     "requirement": "Built and operated Kubernetes-based infrastructure",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P082:llm",
+       "source_path": "jobs[0].description",
+       "quote": "\"Built and operated multi-cluster Kubernetes (EKS) infrastructure running 2+ services in production.\"",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "python",
+     "requirement": "Strong in Python",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P082:llm",
+       "source_path": "skills",
+       "quote": "\"Python\"",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    }
+   ],
+   "preference_hits": [],
+   "score": 1.0,
+   "confidence": 0.7,
+   "confidence_level": "medium",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "All required qualifications are satisfied by the candidate.",
+   "bucket": "qualified",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "rank": 4,
+   "profile_id": "P085",
+   "name": "Isha Khan",
+   "verdicts": [
+    {
+     "req_id": "location",
+     "requirement": "Bengaluru or remote within India",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P085:llm",
+       "source_path": "city",
+       "quote": "\"city\": \"Pune\"",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "years",
+     "requirement": "4+ years of experience",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P085:llm",
+       "source_path": "years_experience",
+       "quote": "\"years_experience\": 4",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "kubernetes",
+     "requirement": "Built and operated Kubernetes-based infrastructure",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P085:llm",
+       "source_path": "jobs[0].description",
+       "quote": "\"Designed GCP infrastructure (GKE, Cloud Run, BigQuery)\"",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "python",
+     "requirement": "Strong in Python",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P085:llm",
+       "source_path": "skills",
+       "quote": "\"skills\": [\"Python\"",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    }
+   ],
+   "preference_hits": [],
+   "score": 1.0,
+   "confidence": 0.7,
+   "confidence_level": "medium",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "All required criteria are satisfied by the candidate’s profile.",
+   "bucket": "qualified",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "rank": 5,
+   "profile_id": "P138",
+   "name": "Deepak Kaur",
+   "verdicts": [
+    {
+     "req_id": "location",
+     "requirement": "Bengaluru or remote within India",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P138:llm",
+       "source_path": "city",
+       "quote": "Remote (India)",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "years",
+     "requirement": "4+ years of experience",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P138:llm",
+       "source_path": "years_experience",
+       "quote": "8",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "kubernetes",
+     "requirement": "Built and operated Kubernetes-based infrastructure",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P138:llm",
+       "source_path": "jobs[0].description",
+       "quote": "Designed the Kubernetes platform: Helm charts, autoscaling, and cluster upgrades with zero downtime. Wrote Python operators and controllers that automate Kubernetes operations.",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "python",
+     "requirement": "Strong in Python",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P138:llm",
+       "source_path": "skills",
+       "quote": "Python",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    }
+   ],
+   "preference_hits": [],
+   "score": 1.0,
+   "confidence": 0.7,
+   "confidence_level": "medium",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "All required criteria are satisfied by the candidate's profile.",
+   "bucket": "qualified",
+   "feedback_adjustment": 0.0
+  }
+ ],
+ "also_qualified": [
+  "P161"
+ ],
+ "provisional": [
+  {
+   "profile_id": "P133",
+   "name": "Pooja Müller",
+   "verdicts": [
+    {
+     "req_id": "location",
+     "requirement": "Bengaluru or remote within India",
+     "status": "unknown",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P133:llm",
+       "source_path": "city",
+       "quote": "Remote",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 0.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "years",
+     "requirement": "4+ years of experience",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P133:llm",
+       "source_path": "years_experience",
+       "quote": "7 years of experience.",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 0.75,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "kubernetes",
+     "requirement": "Built and operated Kubernetes-based infrastructure",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P133:llm",
+       "source_path": "jobs[0].description",
+       "quote": "Built and operated multi-cluster Kubernetes (EKS) infrastructure running 2+ services in production.",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 0.75,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "python",
+     "requirement": "Strong in Python",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P133:llm",
+       "source_path": "jobs[0].description",
+       "quote": "Wrote Python operators and controllers that automate Kubernetes operations.",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 0.75,
+     "note": null,
+     "decided_by": "llm"
+    }
+   ],
+   "preference_hits": [],
+   "score": 0.75,
+   "confidence": 0.7,
+   "confidence_level": "medium",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "Candidate meets experience, Kubernetes, and Python requirements, but location is uncertain.",
+   "bucket": "provisional",
+   "feedback_adjustment": 0.0
+  }
+ ],
+ "excluded_count": 13,
+ "excluded_reasons": {
+  "location:llm_b0": 8,
+  "kubernetes:llm_b0": 3,
+  "years:llm_b0": 2,
+  "python:llm_b0": 1
+ },
+ "excluded_ids": [
+  "P007",
+  "P036",
+  "P041",
+  "P057",
+  "P084",
+  "P116",
+  "P131",
+  "P136",
+  "P144",
+  "P181",
+  "P191",
+  "P228",
+  "P234"
+ ],
+ "stop_reason": "baseline_single_pass",
+ "flags": [],
+ "unassessable": [],
+ "totals": {
+  "llm_calls": 21,
+  "tokens_in": 12047,
+  "tokens_out": 8232,
+  "cost_usd": 0.00374473,
+  "tool_calls": 21,
+  "llm_latency_ms": 24112.42,
+  "fallbacks": 0,
+  "strategy_changes": 0
+ },
+ "metrics": {
+  "ndcg5": 0.4849,
+  "violations_total": 0,
+  "verdict_agreement": 0.9375,
+  "exact_quote_rate": 0.2778,
+  "supported_quote_rate": 0.9444,
+  "tokens": 20279,
+  "llm_calls": 21,
+  "latency_s": 186.521
+ }
+}

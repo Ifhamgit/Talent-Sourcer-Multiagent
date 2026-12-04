@@ -1,0 +1,135 @@
+{
+ "run_id": "run_8ddcffaba923",
+ "state": "awaiting_approval",
+ "variant": "baseline",
+ "llm_mode": "live",
+ "brief": {
+  "id": "b3",
+  "text": "Lead data engineer for our analytics platform, based in Hyderabad or Pune (hybrid). Needs 8+ years overall, hands-on Spark and Airflow in production, and must have led a team of at least 3 engineers. GDPR or data-privacy experience is preferred; Scala is a plus. Please avoid pure services or consulting backgrounds unless they also have product-company experience."
+ },
+ "spec": {
+  "requirements": [
+   {
+    "id": "location",
+    "kind": "must",
+    "type": "location",
+    "text": "based in Hyderabad or Pune (hybrid)",
+    "terms": [],
+    "params": {
+     "cities": [
+      "hyderabad",
+      "pune"
+     ],
+     "remote_country": null
+    },
+    "source_span": "Hyderabad or Pune"
+   },
+   {
+    "id": "years",
+    "kind": "must",
+    "type": "years",
+    "text": "8+ years overall",
+    "terms": [],
+    "params": {
+     "min": 8,
+     "max": null
+    },
+    "source_span": "8+ years overall"
+   },
+   {
+    "id": "spark",
+    "kind": "must",
+    "type": "skill",
+    "text": "hands-on Spark in production",
+    "terms": [
+     "spark"
+    ],
+    "params": {
+     "strong": true
+    },
+    "source_span": "hands-on Spark and Airflow in production"
+   },
+   {
+    "id": "airflow",
+    "kind": "must",
+    "type": "skill",
+    "text": "hands-on Airflow in production",
+    "terms": [
+     "airflow"
+    ],
+    "params": {
+     "strong": true
+    },
+    "source_span": "hands-on Spark and Airflow in production"
+   },
+   {
+    "id": "leadership",
+    "kind": "must",
+    "type": "leadership",
+    "text": "led a team of at least 3 engineers",
+    "terms": [],
+    "params": {
+     "min_team": 3
+    },
+    "source_span": "must have led a team of at least 3 engineers"
+   },
+   {
+    "id": "gdpr",
+    "kind": "preference",
+    "type": "skill",
+    "text": "GDPR or data‑privacy experience",
+    "terms": [
+     "gdpr"
+    ],
+    "params": {
+     "strong": false
+    },
+    "source_span": "GDPR or data-privacy experience is preferred"
+   },
+   {
+    "id": "scala",
+    "kind": "preference",
+    "type": "skill",
+    "text": "Scala is a plus",
+    "terms": [
+     "scala"
+    ],
+    "params": {
+     "strong": false
+    },
+    "source_span": "Scala is a plus"
+   }
+  ],
+  "clarifying_questions": [],
+  "unknowns": [],
+  "assumptions": [
+   "Hybrid work implies some on‑site presence in Hyderabad or Pune but not full remote.",
+   "Is remote work allowed beyond Hyderabad/Pune? -> assumed: no (not a blocking gap, so not asked)",
+   "Is experience with cloud platforms (e.g., AWS, GCP) required? -> assumed: not required (not a blocking gap, so not asked)",
+   "Should candidates have experience with data warehousing tools (e.g., Snowflake, Redshift)? -> assumed: not required (not a blocking gap, so not asked)"
+  ],
+  "flags": [],
+  "locked": true,
+  "version": 1
+ },
+ "pending_proposal": null,
+ "proposals": [],
+ "approvals": [],
+ "budget_usage": {
+  "steps": 1,
+  "llm_calls": 14,
+  "tokens": 14851,
+  "cost_usd": 0.002616,
+  "elapsed_s": 123.062,
+  "limits": {
+   "max_steps": 15,
+   "max_llm_calls": 25,
+   "max_tokens": 80000,
+   "max_cost_usd": 0.05,
+   "max_wall_s": 180.0
+  }
+ },
+ "shortlist_version": 1,
+ "strategy_history": [],
+ "decisions": []
+}

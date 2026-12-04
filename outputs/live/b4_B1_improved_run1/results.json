@@ -1,0 +1,359 @@
+{
+ "shortlist": [
+  {
+   "rank": 1,
+   "profile_id": "P214",
+   "name": "Harsh Hegde",
+   "verdicts": [
+    {
+     "req_id": "location",
+     "requirement": "Chennai",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P214:city",
+       "source_path": "city",
+       "quote": "Chennai",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "6+ years",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P214:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2021-10",
+       "company": "Nanotick Trading",
+       "start": "2021-10",
+       "end": null,
+       "score": null
+      },
+      {
+       "unit_id": "P214:jobs[1].start",
+       "source_path": "jobs[1].start",
+       "quote": "2017-02",
+       "company": "Velox Exchange",
+       "start": "2017-02",
+       "end": "2021-09",
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "9.9 years from job history; claims 10",
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "rust",
+     "requirement": "Rust",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P214:7",
+       "source_path": "jobs[0].description",
+       "quote": "Built a matching engine in Rust handling 12M orders per second with microsecond latency.",
+       "company": "Nanotick Trading",
+       "start": "2021-10",
+       "end": null,
+       "score": 0.994
+      },
+      {
+       "unit_id": "P214:6",
+       "source_path": "jobs[0].title",
+       "quote": "Senior Rust Engineer",
+       "company": "Nanotick Trading",
+       "start": "2021-10",
+       "end": null,
+       "score": 0.942
+      }
+     ],
+     "confidence": 0.994,
+     "strength": 1.0,
+     "note": "63 months across 1 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "low_latency_trading",
+     "requirement": "Low‑latency trading or matching‑engine systems",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P214:8",
+       "source_path": "jobs[0].description",
+       "quote": "Owned the low-latency trading gateway and order book for equity derivatives.",
+       "company": "Nanotick Trading",
+       "start": "2021-10",
+       "end": null,
+       "score": 0.994
+      },
+      {
+       "unit_id": "P214:7",
+       "source_path": "jobs[0].description",
+       "quote": "Built a matching engine in Rust handling 12M orders per second with microsecond latency.",
+       "company": "Nanotick Trading",
+       "start": "2021-10",
+       "end": null,
+       "score": 0.99
+      }
+     ],
+     "confidence": 0.994,
+     "strength": 1.0,
+     "note": "63 months across 1 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "kernel_bypass",
+     "requirement": "DPDK (kernel‑bypass networking)",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P214:9",
+       "source_path": "jobs[0].description",
+       "quote": "Implemented kernel-bypass networking with DPDK, reaching line rate on 25GbE.",
+       "company": "Nanotick Trading",
+       "start": "2021-10",
+       "end": null,
+       "score": 0.998
+      }
+     ],
+     "confidence": 0.998,
+     "strength": 0.998,
+     "note": "63 months across 1 job(s)",
+     "decided_by": "scorer"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "senior_rust_engineer",
+     "text": "Senior Rust engineer",
+     "weight": 1.0,
+     "hit": true,
+     "why": "senior title"
+    }
+   ],
+   "score": 0.9997,
+   "confidence": 0.977,
+   "confidence_level": "high",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "5/5 must-haves met; Rust: “Built a matching engine in Rust handling 12M orders per second with microsecond latency.” (Nanotick Trading, 2021-10–now); Low‑latency trading or matching‑engine systems: “Owned the low-latency trading gateway and order book for equity derivatives.” (Nanotick Trading, 2021-10–now); preferences: senior rust engineer",
+   "bucket": "qualified",
+   "feedback_adjustment": 0.0
+  }
+ ],
+ "also_qualified": [],
+ "provisional": [
+  {
+   "profile_id": "P110",
+   "name": "Tomás Patel",
+   "verdicts": [
+    {
+     "req_id": "location",
+     "requirement": "Chennai",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P110:city",
+       "source_path": "city",
+       "quote": "Madras",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "6+ years",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P110:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2021-05",
+       "company": "Nanotick Trading",
+       "start": "2021-05",
+       "end": null,
+       "score": null
+      },
+      {
+       "unit_id": "P110:jobs[1].start",
+       "source_path": "jobs[1].start",
+       "quote": "2016-12",
+       "company": "Nanotick Trading",
+       "start": "2016-12",
+       "end": "2021-04",
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "10.1 years from job history; claims 10",
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "rust",
+     "requirement": "Rust",
+     "status": "unknown",
+     "reason_code": "llm_disputed",
+     "evidence": [
+      {
+       "unit_id": "P110:7",
+       "source_path": "jobs[0].description",
+       "quote": "Designed lock-free Rust services for the low-latency trading path.",
+       "company": "Nanotick Trading",
+       "start": "2021-05",
+       "end": null,
+       "score": 0.996
+      },
+      {
+       "unit_id": "P110:6",
+       "source_path": "jobs[0].title",
+       "quote": "Senior Rust Engineer",
+       "company": "Nanotick Trading",
+       "start": "2021-05",
+       "end": null,
+       "score": 0.942
+      }
+     ],
+     "confidence": 0.996,
+     "strength": 0.0,
+     "note": "LLM verifier: quote does not show hands-on work",
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "low_latency_trading",
+     "requirement": "Low‑latency trading or matching‑engine systems",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P110:8",
+       "source_path": "jobs[0].description",
+       "quote": "Built exchange connectivity and the order matching engine for a high-frequency trading desk.",
+       "company": "Nanotick Trading",
+       "start": "2021-05",
+       "end": null,
+       "score": 0.997
+      },
+      {
+       "unit_id": "P110:7",
+       "source_path": "jobs[0].description",
+       "quote": "Designed lock-free Rust services for the low-latency trading path.",
+       "company": "Nanotick Trading",
+       "start": "2021-05",
+       "end": null,
+       "score": 0.997
+      }
+     ],
+     "confidence": 0.997,
+     "strength": 1.0,
+     "note": "68 months across 1 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "kernel_bypass",
+     "requirement": "DPDK (kernel‑bypass networking)",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P110:9",
+       "source_path": "jobs[0].description",
+       "quote": "Implemented kernel-bypass networking with DPDK, reaching line rate on 25GbE.",
+       "company": "Nanotick Trading",
+       "start": "2021-05",
+       "end": null,
+       "score": 0.998
+      }
+     ],
+     "confidence": 0.998,
+     "strength": 0.998,
+     "note": "68 months across 1 job(s)",
+     "decided_by": "scorer"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "senior_rust_engineer",
+     "text": "Senior Rust engineer",
+     "weight": 1.0,
+     "hit": true,
+     "why": "senior title"
+    }
+   ],
+   "score": 0.8597,
+   "confidence": 0.978,
+   "confidence_level": "high",
+   "uncertainty": [
+    "Rust: unknown (llm disputed)"
+   ],
+   "flags": [],
+   "rationale": "4/5 must-haves met; Low‑latency trading or matching‑engine systems: “Built exchange connectivity and the order matching engine for a high-frequency trading desk.” (Nanotick Trading, 2021-05–now); DPDK (kernel‑bypass networking): “Implemented kernel-bypass networking with DPDK, reaching line rate on 25GbE.” (Nanotick Trading, 2021-05–now); preferences: senior rust engineer; needs confirmation: Rust",
+   "bucket": "provisional",
+   "feedback_adjustment": 0.0
+  }
+ ],
+ "excluded_count": 7,
+ "excluded_reasons": {
+  "kernel_bypass:absent": 3,
+  "rust:absent": 3,
+  "low_latency_trading:absent": 2,
+  "kernel_bypass:misleading": 1
+ },
+ "excluded_ids": [
+  "P046",
+  "P063",
+  "P111",
+  "P135",
+  "P174",
+  "P178",
+  "P210"
+ ],
+ "stop_reason": "exhausted",
+ "flags": [],
+ "unassessable": [],
+ "totals": {
+  "llm_calls": 7,
+  "tokens_in": 3843,
+  "tokens_out": 1923,
+  "cost_usd": 0.00146115,
+  "tool_calls": 13,
+  "llm_latency_ms": 6974.8,
+  "fallbacks": 0,
+  "strategy_changes": 2
+ },
+ "metrics": {
+  "ndcg5": 0.5874,
+  "violations_total": 0,
+  "verdict_agreement": 0.9,
+  "exact_quote_rate": 1.0,
+  "supported_quote_rate": 1.0,
+  "tokens": 5766,
+  "llm_calls": 7,
+  "latency_s": 7.138
+ }
+}

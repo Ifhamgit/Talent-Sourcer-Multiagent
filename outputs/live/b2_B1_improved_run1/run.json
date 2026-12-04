@@ -1,0 +1,113 @@
+{
+ "run_id": "run_a533e971719a",
+ "state": "awaiting_approval",
+ "variant": "improved",
+ "llm_mode": "live",
+ "brief": {
+  "id": "b2",
+  "text": "We need a good engineer who can help us scale our platform. Should be comfortable with cloud stuff. Startup experience would be nice."
+ },
+ "spec": {
+  "requirements": [
+   {
+    "id": "startup",
+    "kind": "preference",
+    "type": "domain",
+    "text": "startup experience would be nice",
+    "terms": [
+     "startup"
+    ],
+    "params": {},
+    "source_span": "Startup experience would be nice"
+   },
+   {
+    "id": "years",
+    "kind": "must",
+    "type": "years",
+    "text": "At least 3 years",
+    "terms": [],
+    "params": {
+     "min": 3,
+     "max": null
+    },
+    "source_span": null
+   },
+   {
+    "id": "location",
+    "kind": "must",
+    "type": "location",
+    "text": "Pune, on-site.",
+    "terms": [],
+    "params": {
+     "cities": [
+      "pune"
+     ],
+     "remote_country": null
+    },
+    "source_span": null
+   },
+   {
+    "id": "python",
+    "kind": "must",
+    "type": "skill",
+    "text": "Python",
+    "terms": [
+     "python"
+    ],
+    "params": {
+     "strong": false,
+     "weight": 1.0
+    },
+    "source_span": "Python"
+   },
+   {
+    "id": "aws",
+    "kind": "must",
+    "type": "skill",
+    "text": "AWS",
+    "terms": [
+     "aws"
+    ],
+    "params": {
+     "strong": false,
+     "weight": 1.0
+    },
+    "source_span": "AWS"
+   }
+  ],
+  "clarifying_questions": [],
+  "unknowns": [],
+  "assumptions": [
+   "Assuming remote work is acceptable unless otherwise specified."
+  ],
+  "flags": [],
+  "locked": true,
+  "version": 1
+ },
+ "pending_proposal": null,
+ "proposals": [],
+ "approvals": [],
+ "budget_usage": {
+  "steps": 1,
+  "llm_calls": 2,
+  "tokens": 1671,
+  "cost_usd": 0.000391,
+  "elapsed_s": 3.734,
+  "limits": {
+   "max_steps": 15,
+   "max_llm_calls": 12,
+   "max_tokens": 40000,
+   "max_cost_usd": 0.05,
+   "max_wall_s": 180.0
+  }
+ },
+ "shortlist_version": 1,
+ "strategy_history": [],
+ "decisions": [
+  {
+   "step": 1,
+   "action": "stop",
+   "chooser": "code"
+  }
+ ]
+}

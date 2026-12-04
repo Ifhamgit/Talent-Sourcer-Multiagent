@@ -1,0 +1,891 @@
+{
+ "shortlist": [
+  {
+   "rank": 1,
+   "profile_id": "P156",
+   "name": "Shreya Mehta",
+   "verdicts": [
+    {
+     "req_id": "location",
+     "requirement": "based in Hyderabad or Pune (hybrid)",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P156:llm",
+       "source_path": "city",
+       "quote": "Hyderabad",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "years",
+     "requirement": "8+ years overall",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P156:llm",
+       "source_path": "years_experience",
+       "quote": "11 years of experience",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "spark",
+     "requirement": "hands-on Spark in production",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P156:llm",
+       "source_path": "jobs[0].description",
+       "quote": "Built Spark batch and streaming jobs in production",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "airflow",
+     "requirement": "hands-on Airflow in production",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P156:llm",
+       "source_path": "jobs[0].description",
+       "quote": "Built and operated the Apache Airflow platform scheduling all production data pipelines",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "leadership",
+     "requirement": "led a team of at least 3 engineers",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P156:llm",
+       "source_path": "jobs[0].description",
+       "quote": "Led a team of 5 data engineers",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    }
+   ],
+   "preference_hits": [],
+   "score": 1.0,
+   "confidence": 0.7,
+   "confidence_level": "medium",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "All must-have requirements are satisfied by the candidate's profile.",
+   "bucket": "qualified",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "rank": 2,
+   "profile_id": "P162",
+   "name": "Kunal Saxena",
+   "verdicts": [
+    {
+     "req_id": "location",
+     "requirement": "based in Hyderabad or Pune (hybrid)",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P162:llm",
+       "source_path": "city",
+       "quote": "\"city\": \"Hyderabad\"",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "years",
+     "requirement": "8+ years overall",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P162:llm",
+       "source_path": "years_experience",
+       "quote": "\"years_experience\": 12",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "spark",
+     "requirement": "hands-on Spark in production",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P162:llm",
+       "source_path": "jobs[0].description",
+       "quote": "\"Built Spark batch and streaming jobs in production\"",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "airflow",
+     "requirement": "hands-on Airflow in production",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P162:llm",
+       "source_path": "jobs[1].description",
+       "quote": "\"Owned Airflow orchestration in production\"",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "leadership",
+     "requirement": "led a team of at least 3 engineers",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P162:llm",
+       "source_path": "jobs[0].description",
+       "quote": "\"Led a team of 5 data engineers\"",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    }
+   ],
+   "preference_hits": [],
+   "score": 1.0,
+   "confidence": 0.7,
+   "confidence_level": "medium",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "All required criteria are satisfied by the candidate.",
+   "bucket": "qualified",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "rank": 3,
+   "profile_id": "P173",
+   "name": "Deepak Iyer",
+   "verdicts": [
+    {
+     "req_id": "location",
+     "requirement": "based in Hyderabad or Pune (hybrid)",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P173:llm",
+       "source_path": "city",
+       "quote": "Hyderabad",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "years",
+     "requirement": "8+ years overall",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P173:llm",
+       "source_path": "years_experience",
+       "quote": "12",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "spark",
+     "requirement": "hands-on Spark in production",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P173:llm",
+       "source_path": "jobs[0].description",
+       "quote": "Designed and tuned production Apache Spark pipelines",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "airflow",
+     "requirement": "hands-on Airflow in production",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P173:llm",
+       "source_path": "jobs[0].description",
+       "quote": "Owned Airflow orchestration in production",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "leadership",
+     "requirement": "led a team of at least 3 engineers",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P173:llm",
+       "source_path": "jobs[0].description",
+       "quote": "Led a team of 6 data engineers",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    }
+   ],
+   "preference_hits": [],
+   "score": 1.0,
+   "confidence": 0.7,
+   "confidence_level": "medium",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "The candidate satisfies all listed requirements with relevant experience and leadership evidence.",
+   "bucket": "qualified",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "rank": 4,
+   "profile_id": "P180",
+   "name": "Zoya Pandey",
+   "verdicts": [
+    {
+     "req_id": "location",
+     "requirement": "based in Hyderabad or Pune (hybrid)",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P180:llm",
+       "source_path": "city",
+       "quote": "city\":\"Pune\"",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "years",
+     "requirement": "8+ years overall",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P180:llm",
+       "source_path": "years_experience",
+       "quote": "years_experience\":10",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "spark",
+     "requirement": "hands-on Spark in production",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P180:llm",
+       "source_path": "jobs[0].description",
+       "quote": "Built Spark batch and streaming jobs in production",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "airflow",
+     "requirement": "hands-on Airflow in production",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P180:llm",
+       "source_path": "jobs[0].description",
+       "quote": "Owned Airflow orchestration in production",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "leadership",
+     "requirement": "led a team of at least 3 engineers",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P180:llm",
+       "source_path": "jobs[0].description",
+       "quote": "Led a team of 4 data engineers",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    }
+   ],
+   "preference_hits": [],
+   "score": 1.0,
+   "confidence": 0.7,
+   "confidence_level": "medium",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "All required criteria are satisfied by the candidate's profile.",
+   "bucket": "qualified",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "rank": 5,
+   "profile_id": "P201",
+   "name": "Imran Chen",
+   "verdicts": [
+    {
+     "req_id": "location",
+     "requirement": "based in Hyderabad or Pune (hybrid)",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P201:llm",
+       "source_path": "city",
+       "quote": "\"city\": \"Pune\"",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "years",
+     "requirement": "8+ years overall",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P201:llm",
+       "source_path": "years_experience",
+       "quote": "\"years_experience\": 13",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "spark",
+     "requirement": "hands-on Spark in production",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P201:llm",
+       "source_path": "skills",
+       "quote": "\"skills\": [\"Spark\", \"Airflow\", \"Python\", \"SQL\"]",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "airflow",
+     "requirement": "hands-on Airflow in production",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P201:llm",
+       "source_path": "skills",
+       "quote": "\"skills\": [\"Spark\", \"Airflow\", \"Python\", \"SQL\"]",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "leadership",
+     "requirement": "led a team of at least 3 engineers",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P201:llm",
+       "source_path": "jobs[0].description",
+       "quote": "\"Led a team of 4 data engineers\"",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    }
+   ],
+   "preference_hits": [],
+   "score": 1.0,
+   "confidence": 0.7,
+   "confidence_level": "medium",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "Candidate satisfies all must-have requirements.",
+   "bucket": "qualified",
+   "feedback_adjustment": 0.0
+  }
+ ],
+ "also_qualified": [
+  "P216",
+  "P242"
+ ],
+ "provisional": [
+  {
+   "profile_id": "P189",
+   "name": "Vivek Patel",
+   "verdicts": [
+    {
+     "req_id": "location",
+     "requirement": "based in Hyderabad or Pune (hybrid)",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P189:llm",
+       "source_path": "city",
+       "quote": "\"city\": \"Hyderabad\"",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 0.8,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "years",
+     "requirement": "8+ years overall",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P189:llm",
+       "source_path": "years_experience",
+       "quote": "\"years_experience\": 13",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 0.8,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "spark",
+     "requirement": "hands-on Spark in production",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P189:llm",
+       "source_path": "jobs[0].description",
+       "quote": "Built Spark batch and streaming jobs in production processing 8 TB a day for search analytics.",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 0.8,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "airflow",
+     "requirement": "hands-on Airflow in production",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P189:llm",
+       "source_path": "jobs[0].description",
+       "quote": "Built and operated the Apache Airflow platform scheduling all production data pipelines.",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 0.8,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "leadership",
+     "requirement": "led a team of at least 3 engineers",
+     "status": "unknown",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P189:llm",
+       "source_path": "jobs[0].description",
+       "quote": "Tech lead for the ingestion squad.",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 0.0,
+     "note": null,
+     "decided_by": "llm"
+    }
+   ],
+   "preference_hits": [],
+   "score": 0.8,
+   "confidence": 0.7,
+   "confidence_level": "medium",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "Strong fit with location, experience, Spark, and Airflow, but team size for leadership is not specified.",
+   "bucket": "provisional",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "profile_id": "P250",
+   "name": "Lakshmi Okafor",
+   "verdicts": [
+    {
+     "req_id": "location",
+     "requirement": "based in Hyderabad or Pune (hybrid)",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P250:llm",
+       "source_path": "city",
+       "quote": "\"city\": \"Hyderabad\"",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 0.8,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "years",
+     "requirement": "8+ years overall",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P250:llm",
+       "source_path": "years_experience",
+       "quote": "\"years_experience\": 12",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 0.8,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "spark",
+     "requirement": "hands-on Spark in production",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P250:llm",
+       "source_path": "jobs[0].description",
+       "quote": "\"Designed and tuned production Apache Spark pipelines\"",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 0.8,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "airflow",
+     "requirement": "hands-on Airflow in production",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P250:llm",
+       "source_path": "jobs[0].description",
+       "quote": "\"Owned Airflow orchestration in production\"",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 0.8,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "leadership",
+     "requirement": "led a team of at least 3 engineers",
+     "status": "unknown",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P250:llm",
+       "source_path": "jobs[0].description",
+       "quote": "\"Acted as team lead for the pipelines workstream.\"",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 0.0,
+     "note": null,
+     "decided_by": "llm"
+    }
+   ],
+   "preference_hits": [],
+   "score": 0.8,
+   "confidence": 0.7,
+   "confidence_level": "medium",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "Candidate meets location, experience, Spark, and Airflow requirements; leadership team size is not specified.",
+   "bucket": "provisional",
+   "feedback_adjustment": 0.0
+  }
+ ],
+ "excluded_count": 4,
+ "excluded_reasons": {
+  "location:llm_b0": 1,
+  "years:llm_b0": 1,
+  "leadership:llm_b0": 1,
+  "airflow:llm_b0": 1
+ },
+ "excluded_ids": [
+  "P018",
+  "P203",
+  "P219",
+  "P249"
+ ],
+ "stop_reason": "baseline_single_pass",
+ "flags": [],
+ "unassessable": [],
+ "totals": {
+  "llm_calls": 14,
+  "tokens_in": 9526,
+  "tokens_out": 5325,
+  "cost_usd": 0.00261577,
+  "tool_calls": 14,
+  "llm_latency_ms": 13446.0,
+  "fallbacks": 0,
+  "strategy_changes": 0
+ },
+ "metrics": {
+  "ndcg5": 0.8449,
+  "violations_total": 2,
+  "verdict_agreement": 0.9714,
+  "exact_quote_rate": 0.4643,
+  "supported_quote_rate": 0.9643,
+  "tokens": 14851,
+  "llm_calls": 14,
+  "latency_s": 123.14
+ }
+}

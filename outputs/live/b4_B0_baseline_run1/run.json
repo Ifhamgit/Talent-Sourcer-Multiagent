@@ -1,0 +1,122 @@
+{
+ "run_id": "run_5c8b3b510534",
+ "state": "awaiting_approval",
+ "variant": "baseline",
+ "llm_mode": "live",
+ "brief": {
+  "id": "b4",
+  "text": "Senior Rust engineer in Chennai with 6+ years who has built low-latency trading or matching-engine systems in production, plus hands-on kernel-bypass networking (DPDK or similar)."
+ },
+ "spec": {
+  "requirements": [
+   {
+    "id": "senior_rust_engineer",
+    "kind": "inferred",
+    "type": "title",
+    "text": "Senior Rust engineer",
+    "terms": [],
+    "params": {},
+    "source_span": "Senior Rust engineer"
+   },
+   {
+    "id": "location",
+    "kind": "must",
+    "type": "location",
+    "text": "Chennai",
+    "terms": [],
+    "params": {
+     "cities": [
+      "chennai"
+     ],
+     "remote_country": null
+    },
+    "source_span": "Chennai"
+   },
+   {
+    "id": "years",
+    "kind": "must",
+    "type": "years",
+    "text": "6+ years",
+    "terms": [],
+    "params": {
+     "min": 6,
+     "max": null
+    },
+    "source_span": "6+ years"
+   },
+   {
+    "id": "rust",
+    "kind": "must",
+    "type": "skill",
+    "text": "Rust",
+    "terms": [
+     "rust"
+    ],
+    "params": {
+     "strong": true
+    },
+    "source_span": "Rust engineer"
+   },
+   {
+    "id": "low_latency_trading",
+    "kind": "must",
+    "type": "skill",
+    "text": "Low‑latency trading / matching‑engine systems",
+    "terms": [
+     "low_latency_trading"
+    ],
+    "params": {
+     "strong": true
+    },
+    "source_span": "low-latency trading or matching-engine systems"
+   },
+   {
+    "id": "kernel_bypass",
+    "kind": "must",
+    "type": "skill",
+    "text": "Kernel‑bypass networking (DPDK or similar)",
+    "terms": [
+     "kernel_bypass"
+    ],
+    "params": {
+     "strong": true
+    },
+    "source_span": "DPDK"
+   }
+  ],
+  "clarifying_questions": [],
+  "unknowns": [],
+  "assumptions": [
+   "The role is on‑site in Chennai unless clarified.",
+   "DPDK is the primary kernel‑bypass technology expected.",
+   "Any low‑latency trading or matching‑engine experience satisfies the domain requirement.",
+   "'Senior Rust engineer' kept as inferred (cannot be verified as a hard filter)",
+   "Is remote work allowed or must the role be on‑site in Chennai? -> assumed: on‑site in Chennai (not a blocking gap, so not asked)",
+   "Are kernel‑bypass frameworks other than DPDK acceptable? -> assumed: DPDK is preferred (not a blocking gap, so not asked)",
+   "Is experience with specific trading protocols required, or any low‑latency trading system suffices? -> assumed: any low‑latency trading/matching‑engine experience (not a blocking gap, so not asked)"
+  ],
+  "flags": [],
+  "locked": true,
+  "version": 1
+ },
+ "pending_proposal": null,
+ "proposals": [],
+ "approvals": [],
+ "budget_usage": {
+  "steps": 1,
+  "llm_calls": 10,
+  "tokens": 10515,
+  "cost_usd": 0.002162,
+  "elapsed_s": 98.703,
+  "limits": {
+   "max_steps": 15,
+   "max_llm_calls": 25,
+   "max_tokens": 80000,
+   "max_cost_usd": 0.05,
+   "max_wall_s": 180.0
+  }
+ },
+ "shortlist_version": 1,
+ "strategy_history": [],
+ "decisions": []
+}

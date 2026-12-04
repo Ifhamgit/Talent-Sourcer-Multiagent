@@ -1,0 +1,126 @@
+{
+ "run_id": "run_cb2f5a037ce6",
+ "state": "awaiting_approval",
+ "variant": "baseline",
+ "llm_mode": "live",
+ "brief": {
+  "id": "b5",
+  "text": "MLOps / ML platform engineer, Bengaluru or remote within India, 4+ years. Must have built and operated Kubernetes-based infrastructure and be strong in Python. Prior ML experience is not required: strong SRE, DevOps or infrastructure engineers who want to move into ML platform work are welcome. Experience with ML tooling such as Kubeflow, MLflow or feature stores is a plus."
+ },
+ "spec": {
+  "requirements": [
+   {
+    "id": "location",
+    "kind": "must",
+    "type": "location",
+    "text": "Bengaluru or remote within India",
+    "terms": [],
+    "params": {
+     "cities": [
+      "bengaluru"
+     ],
+     "remote_country": "india"
+    },
+    "source_span": "Bengaluru or remote within India"
+   },
+   {
+    "id": "years",
+    "kind": "must",
+    "type": "years",
+    "text": "4+ years",
+    "terms": [],
+    "params": {
+     "min": 4,
+     "max": null
+    },
+    "source_span": "4+ years"
+   },
+   {
+    "id": "kubernetes",
+    "kind": "must",
+    "type": "skill",
+    "text": "built and operated Kubernetes-based infrastructure",
+    "terms": [
+     "kubernetes"
+    ],
+    "params": {
+     "strong": true
+    },
+    "source_span": "built and operated Kubernetes-based infrastructure"
+   },
+   {
+    "id": "python",
+    "kind": "must",
+    "type": "skill",
+    "text": "strong in Python",
+    "terms": [
+     "python"
+    ],
+    "params": {
+     "strong": true
+    },
+    "source_span": "strong in Python"
+   },
+   {
+    "id": "kubeflow",
+    "kind": "preference",
+    "type": "skill",
+    "text": "experience with ML tooling such as Kubeflow, MLflow or feature stores",
+    "terms": [
+     "kubeflow",
+     "mlflow",
+     "feature stores"
+    ],
+    "params": {
+     "strong": false
+    },
+    "source_span": "Experience with ML tooling such as Kubeflow, MLflow or feature stores is a plus"
+   },
+   {
+    "id": "sre",
+    "kind": "preference",
+    "type": "skill",
+    "text": "background in SRE, DevOps or infrastructure engineering",
+    "terms": [
+     "sre",
+     "devops",
+     "infrastructure"
+    ],
+    "params": {
+     "strong": false
+    },
+    "source_span": "strong SRE, DevOps or infrastructure engineers who want to move into ML platform work are welcome"
+   }
+  ],
+  "clarifying_questions": [],
+  "unknowns": [],
+  "assumptions": [
+   "Remote work is allowed from any location within India.",
+   "The role title is inferred as MLOps / ML platform engineer.",
+   "Is there a preferred cloud provider (e.g., AWS, GCP, Azure) for the ML platform? -> assumed: any (not a blocking gap, so not asked)"
+  ],
+  "flags": [],
+  "locked": true,
+  "version": 1
+ },
+ "pending_proposal": null,
+ "proposals": [],
+ "approvals": [],
+ "budget_usage": {
+  "steps": 1,
+  "llm_calls": 20,
+  "tokens": 19570,
+  "cost_usd": 0.003601,
+  "elapsed_s": 184.094,
+  "limits": {
+   "max_steps": 15,
+   "max_llm_calls": 25,
+   "max_tokens": 80000,
+   "max_cost_usd": 0.05,
+   "max_wall_s": 180.0
+  }
+ },
+ "shortlist_version": 1,
+ "strategy_history": [],
+ "decisions": []
+}

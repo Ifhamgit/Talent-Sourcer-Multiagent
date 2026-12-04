@@ -1,0 +1,225 @@
+{
+ "run_id": "run_29e0ec6d43dc",
+ "state": "awaiting_approval",
+ "variant": "improved",
+ "llm_mode": "live",
+ "brief": {
+  "id": "b4",
+  "text": "Senior Rust engineer in Chennai with 6+ years who has built low-latency trading or matching-engine systems in production, plus hands-on kernel-bypass networking (DPDK or similar)."
+ },
+ "spec": {
+  "requirements": [
+   {
+    "id": "senior_rust_engineer",
+    "kind": "inferred",
+    "type": "title",
+    "text": "Senior Rust engineer",
+    "terms": [],
+    "params": {},
+    "source_span": "Senior Rust engineer"
+   },
+   {
+    "id": "location",
+    "kind": "must",
+    "type": "location",
+    "text": "Chennai",
+    "terms": [],
+    "params": {
+     "cities": [
+      "chennai"
+     ],
+     "remote_country": null
+    },
+    "source_span": "Chennai"
+   },
+   {
+    "id": "years",
+    "kind": "must",
+    "type": "years",
+    "text": "6+ years",
+    "terms": [],
+    "params": {
+     "min": 6,
+     "max": null
+    },
+    "source_span": "6+ years"
+   },
+   {
+    "id": "rust",
+    "kind": "must",
+    "type": "skill",
+    "text": "Rust",
+    "terms": [
+     "rust"
+    ],
+    "params": {
+     "strong": true
+    },
+    "source_span": "Rust engineer"
+   },
+   {
+    "id": "low_latency_trading",
+    "kind": "must",
+    "type": "skill",
+    "text": "Low‑latency trading or matching‑engine systems",
+    "terms": [
+     "low_latency_trading"
+    ],
+    "params": {
+     "strong": true
+    },
+    "source_span": "low-latency trading or matching-engine systems"
+   },
+   {
+    "id": "kernel_bypass",
+    "kind": "must",
+    "type": "skill",
+    "text": "DPDK (kernel‑bypass networking)",
+    "terms": [
+     "kernel_bypass"
+    ],
+    "params": {
+     "strong": true
+    },
+    "source_span": "DPDK"
+   }
+  ],
+  "clarifying_questions": [],
+  "unknowns": [],
+  "assumptions": [
+   "'Senior Rust engineer' kept as inferred (cannot be verified as a hard filter)"
+  ],
+  "flags": [],
+  "locked": true,
+  "version": 1
+ },
+ "pending_proposal": null,
+ "proposals": [
+  {
+   "proposal_id": "prop_9417aaf1",
+   "req_id": "rust",
+   "change": {
+    "type": "add_adjacent_terms",
+    "add_terms": [
+     "cpp",
+     "c"
+    ],
+    "from_terms": [
+     "rust"
+    ]
+   },
+   "text": "Accept adjacent skills ['cpp', 'c'] for must-have 'Rust'",
+   "proposed_by": "agent",
+   "justification": "kernel_bypass blocks 57% of candidates and no new results, so relax or replace this requirement",
+   "spec_version": 1,
+   "decision": "rejected",
+   "approver": "eval-recruiter",
+   "reason": "keep strict brief for metric runs",
+   "at": 1796397033.030139
+  }
+ ],
+ "approvals": [
+  {
+   "target": "proposal",
+   "approver": "eval-recruiter",
+   "at": 1796397033.030139,
+   "shortlist_version": 1,
+   "spec_version": 1,
+   "proposal_id": "prop_9417aaf1",
+   "decision": "rejected"
+  }
+ ],
+ "budget_usage": {
+  "steps": 4,
+  "llm_calls": 7,
+  "tokens": 5766,
+  "cost_usd": 0.001461,
+  "elapsed_s": 7.047,
+  "limits": {
+   "max_steps": 15,
+   "max_llm_calls": 12,
+   "max_tokens": 40000,
+   "max_cost_usd": 0.05,
+   "max_wall_s": 180.0
+  }
+ },
+ "shortlist_version": 2,
+ "strategy_history": [
+  {
+   "step": 1,
+   "action": "reorder_by_bottleneck",
+   "from": {
+    "name": "S0",
+    "expansion": "none",
+    "lead_req": null,
+    "mode": "lexical",
+    "city_filter": true,
+    "years_filter": false
+   },
+   "to": {
+    "name": "S1",
+    "expansion": "synonyms",
+    "lead_req": "kernel_bypass",
+    "mode": "lexical",
+    "city_filter": true,
+    "years_filter": false
+   },
+   "trigger": [
+    "EXHAUSTED_RESULTS",
+    "BOTTLENECK"
+   ],
+   "reason": "kernel_bypass is the bottleneck blocking many candidates",
+   "chooser": "llm"
+  },
+  {
+   "step": 2,
+   "action": "broaden_synonyms",
+   "from": {
+    "name": "S1",
+    "expansion": "synonyms",
+    "lead_req": "kernel_bypass",
+    "mode": "lexical",
+    "city_filter": true,
+    "years_filter": false
+   },
+   "to": {
+    "name": "S2",
+    "expansion": "synonyms",
+    "lead_req": "kernel_bypass",
+    "mode": "lexical",
+    "city_filter": true,
+    "years_filter": false
+   },
+   "trigger": [
+    "LOW_RESULTS",
+    "STAGNATION",
+    "EXHAUSTED_RESULTS",
+    "BOTTLENECK"
+   ],
+   "reason": "BOTTLENECK on kernel_bypass and LOW_RESULTS; need more synonyms to find candidates",
+   "chooser": "llm"
+  }
+ ],
+ "decisions": [
+  {
+   "step": 1,
+   "action": "reorder_by_bottleneck",
+   "chooser": "llm"
+  },
+  {
+   "step": 2,
+   "action": "broaden_synonyms",
+   "chooser": "llm"
+  },
+  {
+   "step": 3,
+   "action": "propose_requirement_change",
+   "chooser": "llm"
+  },
+  {
+   "step": 4,
+   "action": "stop",
+   "chooser": "code"
+  }
+ ]
+}

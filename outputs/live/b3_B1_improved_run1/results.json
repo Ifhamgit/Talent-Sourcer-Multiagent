@@ -1,0 +1,1338 @@
+{
+ "shortlist": [
+  {
+   "rank": 1,
+   "profile_id": "P156",
+   "name": "Shreya Mehta",
+   "verdicts": [
+    {
+     "req_id": "location",
+     "requirement": "based in Hyderabad or Pune (hybrid)",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P156:city",
+       "source_path": "city",
+       "quote": "Hyderabad",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "Needs 8+ years overall",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P156:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2023-04",
+       "company": "Paynova",
+       "start": "2023-04",
+       "end": null,
+       "score": null
+      },
+      {
+       "unit_id": "P156:jobs[1].start",
+       "source_path": "jobs[1].start",
+       "quote": "2022-04",
+       "company": "Ridewell",
+       "start": "2022-04",
+       "end": "2023-03",
+       "score": null
+      },
+      {
+       "unit_id": "P156:jobs[2].start",
+       "source_path": "jobs[2].start",
+       "quote": "2015-12",
+       "company": "Orbis Analytics",
+       "start": "2015-12",
+       "end": "2022-03",
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "11.1 years from job history; claims 11",
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "spark",
+     "requirement": "hands‑on Spark and Airflow in production",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P156:9",
+       "source_path": "jobs[0].description",
+       "quote": "Built Spark batch and streaming jobs in production processing 5 TB a day for search analytics.",
+       "company": "Paynova",
+       "start": "2023-04",
+       "end": null,
+       "score": 0.998
+      },
+      {
+       "unit_id": "P156:16",
+       "source_path": "jobs[1].description",
+       "quote": "Wrote Scala Spark jobs for order tracking aggregation.",
+       "company": "Ridewell",
+       "start": "2022-04",
+       "end": "2023-03",
+       "score": 0.993
+      },
+      {
+       "unit_id": "P156:15",
+       "source_path": "jobs[1].description",
+       "quote": "Wrote Spark jobs for reporting.",
+       "company": "Ridewell",
+       "start": "2022-04",
+       "end": "2023-03",
+       "score": 0.985
+      }
+     ],
+     "confidence": 0.998,
+     "strength": 1.0,
+     "note": "57 months across 2 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "airflow",
+     "requirement": "hands‑on Spark and Airflow in production",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P156:10",
+       "source_path": "jobs[0].description",
+       "quote": "Built and operated the Apache Airflow platform scheduling all production data pipelines.",
+       "company": "Paynova",
+       "start": "2023-04",
+       "end": null,
+       "score": 0.999
+      }
+     ],
+     "confidence": 0.999,
+     "strength": 0.949,
+     "note": "45 months across 1 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "leadership",
+     "requirement": "must have led a team of at least 3 engineers",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P156:11",
+       "source_path": "jobs[0].description",
+       "quote": "Led a team of 5 data engineers, running hiring, reviews and roadmap.",
+       "company": "Paynova",
+       "start": "2023-04",
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.9,
+     "strength": 1.0,
+     "note": "team of 5",
+     "decided_by": "rule"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "gdpr",
+     "text": "GDPR or data‑privacy experience is preferred",
+     "weight": 1.0,
+     "hit": true,
+     "why": "Built PII masking and data privacy controls to meet DPDP and GDPR audits."
+    },
+    {
+     "req_id": "scala",
+     "text": "Scala is a plus",
+     "weight": 1.0,
+     "hit": true,
+     "why": "Wrote Scala Spark jobs for order tracking aggregation."
+    }
+   ],
+   "score": 0.9929,
+   "confidence": 0.959,
+   "confidence_level": "high",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "5/5 must-haves met; hands‑on Spark and Airflow in production: “Built Spark batch and streaming jobs in production processing 5 TB a day for search analytics.” (Paynova, 2023-04–now); hands‑on Spark and Airflow in production: “Built and operated the Apache Airflow platform scheduling all production data pipelines.” (Paynova, 2023-04–now); preferences: gdpr, scala",
+   "bucket": "qualified",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "rank": 2,
+   "profile_id": "P173",
+   "name": "Deepak Iyer",
+   "verdicts": [
+    {
+     "req_id": "location",
+     "requirement": "based in Hyderabad or Pune (hybrid)",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P173:city",
+       "source_path": "city",
+       "quote": "Hyderabad",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "Needs 8+ years overall",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P173:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2023-07",
+       "company": "Foodlane",
+       "start": "2023-07",
+       "end": null,
+       "score": null
+      },
+      {
+       "unit_id": "P173:jobs[1].start",
+       "source_path": "jobs[1].start",
+       "quote": "2021-06",
+       "company": "Fintrixa",
+       "start": "2021-06",
+       "end": "2023-06",
+       "score": null
+      },
+      {
+       "unit_id": "P173:jobs[2].start",
+       "source_path": "jobs[2].start",
+       "quote": "2014-08",
+       "company": "Ridewell",
+       "start": "2014-08",
+       "end": "2021-05",
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "12.4 years from job history; claims 12",
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "spark",
+     "requirement": "hands‑on Spark and Airflow in production",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P173:8",
+       "source_path": "jobs[0].description",
+       "quote": "Designed and tuned production Apache Spark pipelines feeding the analytics warehouse.",
+       "company": "Foodlane",
+       "start": "2023-07",
+       "end": null,
+       "score": 0.999
+      },
+      {
+       "unit_id": "P173:14",
+       "source_path": "jobs[1].description",
+       "quote": "Wrote Spark jobs for reporting.",
+       "company": "Fintrixa",
+       "start": "2021-06",
+       "end": "2023-06",
+       "score": 0.986
+      }
+     ],
+     "confidence": 0.999,
+     "strength": 1.0,
+     "note": "67 months across 2 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "airflow",
+     "requirement": "hands‑on Spark and Airflow in production",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P173:9",
+       "source_path": "jobs[0].description",
+       "quote": "Owned Airflow orchestration in production: 8+ DAGs with SLAs, retries and alerting.",
+       "company": "Foodlane",
+       "start": "2023-07",
+       "end": null,
+       "score": 0.998
+      }
+     ],
+     "confidence": 0.998,
+     "strength": 0.928,
+     "note": "42 months across 1 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "leadership",
+     "requirement": "must have led a team of at least 3 engineers",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P173:10",
+       "source_path": "jobs[0].description",
+       "quote": "Led a team of 6 data engineers, running hiring, reviews and roadmap.",
+       "company": "Foodlane",
+       "start": "2023-07",
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.9,
+     "strength": 1.0,
+     "note": "team of 6",
+     "decided_by": "rule"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "gdpr",
+     "text": "GDPR or data‑privacy experience is preferred",
+     "weight": 1.0,
+     "hit": true,
+     "why": "Built PII masking and data privacy controls to meet DPDP and GDPR audits."
+    },
+    {
+     "req_id": "scala",
+     "text": "Scala is a plus",
+     "weight": 1.0,
+     "hit": false,
+     "why": ""
+    }
+   ],
+   "score": 0.8399,
+   "confidence": 0.959,
+   "confidence_level": "high",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "5/5 must-haves met; hands‑on Spark and Airflow in production: “Designed and tuned production Apache Spark pipelines feeding the analytics warehouse.” (Foodlane, 2023-07–now); hands‑on Spark and Airflow in production: “Owned Airflow orchestration in production: 8+ DAGs with SLAs, retries and alerting.” (Foodlane, 2023-07–now); preferences: gdpr",
+   "bucket": "qualified",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "rank": 3,
+   "profile_id": "P180",
+   "name": "Zoya Pandey",
+   "verdicts": [
+    {
+     "req_id": "location",
+     "requirement": "based in Hyderabad or Pune (hybrid)",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P180:city",
+       "source_path": "city",
+       "quote": "Pune",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "Needs 8+ years overall",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P180:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2025-12",
+       "company": "Shipfast Logistics",
+       "start": "2025-12",
+       "end": null,
+       "score": null
+      },
+      {
+       "unit_id": "P180:jobs[1].start",
+       "source_path": "jobs[1].start",
+       "quote": "2022-12",
+       "company": "Ridewell",
+       "start": "2022-12",
+       "end": "2025-11",
+       "score": null
+      },
+      {
+       "unit_id": "P180:jobs[2].start",
+       "source_path": "jobs[2].start",
+       "quote": "2016-12",
+       "company": "Travelique",
+       "start": "2016-12",
+       "end": "2022-11",
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "10.1 years from job history; claims 10",
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "spark",
+     "requirement": "hands‑on Spark and Airflow in production",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P180:8",
+       "source_path": "jobs[0].description",
+       "quote": "Built Spark batch and streaming jobs in production processing 3 TB a day for notifications analytics.",
+       "company": "Shipfast Logistics",
+       "start": "2025-12",
+       "end": null,
+       "score": 0.996
+      },
+      {
+       "unit_id": "P180:14",
+       "source_path": "jobs[1].description",
+       "quote": "Wrote Scala Spark jobs for notifications aggregation.",
+       "company": "Ridewell",
+       "start": "2022-12",
+       "end": "2025-11",
+       "score": 0.993
+      },
+      {
+       "unit_id": "P180:13",
+       "source_path": "jobs[1].description",
+       "quote": "Wrote Spark jobs for reporting.",
+       "company": "Ridewell",
+       "start": "2022-12",
+       "end": "2025-11",
+       "score": 0.987
+      }
+     ],
+     "confidence": 0.996,
+     "strength": 0.973,
+     "note": "49 months across 2 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "airflow",
+     "requirement": "hands‑on Spark and Airflow in production",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P180:9",
+       "source_path": "jobs[0].description",
+       "quote": "Owned Airflow orchestration in production: 40+ DAGs with SLAs, retries and alerting.",
+       "company": "Shipfast Logistics",
+       "start": "2025-12",
+       "end": null,
+       "score": 0.998
+      }
+     ],
+     "confidence": 0.998,
+     "strength": 0.735,
+     "note": "13 months across 1 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "leadership",
+     "requirement": "must have led a team of at least 3 engineers",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P180:10",
+       "source_path": "jobs[0].description",
+       "quote": "Led a team of 4 data engineers, running hiring, reviews and roadmap.",
+       "company": "Shipfast Logistics",
+       "start": "2025-12",
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.9,
+     "strength": 1.0,
+     "note": "team of 4",
+     "decided_by": "rule"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "gdpr",
+     "text": "GDPR or data‑privacy experience is preferred",
+     "weight": 1.0,
+     "hit": false,
+     "why": ""
+    },
+    {
+     "req_id": "scala",
+     "text": "Scala is a plus",
+     "weight": 1.0,
+     "hit": true,
+     "why": "Wrote Scala Spark jobs for notifications aggregation."
+    }
+   ],
+   "score": 0.8091,
+   "confidence": 0.959,
+   "confidence_level": "high",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "5/5 must-haves met; hands‑on Spark and Airflow in production: “Built Spark batch and streaming jobs in production processing 3 TB a day for notifications analytics.” (Shipfast Logistics, 2025-12–now); hands‑on Spark and Airflow in production: “Owned Airflow orchestration in production: 40+ DAGs with SLAs, retries and alerting.” (Shipfast Logistics, 2025-12–now); preferences: scala",
+   "bucket": "qualified",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "rank": 4,
+   "profile_id": "P242",
+   "name": "Leela Nair",
+   "verdicts": [
+    {
+     "req_id": "location",
+     "requirement": "based in Hyderabad or Pune (hybrid)",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P242:city",
+       "source_path": "city",
+       "quote": "Hyderabad",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "Needs 8+ years overall",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P242:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2024-05",
+       "company": "Infonetic Services",
+       "start": "2024-05",
+       "end": null,
+       "score": null
+      },
+      {
+       "unit_id": "P242:jobs[1].start",
+       "source_path": "jobs[1].start",
+       "quote": "2017-04",
+       "company": "Nimbus Outsourcing",
+       "start": "2017-04",
+       "end": "2024-04",
+       "score": null
+      },
+      {
+       "unit_id": "P242:jobs[2].start",
+       "source_path": "jobs[2].start",
+       "quote": "2015-05",
+       "company": "Cognivance Solutions",
+       "start": "2015-05",
+       "end": "2017-03",
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "11.7 years from job history; claims 12",
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "spark",
+     "requirement": "hands‑on Spark and Airflow in production",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P242:7",
+       "source_path": "jobs[0].description",
+       "quote": "Designed and tuned production Apache Spark pipelines feeding the analytics warehouse.",
+       "company": "Infonetic Services",
+       "start": "2024-05",
+       "end": null,
+       "score": 0.998
+      },
+      {
+       "unit_id": "P242:12",
+       "source_path": "jobs[1].description",
+       "quote": "Wrote Spark jobs for reporting.",
+       "company": "Nimbus Outsourcing",
+       "start": "2017-04",
+       "end": "2024-04",
+       "score": 0.989
+      }
+     ],
+     "confidence": 0.998,
+     "strength": 1.0,
+     "note": "117 months across 2 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "airflow",
+     "requirement": "hands‑on Spark and Airflow in production",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P242:8",
+       "source_path": "jobs[0].description",
+       "quote": "Built and operated the Apache Airflow platform scheduling all production data pipelines.",
+       "company": "Infonetic Services",
+       "start": "2024-05",
+       "end": null,
+       "score": 0.998
+      }
+     ],
+     "confidence": 0.998,
+     "strength": 0.862,
+     "note": "32 months across 1 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "leadership",
+     "requirement": "must have led a team of at least 3 engineers",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P242:9",
+       "source_path": "jobs[0].description",
+       "quote": "Led a team of 5 data engineers, running hiring, reviews and roadmap.",
+       "company": "Infonetic Services",
+       "start": "2024-05",
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.9,
+     "strength": 1.0,
+     "note": "team of 5",
+     "decided_by": "rule"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "gdpr",
+     "text": "GDPR or data‑privacy experience is preferred",
+     "weight": 1.0,
+     "hit": false,
+     "why": ""
+    },
+    {
+     "req_id": "scala",
+     "text": "Scala is a plus",
+     "weight": 1.0,
+     "hit": false,
+     "why": ""
+    }
+   ],
+   "score": 0.6807,
+   "confidence": 0.959,
+   "confidence_level": "high",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "5/5 must-haves met; hands‑on Spark and Airflow in production: “Designed and tuned production Apache Spark pipelines feeding the analytics warehouse.” (Infonetic Services, 2024-05–now); hands‑on Spark and Airflow in production: “Built and operated the Apache Airflow platform scheduling all production data pipelines.” (Infonetic Services, 2024-05–now)",
+   "bucket": "qualified",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "rank": 5,
+   "profile_id": "P018",
+   "name": "Siddharth Kulkarni",
+   "verdicts": [
+    {
+     "req_id": "location",
+     "requirement": "based in Hyderabad or Pune (hybrid)",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P018:city",
+       "source_path": "city",
+       "quote": "Secunderabad",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "Needs 8+ years overall",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P018:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2025-06",
+       "company": "Trailmint",
+       "start": "2025-06",
+       "end": null,
+       "score": null
+      },
+      {
+       "unit_id": "P018:jobs[1].start",
+       "source_path": "jobs[1].start",
+       "quote": "2018-11",
+       "company": "Streamora",
+       "start": "2018-11",
+       "end": "2025-05",
+       "score": null
+      },
+      {
+       "unit_id": "P018:jobs[2].start",
+       "source_path": "jobs[2].start",
+       "quote": "2017-01",
+       "company": "Cloudnook",
+       "start": "2017-01",
+       "end": "2018-10",
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "10.0 years from job history; claims 10",
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "spark",
+     "requirement": "hands‑on Spark and Airflow in production",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P018:7",
+       "source_path": "jobs[0].description",
+       "quote": "Designed and tuned production Apache Spark pipelines feeding the analytics warehouse.",
+       "company": "Trailmint",
+       "start": "2025-06",
+       "end": null,
+       "score": 0.998
+      },
+      {
+       "unit_id": "P018:12",
+       "source_path": "jobs[1].description",
+       "quote": "Wrote Spark jobs for reporting.",
+       "company": "Streamora",
+       "start": "2018-11",
+       "end": "2025-05",
+       "score": 0.989
+      }
+     ],
+     "confidence": 0.998,
+     "strength": 1.0,
+     "note": "98 months across 2 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "airflow",
+     "requirement": "hands‑on Spark and Airflow in production",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P018:8",
+       "source_path": "jobs[0].description",
+       "quote": "Owned Airflow orchestration in production: 8+ DAGs with SLAs, retries and alerting.",
+       "company": "Trailmint",
+       "start": "2025-06",
+       "end": null,
+       "score": 0.998
+      }
+     ],
+     "confidence": 0.998,
+     "strength": 0.775,
+     "note": "19 months across 1 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "leadership",
+     "requirement": "must have led a team of at least 3 engineers",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P018:9",
+       "source_path": "jobs[0].description",
+       "quote": "Led a team of 7 data engineers, running hiring, reviews and roadmap.",
+       "company": "Trailmint",
+       "start": "2025-06",
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.9,
+     "strength": 1.0,
+     "note": "team of 7",
+     "decided_by": "rule"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "gdpr",
+     "text": "GDPR or data‑privacy experience is preferred",
+     "weight": 1.0,
+     "hit": false,
+     "why": ""
+    },
+    {
+     "req_id": "scala",
+     "text": "Scala is a plus",
+     "weight": 1.0,
+     "hit": false,
+     "why": ""
+    }
+   ],
+   "score": 0.6685,
+   "confidence": 0.959,
+   "confidence_level": "high",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "5/5 must-haves met; hands‑on Spark and Airflow in production: “Designed and tuned production Apache Spark pipelines feeding the analytics warehouse.” (Trailmint, 2025-06–now); hands‑on Spark and Airflow in production: “Owned Airflow orchestration in production: 8+ DAGs with SLAs, retries and alerting.” (Trailmint, 2025-06–now)",
+   "bucket": "qualified",
+   "feedback_adjustment": 0.0
+  }
+ ],
+ "also_qualified": [
+  "P201"
+ ],
+ "provisional": [
+  {
+   "profile_id": "P189",
+   "name": "Vivek Patel",
+   "verdicts": [
+    {
+     "req_id": "location",
+     "requirement": "based in Hyderabad or Pune (hybrid)",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P189:city",
+       "source_path": "city",
+       "quote": "Hyderabad",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "Needs 8+ years overall",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P189:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2021-12",
+       "company": "Orbis Analytics",
+       "start": "2021-12",
+       "end": null,
+       "score": null
+      },
+      {
+       "unit_id": "P189:jobs[1].start",
+       "source_path": "jobs[1].start",
+       "quote": "2020-09",
+       "company": "Cloudnook",
+       "start": "2020-09",
+       "end": "2021-11",
+       "score": null
+      },
+      {
+       "unit_id": "P189:jobs[2].start",
+       "source_path": "jobs[2].start",
+       "quote": "2014-02",
+       "company": "Streamora",
+       "start": "2014-02",
+       "end": "2020-08",
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "12.9 years from job history; claims 13",
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "spark",
+     "requirement": "hands‑on Spark and Airflow in production",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P189:7",
+       "source_path": "jobs[0].description",
+       "quote": "Built Spark batch and streaming jobs in production processing 8 TB a day for search analytics.",
+       "company": "Orbis Analytics",
+       "start": "2021-12",
+       "end": null,
+       "score": 0.998
+      }
+     ],
+     "confidence": 0.998,
+     "strength": 1.0,
+     "note": "76 months across 2 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "airflow",
+     "requirement": "hands‑on Spark and Airflow in production",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P189:8",
+       "source_path": "jobs[0].description",
+       "quote": "Built and operated the Apache Airflow platform scheduling all production data pipelines.",
+       "company": "Orbis Analytics",
+       "start": "2021-12",
+       "end": null,
+       "score": 0.999
+      }
+     ],
+     "confidence": 0.999,
+     "strength": 1.0,
+     "note": "61 months across 1 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "leadership",
+     "requirement": "must have led a team of at least 3 engineers",
+     "status": "unknown",
+     "reason_code": "no_team_size",
+     "evidence": [
+      {
+       "unit_id": "P189:9",
+       "source_path": "jobs[0].description",
+       "quote": "Tech lead for the ingestion squad.",
+       "company": "Orbis Analytics",
+       "start": "2021-12",
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.5,
+     "strength": 0.0,
+     "note": null,
+     "decided_by": "rule"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "gdpr",
+     "text": "GDPR or data‑privacy experience is preferred",
+     "weight": 1.0,
+     "hit": false,
+     "why": ""
+    },
+    {
+     "req_id": "scala",
+     "text": "Scala is a plus",
+     "weight": 1.0,
+     "hit": false,
+     "why": ""
+    }
+   ],
+   "score": 0.56,
+   "confidence": 0.879,
+   "confidence_level": "high",
+   "uncertainty": [
+    "must have led a team of at least 3 engineers: unknown (no team size)"
+   ],
+   "flags": [],
+   "rationale": "4/5 must-haves met; hands‑on Spark and Airflow in production: “Built Spark batch and streaming jobs in production processing 8 TB a day for search analytics.” (Orbis Analytics, 2021-12–now); hands‑on Spark and Airflow in production: “Built and operated the Apache Airflow platform scheduling all production data pipelines.” (Orbis Analytics, 2021-12–now); needs confirmation: must have led a team of at least 3 engineers",
+   "bucket": "provisional",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "profile_id": "P250",
+   "name": "Lakshmi Okafor",
+   "verdicts": [
+    {
+     "req_id": "location",
+     "requirement": "based in Hyderabad or Pune (hybrid)",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P250:city",
+       "source_path": "city",
+       "quote": "Hyderabad",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "Needs 8+ years overall",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P250:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2020-07",
+       "company": "Travelique",
+       "start": "2020-07",
+       "end": null,
+       "score": null
+      },
+      {
+       "unit_id": "P250:jobs[1].start",
+       "source_path": "jobs[1].start",
+       "quote": "2019-07",
+       "company": "Kartique",
+       "start": "2019-07",
+       "end": "2020-06",
+       "score": null
+      },
+      {
+       "unit_id": "P250:jobs[2].start",
+       "source_path": "jobs[2].start",
+       "quote": "2015-01",
+       "company": "Streamora",
+       "start": "2015-01",
+       "end": "2019-06",
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "12.0 years from job history; claims 12",
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "spark",
+     "requirement": "hands‑on Spark and Airflow in production",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P250:7",
+       "source_path": "jobs[0].description",
+       "quote": "Designed and tuned production Apache Spark pipelines feeding the analytics warehouse.",
+       "company": "Travelique",
+       "start": "2020-07",
+       "end": null,
+       "score": 0.999
+      }
+     ],
+     "confidence": 0.999,
+     "strength": 1.0,
+     "note": "90 months across 2 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "airflow",
+     "requirement": "hands‑on Spark and Airflow in production",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P250:8",
+       "source_path": "jobs[0].description",
+       "quote": "Owned Airflow orchestration in production: 20+ DAGs with SLAs, retries and alerting.",
+       "company": "Travelique",
+       "start": "2020-07",
+       "end": null,
+       "score": 0.998
+      }
+     ],
+     "confidence": 0.998,
+     "strength": 1.0,
+     "note": "78 months across 1 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "leadership",
+     "requirement": "must have led a team of at least 3 engineers",
+     "status": "unknown",
+     "reason_code": "no_team_size",
+     "evidence": [
+      {
+       "unit_id": "P250:9",
+       "source_path": "jobs[0].description",
+       "quote": "Acted as team lead for the pipelines workstream.",
+       "company": "Travelique",
+       "start": "2020-07",
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.5,
+     "strength": 0.0,
+     "note": null,
+     "decided_by": "rule"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "gdpr",
+     "text": "GDPR or data‑privacy experience is preferred",
+     "weight": 1.0,
+     "hit": false,
+     "why": ""
+    },
+    {
+     "req_id": "scala",
+     "text": "Scala is a plus",
+     "weight": 1.0,
+     "hit": false,
+     "why": ""
+    }
+   ],
+   "score": 0.56,
+   "confidence": 0.879,
+   "confidence_level": "high",
+   "uncertainty": [
+    "must have led a team of at least 3 engineers: unknown (no team size)"
+   ],
+   "flags": [],
+   "rationale": "4/5 must-haves met; hands‑on Spark and Airflow in production: “Designed and tuned production Apache Spark pipelines feeding the analytics warehouse.” (Travelique, 2020-07–now); hands‑on Spark and Airflow in production: “Owned Airflow orchestration in production: 20+ DAGs with SLAs, retries and alerting.” (Travelique, 2020-07–now); needs confirmation: must have led a team of at least 3 engineers",
+   "bucket": "provisional",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "profile_id": "P216",
+   "name": "Nisha Fernandes",
+   "verdicts": [
+    {
+     "req_id": "location",
+     "requirement": "based in Hyderabad or Pune (hybrid)",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P216:city",
+       "source_path": "city",
+       "quote": "Hyderabad",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "Needs 8+ years overall",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P216:jobs[1].start",
+       "source_path": "jobs[1].start",
+       "quote": "2023-04",
+       "company": "Mobilico",
+       "start": "2023-04",
+       "end": "2025-10",
+       "score": null
+      },
+      {
+       "unit_id": "P216:jobs[2].start",
+       "source_path": "jobs[2].start",
+       "quote": "2016-02",
+       "company": "Foodlane",
+       "start": "2016-02",
+       "end": "2023-03",
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "9.8 years from job history; claims 11",
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "spark",
+     "requirement": "hands‑on Spark and Airflow in production",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P216:12",
+       "source_path": "jobs[1].description",
+       "quote": "Wrote Spark jobs for reporting.",
+       "company": "Mobilico",
+       "start": "2023-04",
+       "end": "2025-10",
+       "score": 0.987
+      }
+     ],
+     "confidence": 0.987,
+     "strength": 0.677,
+     "note": "31 months across 1 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "airflow",
+     "requirement": "hands‑on Spark and Airflow in production",
+     "status": "unknown",
+     "reason_code": "contradiction",
+     "evidence": [
+      {
+       "unit_id": "P216:8",
+       "source_path": "jobs[0].description",
+       "quote": "Owned Airflow orchestration in production: 20+ DAGs with SLAs, retries and alerting.",
+       "company": "Healthora",
+       "start": "2027-02",
+       "end": null,
+       "score": 0.997
+      }
+     ],
+     "confidence": 0.5,
+     "strength": 0.0,
+     "note": "only evidence is in a job with invalid dates",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "leadership",
+     "requirement": "must have led a team of at least 3 engineers",
+     "status": "unknown",
+     "reason_code": "contradiction",
+     "evidence": [
+      {
+       "unit_id": "P216:9",
+       "source_path": "jobs[0].description",
+       "quote": "Led a team of 5 data engineers, running hiring, reviews and roadmap.",
+       "company": "Healthora",
+       "start": "2027-02",
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.4,
+     "strength": 0.0,
+     "note": null,
+     "decided_by": "rule"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "gdpr",
+     "text": "GDPR or data‑privacy experience is preferred",
+     "weight": 1.0,
+     "hit": false,
+     "why": ""
+    },
+    {
+     "req_id": "scala",
+     "text": "Scala is a plus",
+     "weight": 1.0,
+     "hit": false,
+     "why": ""
+    }
+   ],
+   "score": 0.3748,
+   "confidence": 0.707,
+   "confidence_level": "medium",
+   "uncertainty": [
+    "hands‑on Spark and Airflow in production: unknown (contradiction)",
+    "must have led a team of at least 3 engineers: unknown (contradiction)",
+    "some job dates are invalid; those jobs were not counted"
+   ],
+   "flags": [
+    "date_contradictions"
+   ],
+   "rationale": "3/5 must-haves met; hands‑on Spark and Airflow in production: “Wrote Spark jobs for reporting.” (Mobilico, 2023-04–2025-10); needs confirmation: hands‑on Spark and Airflow in production, must have led a team of at least 3 engineers",
+   "bucket": "provisional",
+   "feedback_adjustment": 0.0
+  }
+ ],
+ "excluded_count": 4,
+ "excluded_reasons": {
+  "airflow:stale": 1,
+  "years:out_of_range": 1,
+  "leadership:out_of_range": 1,
+  "airflow:absent": 1
+ },
+ "excluded_ids": [
+  "P162",
+  "P203",
+  "P219",
+  "P249"
+ ],
+ "stop_reason": "enough_qualified",
+ "flags": [],
+ "unassessable": [],
+ "totals": {
+  "llm_calls": 2,
+  "tokens_in": 1184,
+  "tokens_out": 1164,
+  "cost_usd": 0.00074033,
+  "tool_calls": 14,
+  "llm_latency_ms": 3890.74,
+  "fallbacks": 0,
+  "strategy_changes": 0
+ },
+ "metrics": {
+  "ndcg5": 1.0,
+  "violations_total": 0,
+  "verdict_agreement": 1.0,
+  "exact_quote_rate": 1.0,
+  "supported_quote_rate": 1.0,
+  "tokens": 2348,
+  "llm_calls": 2,
+  "latency_s": 11.841
+ }
+}

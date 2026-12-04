@@ -1,5 +1,5 @@
 {
- "run_id": "run_04eb74b8e8b8",
+ "run_id": "run_616834ac2102",
  "state": "approved",
  "version": 3,
  "variant": "improved",
@@ -167,7 +167,7 @@
   "llm_calls": 0,
   "tokens": 0,
   "cost_usd": 0.0,
-  "elapsed_s": 0.407,
+  "elapsed_s": 0.437,
   "limits": {
    "max_steps": 15,
    "max_llm_calls": 12,
@@ -179,17 +179,17 @@
  "saved": {
   "saved": true,
   "newly_saved": true,
-  "run_id": "run_04eb74b8e8b8",
+  "run_id": "run_616834ac2102",
   "shortlist_version": 1,
   "candidates": 5,
   "approver": "recruiter",
-  "at": 1796391938.9250238
+  "at": 1796398432.8927567
  },
  "approvals": [
   {
    "target": "shortlist",
    "approver": "recruiter",
-   "at": 1796391938.9250238,
+   "at": 1796398432.8927567,
    "shortlist_version": 1,
    "spec_version": 1,
    "proposal_id": null,
@@ -198,6 +198,6 @@
  ],
  "proposals": [],
  "error": null,
- "created_at": 1796391938.415207,
- "updated_at": 1796391938.9250238
+ "created_at": 1796398432.3598258,
+ "updated_at": 1796398432.8927567
 }

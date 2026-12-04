@@ -1,0 +1,133 @@
+{
+ "run_id": "run_b05e1124e1ea",
+ "state": "awaiting_approval",
+ "variant": "improved",
+ "llm_mode": "live",
+ "brief": {
+  "id": "b5",
+  "text": "MLOps / ML platform engineer, Bengaluru or remote within India, 4+ years. Must have built and operated Kubernetes-based infrastructure and be strong in Python. Prior ML experience is not required: strong SRE, DevOps or infrastructure engineers who want to move into ML platform work are welcome. Experience with ML tooling such as Kubeflow, MLflow or feature stores is a plus."
+ },
+ "spec": {
+  "requirements": [
+   {
+    "id": "location",
+    "kind": "must",
+    "type": "location",
+    "text": "Bengaluru or remote within India",
+    "terms": [],
+    "params": {
+     "cities": [
+      "bengaluru"
+     ],
+     "remote_country": "india"
+    },
+    "source_span": "Bengaluru or remote within India"
+   },
+   {
+    "id": "years",
+    "kind": "must",
+    "type": "years",
+    "text": "4+ years",
+    "terms": [],
+    "params": {
+     "min": 4,
+     "max": null
+    },
+    "source_span": "4+ years"
+   },
+   {
+    "id": "kubernetes",
+    "kind": "must",
+    "type": "skill",
+    "text": "built and operated Kubernetes-based infrastructure",
+    "terms": [
+     "kubernetes"
+    ],
+    "params": {
+     "strong": true
+    },
+    "source_span": "built and operated Kubernetes-based infrastructure"
+   },
+   {
+    "id": "python",
+    "kind": "must",
+    "type": "skill",
+    "text": "strong in Python",
+    "terms": [
+     "python"
+    ],
+    "params": {
+     "strong": true
+    },
+    "source_span": "strong in Python"
+   },
+   {
+    "id": "ml_tooling",
+    "kind": "preference",
+    "type": "skill",
+    "text": "experience with ML tooling such as Kubeflow",
+    "terms": [
+     "ml_tooling"
+    ],
+    "params": {
+     "strong": false
+    },
+    "source_span": "Kubeflow"
+   },
+   {
+    "id": "feature_stores",
+    "kind": "preference",
+    "type": "skill",
+    "text": "experience with feature stores",
+    "terms": [
+     "feature stores"
+    ],
+    "params": {
+     "strong": false
+    },
+    "source_span": "feature stores"
+   }
+  ],
+  "clarifying_questions": [],
+  "unknowns": [],
+  "assumptions": [
+   "Remote work is allowed from any location within India.",
+   "The role title is MLOps / ML platform engineer.",
+   "Is experience with any specific feature store required? -> assumed: any (not a blocking gap, so not asked)"
+  ],
+  "flags": [],
+  "locked": true,
+  "version": 1
+ },
+ "pending_proposal": null,
+ "proposals": [],
+ "approvals": [],
+ "budget_usage": {
+  "steps": 2,
+  "llm_calls": 2,
+  "tokens": 2655,
+  "cost_usd": 0.000863,
+  "elapsed_s": 7.031,
+  "limits": {
+   "max_steps": 15,
+   "max_llm_calls": 12,
+   "max_tokens": 40000,
+   "max_cost_usd": 0.05,
+   "max_wall_s": 180.0
+  }
+ },
+ "shortlist_version": 1,
+ "strategy_history": [],
+ "decisions": [
+  {
+   "step": 1,
+   "action": "continue_paging",
+   "chooser": "code"
+  },
+  {
+   "step": 2,
+   "action": "stop",
+   "chooser": "code"
+  }
+ ]
+}

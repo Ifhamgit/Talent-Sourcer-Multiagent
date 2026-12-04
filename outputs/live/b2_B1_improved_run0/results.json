@@ -1,0 +1,57 @@
+{
+ "shortlist": [],
+ "also_qualified": [],
+ "provisional": [],
+ "excluded_count": 18,
+ "excluded_reasons": {
+  "distributed_systems:absent": 17,
+  "aws:absent": 6,
+  "python:absent": 3,
+  "python:stale": 2,
+  "aws:stale": 1,
+  "years:out_of_range": 1
+ },
+ "excluded_ids": [
+  "P007",
+  "P010",
+  "P013",
+  "P045",
+  "P058",
+  "P085",
+  "P099",
+  "P132",
+  "P150",
+  "P152",
+  "P166",
+  "P180",
+  "P191",
+  "P192",
+  "P193",
+  "P201",
+  "P225",
+  "P238"
+ ],
+ "stop_reason": "exhausted",
+ "flags": [],
+ "unassessable": [],
+ "totals": {
+  "llm_calls": 3,
+  "tokens_in": 1591,
+  "tokens_out": 592,
+  "cost_usd": 0.00059385,
+  "tool_calls": 21,
+  "llm_latency_ms": 3117.08,
+  "fallbacks": 0,
+  "strategy_changes": 2
+ },
+ "metrics": {
+  "ndcg5": 0.0,
+  "violations_total": 0,
+  "verdict_agreement": null,
+  "exact_quote_rate": null,
+  "supported_quote_rate": null,
+  "tokens": 2183,
+  "llm_calls": 3,
+  "latency_s": 3.634
+ }
+}

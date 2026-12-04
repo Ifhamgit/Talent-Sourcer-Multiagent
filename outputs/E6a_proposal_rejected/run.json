@@ -1,5 +1,5 @@
 {
- "run_id": "run_07f78fa0f376",
+ "run_id": "run_b069e1888a0a",
  "state": "awaiting_approval",
  "version": 3,
  "variant": "improved",
@@ -228,7 +228,7 @@
   "llm_calls": 0,
   "tokens": 0,
   "cost_usd": 0.0,
-  "elapsed_s": 0.015,
+  "elapsed_s": 0.046,
   "limits": {
    "max_steps": 15,
    "max_llm_calls": 12,
@@ -242,16 +242,16 @@
   {
    "target": "proposal",
    "approver": "hm",
-   "at": 1796391939.7650135,
+   "at": 1796398433.8568501,
    "shortlist_version": 1,
    "spec_version": 1,
-   "proposal_id": "prop_be6226ed",
+   "proposal_id": "prop_2013e37a",
    "decision": "rejected"
   }
  ],
  "proposals": [
   {
-   "proposal_id": "prop_be6226ed",
+   "proposal_id": "prop_2013e37a",
    "req_id": "rust",
    "change": {
     "type": "add_adjacent_terms",
@@ -270,10 +270,10 @@
    "decision": "rejected",
    "approver": "hm",
    "reason": "Rust essential",
-   "at": 1796391939.7650135
+   "at": 1796398433.8568501
   }
  ],
  "error": null,
- "created_at": 1796391939.7014644,
- "updated_at": 1796391939.7650135
+ "created_at": 1796398433.7554424,
+ "updated_at": 1796398433.8596787
 }

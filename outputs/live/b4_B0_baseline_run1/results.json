@@ -1,0 +1,286 @@
+{
+ "shortlist": [
+  {
+   "rank": 1,
+   "profile_id": "P110",
+   "name": "Tomás Patel",
+   "verdicts": [
+    {
+     "req_id": "location",
+     "requirement": "Chennai",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P110:llm",
+       "source_path": "city",
+       "quote": "\"city\": \"Madras\"",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "years",
+     "requirement": "6+ years",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P110:llm",
+       "source_path": "years_experience",
+       "quote": "\"years_experience\": 10",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "rust",
+     "requirement": "Rust",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P110:llm",
+       "source_path": "skills",
+       "quote": "\"skills\": [\"Rust\", \"Linux\", \"DPDK\", \"Networking\"]",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "low_latency_trading",
+     "requirement": "Low‑latency trading / matching‑engine systems",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P110:llm",
+       "source_path": "jobs[0].description",
+       "quote": "\"Designed lock-free Rust services for the low-latency trading path. Built exchange connectivity and the order matching engine for a high-frequency trading desk.\"",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "kernel_bypass",
+     "requirement": "Kernel‑bypass networking (DPDK or similar)",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P110:llm",
+       "source_path": "jobs[0].description",
+       "quote": "\"Implemented kernel-bypass networking with DPDK, reaching line rate on 25GbE.\"",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    }
+   ],
+   "preference_hits": [],
+   "score": 1.0,
+   "confidence": 0.7,
+   "confidence_level": "medium",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "All required skills, experience, location, and domain expertise are satisfied.",
+   "bucket": "qualified",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "rank": 2,
+   "profile_id": "P214",
+   "name": "Harsh Hegde",
+   "verdicts": [
+    {
+     "req_id": "location",
+     "requirement": "Chennai",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P214:llm",
+       "source_path": "city",
+       "quote": "\"city\": \"Chennai\"",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "years",
+     "requirement": "6+ years",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P214:llm",
+       "source_path": "years_experience",
+       "quote": "\"years_experience\": 10",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "rust",
+     "requirement": "Rust",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P214:llm",
+       "source_path": "skills",
+       "quote": "\"skills\": [\"Rust\", \"Linux\", \"DPDK\", \"Networking\"]",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "low_latency_trading",
+     "requirement": "Low‑latency trading / matching‑engine systems",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P214:llm",
+       "source_path": "jobs[0].description",
+       "quote": "\"Built a matching engine in Rust handling 12M orders per second with microsecond latency. Owned the low-latency trading gateway and order book for equity derivatives.\"",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    },
+    {
+     "req_id": "kernel_bypass",
+     "requirement": "Kernel‑bypass networking (DPDK or similar)",
+     "status": "met",
+     "reason_code": "llm_b0",
+     "evidence": [
+      {
+       "unit_id": "P214:llm",
+       "source_path": "jobs[0].description",
+       "quote": "\"Implemented kernel-bypass networking with DPDK, reaching line rate on 25GbE.\"",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.7,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "llm"
+    }
+   ],
+   "preference_hits": [],
+   "score": 1.0,
+   "confidence": 0.7,
+   "confidence_level": "medium",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "The candidate satisfies all must-have requirements with relevant experience and skill evidence.",
+   "bucket": "qualified",
+   "feedback_adjustment": 0.0
+  }
+ ],
+ "also_qualified": [],
+ "provisional": [],
+ "excluded_count": 7,
+ "excluded_reasons": {
+  "kernel_bypass:llm_b0": 4,
+  "rust:llm_b0": 3,
+  "low_latency_trading:llm_b0": 2
+ },
+ "excluded_ids": [
+  "P046",
+  "P063",
+  "P111",
+  "P135",
+  "P174",
+  "P178",
+  "P210"
+ ],
+ "stop_reason": "baseline_single_pass",
+ "flags": [],
+ "unassessable": [],
+ "totals": {
+  "llm_calls": 10,
+  "tokens_in": 5999,
+  "tokens_out": 4516,
+  "cost_usd": 0.00216217,
+  "tool_calls": 10,
+  "llm_latency_ms": 11302.65,
+  "fallbacks": 0,
+  "strategy_changes": 0
+ },
+ "metrics": {
+  "ndcg5": 0.958,
+  "violations_total": 0,
+  "verdict_agreement": 1.0,
+  "exact_quote_rate": 0.0,
+  "supported_quote_rate": 1.0,
+  "tokens": 10515,
+  "llm_calls": 10,
+  "latency_s": 98.77
+ }
+}

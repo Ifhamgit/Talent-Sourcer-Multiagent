@@ -1,5 +1,5 @@
 {
- "run_id": "run_47b87cd4f11c",
+ "run_id": "run_c7cfbab502c4",
  "state": "awaiting_approval",
  "shortlist_version": 1,
  "spec_version": 1,
@@ -337,11 +337,11 @@
  "saved": null,
  "totals": {
   "llm_calls": 2,
-  "tokens_in": 896,
+  "tokens_in": 912,
   "tokens_out": 28,
-  "cost_usd": 0.0001512,
+  "cost_usd": 0.0001536,
   "tool_calls": 11,
-  "llm_latency_ms": 0.27,
+  "llm_latency_ms": 0.09,
   "fallbacks": 1,
   "strategy_changes": 1
  }

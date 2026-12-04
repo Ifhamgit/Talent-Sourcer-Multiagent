@@ -1,0 +1,119 @@
+{
+ "run_id": "run_dfb429121538",
+ "state": "awaiting_approval",
+ "variant": "baseline",
+ "llm_mode": "live",
+ "brief": {
+  "id": "b1",
+  "text": "Senior backend engineer in Bengaluru, 5–8 years, strong Java and Kafka, preferably product engineering experience, with experience building scalable distributed systems."
+ },
+ "spec": {
+  "requirements": [
+   {
+    "id": "location",
+    "kind": "must",
+    "type": "location",
+    "text": "Senior backend engineer in Bengaluru",
+    "terms": [],
+    "params": {
+     "cities": [
+      "bengaluru"
+     ],
+     "remote_country": null
+    },
+    "source_span": "Bengaluru"
+   },
+   {
+    "id": "years",
+    "kind": "must",
+    "type": "years",
+    "text": "5–8 years of experience",
+    "terms": [],
+    "params": {
+     "min": 5,
+     "max": 8
+    },
+    "source_span": "5–8 years"
+   },
+   {
+    "id": "java",
+    "kind": "must",
+    "type": "skill",
+    "text": "strong Java",
+    "terms": [
+     "java"
+    ],
+    "params": {
+     "strong": true
+    },
+    "source_span": "strong Java"
+   },
+   {
+    "id": "kafka",
+    "kind": "must",
+    "type": "skill",
+    "text": "strong Kafka",
+    "terms": [
+     "kafka"
+    ],
+    "params": {
+     "strong": true
+    },
+    "source_span": "strong Java and Kafka"
+   },
+   {
+    "id": "product_engineering",
+    "kind": "preference",
+    "type": "domain",
+    "text": "preferably product engineering experience",
+    "terms": [
+     "product_engineering"
+    ],
+    "params": {},
+    "source_span": "preferably product engineering experience"
+   },
+   {
+    "id": "distributed_systems",
+    "kind": "must",
+    "type": "skill",
+    "text": "experience building scalable distributed systems",
+    "terms": [
+     "distributed_systems"
+    ],
+    "params": {
+     "strong": true
+    },
+    "source_span": "building scalable distributed systems"
+   }
+  ],
+  "clarifying_questions": [],
+  "unknowns": [],
+  "assumptions": [
+   "Assume the position is full‑time and on‑site unless remote work is confirmed.",
+   "Is remote work allowed or is the role strictly on‑site in Bengaluru? -> assumed: on‑site Bengaluru only (not a blocking gap, so not asked)"
+  ],
+  "flags": [],
+  "locked": true,
+  "version": 1
+ },
+ "pending_proposal": null,
+ "proposals": [],
+ "approvals": [],
+ "budget_usage": {
+  "steps": 1,
+  "llm_calls": 19,
+  "tokens": 20562,
+  "cost_usd": 0.003682,
+  "elapsed_s": 180.0,
+  "limits": {
+   "max_steps": 15,
+   "max_llm_calls": 25,
+   "max_tokens": 80000,
+   "max_cost_usd": 0.05,
+   "max_wall_s": 180.0
+  }
+ },
+ "shortlist_version": 1,
+ "strategy_history": [],
+ "decisions": []
+}

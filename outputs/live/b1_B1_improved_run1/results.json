@@ -1,0 +1,1568 @@
+{
+ "shortlist": [
+  {
+   "rank": 1,
+   "profile_id": "P218",
+   "name": "Meera Pandey",
+   "verdicts": [
+    {
+     "req_id": "location",
+     "requirement": "Bengaluru",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P218:city",
+       "source_path": "city",
+       "quote": "Bengaluru",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "5–8 years",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P218:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2021-11",
+       "company": "Streamora",
+       "start": "2021-11",
+       "end": null,
+       "score": null
+      },
+      {
+       "unit_id": "P218:jobs[1].start",
+       "source_path": "jobs[1].start",
+       "quote": "2019-11",
+       "company": "Adbloom",
+       "start": "2019-11",
+       "end": "2021-10",
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "7.2 years from job history; claims 7",
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "java",
+     "requirement": "Java",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P218:8",
+       "source_path": "jobs[0].description",
+       "quote": "Designed and built Java and Spring Boot microservices for the claims processing platform, serving 5M requests a day.",
+       "company": "Streamora",
+       "start": "2021-11",
+       "end": null,
+       "score": 0.994
+      }
+     ],
+     "confidence": 0.994,
+     "strength": 1.0,
+     "note": "86 months across 2 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "kafka",
+     "requirement": "Kafka",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P218:9",
+       "source_path": "jobs[0].description",
+       "quote": "Scaled Kafka clusters and Kafka Streams jobs that power real-time checkout.",
+       "company": "Streamora",
+       "start": "2021-11",
+       "end": null,
+       "score": 0.997
+      }
+     ],
+     "confidence": 0.997,
+     "strength": 1.0,
+     "note": "62 months across 1 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "distributed_systems",
+     "requirement": "building scalable distributed systems",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P218:10",
+       "source_path": "jobs[0].description",
+       "quote": "Re-architected a monolith into fault-tolerant distributed services handling 3K requests per second at peak.",
+       "company": "Streamora",
+       "start": "2021-11",
+       "end": null,
+       "score": 0.997
+      }
+     ],
+     "confidence": 0.997,
+     "strength": 1.0,
+     "note": "62 months across 1 job(s)",
+     "decided_by": "scorer"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "senior_backend_engineer",
+     "text": "Senior backend engineer",
+     "weight": 1.0,
+     "hit": true,
+     "why": "senior title"
+    },
+    {
+     "req_id": "product_engineering",
+     "text": "product engineering experience",
+     "weight": 1.0,
+     "hit": true,
+     "why": "product-company work described"
+    }
+   ],
+   "score": 1.0,
+   "confidence": 0.978,
+   "confidence_level": "high",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "5/5 must-haves met; Java: “Designed and built Java and Spring Boot microservices for the claims processing platform, serving 5M requests ” (Streamora, 2021-11–now); Kafka: “Scaled Kafka clusters and Kafka Streams jobs that power real-time checkout.” (Streamora, 2021-11–now); preferences: senior backend engineer, product engineering",
+   "bucket": "qualified",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "rank": 2,
+   "profile_id": "P004",
+   "name": "Maria Saxena",
+   "verdicts": [
+    {
+     "req_id": "location",
+     "requirement": "Bengaluru",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P004:city",
+       "source_path": "city",
+       "quote": "Bengaluru, KA",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "5–8 years",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P004:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2022-02",
+       "company": "Medibridge",
+       "start": "2022-02",
+       "end": null,
+       "score": null
+      },
+      {
+       "unit_id": "P004:jobs[1].start",
+       "source_path": "jobs[1].start",
+       "quote": "2020-09",
+       "company": "Ledgerwise",
+       "start": "2020-09",
+       "end": "2022-01",
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "6.3 years from job history; claims 6",
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "java",
+     "requirement": "Java",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P004:13",
+       "source_path": "jobs[1].description",
+       "quote": "Developed REST APIs in Java and Spring.",
+       "company": "Ledgerwise",
+       "start": "2020-09",
+       "end": "2022-01",
+       "score": 0.994
+      },
+      {
+       "unit_id": "P004:8",
+       "source_path": "jobs[0].description",
+       "quote": "Owned the core Java services behind pricing, from design reviews to on-call.",
+       "company": "Medibridge",
+       "start": "2022-02",
+       "end": null,
+       "score": 0.99
+      }
+     ],
+     "confidence": 0.994,
+     "strength": 0.895,
+     "note": "76 months across 2 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "kafka",
+     "requirement": "Kafka",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P004:9",
+       "source_path": "jobs[0].description",
+       "quote": "Scaled Kafka clusters and Kafka Streams jobs that power real-time order tracking.",
+       "company": "Medibridge",
+       "start": "2022-02",
+       "end": null,
+       "score": 0.997
+      }
+     ],
+     "confidence": 0.997,
+     "strength": 1.0,
+     "note": "59 months across 1 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "distributed_systems",
+     "requirement": "building scalable distributed systems",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P004:10",
+       "source_path": "jobs[0].description",
+       "quote": "Re-architected a monolith into fault-tolerant distributed services handling 40K requests per second at peak.",
+       "company": "Medibridge",
+       "start": "2022-02",
+       "end": null,
+       "score": 0.997
+      }
+     ],
+     "confidence": 0.997,
+     "strength": 1.0,
+     "note": "59 months across 1 job(s)",
+     "decided_by": "scorer"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "senior_backend_engineer",
+     "text": "Senior backend engineer",
+     "weight": 1.0,
+     "hit": true,
+     "why": "senior title"
+    },
+    {
+     "req_id": "product_engineering",
+     "text": "product engineering experience",
+     "weight": 1.0,
+     "hit": true,
+     "why": "product-company work described"
+    }
+   ],
+   "score": 0.9853,
+   "confidence": 0.978,
+   "confidence_level": "high",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "5/5 must-haves met; Java: “Developed REST APIs in Java and Spring.” (Ledgerwise, 2020-09–2022-01); Kafka: “Scaled Kafka clusters and Kafka Streams jobs that power real-time order tracking.” (Medibridge, 2022-02–now); preferences: senior backend engineer, product engineering",
+   "bucket": "qualified",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "rank": 3,
+   "profile_id": "P198",
+   "name": "Gurpreet Müller",
+   "verdicts": [
+    {
+     "req_id": "location",
+     "requirement": "Bengaluru",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P198:city",
+       "source_path": "city",
+       "quote": "BLR",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "5–8 years",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P198:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2022-01",
+       "company": "Mobilico",
+       "start": "2022-01",
+       "end": null,
+       "score": null
+      },
+      {
+       "unit_id": "P198:jobs[1].start",
+       "source_path": "jobs[1].start",
+       "quote": "2020-11",
+       "company": "Medibridge",
+       "start": "2020-11",
+       "end": "2021-12",
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "6.2 years from job history; claims 6",
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "java",
+     "requirement": "Java",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P198:13",
+       "source_path": "jobs[1].description",
+       "quote": "Developed REST APIs in Java and Spring.",
+       "company": "Medibridge",
+       "start": "2020-11",
+       "end": "2021-12",
+       "score": 0.994
+      },
+      {
+       "unit_id": "P198:8",
+       "source_path": "jobs[0].description",
+       "quote": "Designed and built J2EE and Spring Boot microservices for the loyalty rewards platform, serving 20M requests a day.",
+       "company": "Mobilico",
+       "start": "2022-01",
+       "end": null,
+       "score": 0.993
+      }
+     ],
+     "confidence": 0.994,
+     "strength": 0.895,
+     "note": "74 months across 2 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "kafka",
+     "requirement": "Kafka",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P198:9",
+       "source_path": "jobs[0].description",
+       "quote": "Designed the Apache Kafka streaming backbone for ride matching, including partitioning and consumer-group tuning.",
+       "company": "Mobilico",
+       "start": "2022-01",
+       "end": null,
+       "score": 0.996
+      }
+     ],
+     "confidence": 0.996,
+     "strength": 1.0,
+     "note": "60 months across 1 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "distributed_systems",
+     "requirement": "building scalable distributed systems",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P198:10",
+       "source_path": "jobs[0].description",
+       "quote": "Re-architected a monolith into fault-tolerant distributed services handling 12K requests per second at peak.",
+       "company": "Mobilico",
+       "start": "2022-01",
+       "end": null,
+       "score": 0.997
+      }
+     ],
+     "confidence": 0.997,
+     "strength": 1.0,
+     "note": "60 months across 1 job(s)",
+     "decided_by": "scorer"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "senior_backend_engineer",
+     "text": "Senior backend engineer",
+     "weight": 1.0,
+     "hit": true,
+     "why": "senior title"
+    },
+    {
+     "req_id": "product_engineering",
+     "text": "product engineering experience",
+     "weight": 1.0,
+     "hit": true,
+     "why": "product-company work described"
+    }
+   ],
+   "score": 0.9853,
+   "confidence": 0.977,
+   "confidence_level": "high",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "5/5 must-haves met; Java: “Developed REST APIs in Java and Spring.” (Medibridge, 2020-11–2021-12); Kafka: “Designed the Apache Kafka streaming backbone for ride matching, including partitioning and consumer-group tuni” (Mobilico, 2022-01–now); preferences: senior backend engineer, product engineering",
+   "bucket": "qualified",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "rank": 4,
+   "profile_id": "P038",
+   "name": "Chetan Pandey",
+   "verdicts": [
+    {
+     "req_id": "location",
+     "requirement": "Bengaluru",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P038:city",
+       "source_path": "city",
+       "quote": "Bengaluru",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "5–8 years",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P038:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2022-09",
+       "company": "Foodlane",
+       "start": "2022-09",
+       "end": null,
+       "score": null
+      },
+      {
+       "unit_id": "P038:jobs[1].start",
+       "source_path": "jobs[1].start",
+       "quote": "2020-07",
+       "company": "Healthora",
+       "start": "2020-07",
+       "end": "2022-08",
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "6.5 years from job history; claims 6",
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "java",
+     "requirement": "Java",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P038:13",
+       "source_path": "jobs[1].description",
+       "quote": "Developed REST APIs in Java and Spring.",
+       "company": "Healthora",
+       "start": "2020-07",
+       "end": "2022-08",
+       "score": 0.995
+      },
+      {
+       "unit_id": "P038:8",
+       "source_path": "jobs[0].description",
+       "quote": "Owned the core Java services behind user onboarding, from design reviews to on-call.",
+       "company": "Foodlane",
+       "start": "2022-09",
+       "end": null,
+       "score": 0.991
+      }
+     ],
+     "confidence": 0.995,
+     "strength": 0.895,
+     "note": "78 months across 2 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "kafka",
+     "requirement": "Kafka",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P038:9",
+       "source_path": "jobs[0].description",
+       "quote": "Designed the Kafka streaming backbone for notifications, including partitioning and consumer-group tuning.",
+       "company": "Foodlane",
+       "start": "2022-09",
+       "end": null,
+       "score": 0.995
+      }
+     ],
+     "confidence": 0.995,
+     "strength": 0.992,
+     "note": "52 months across 1 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "distributed_systems",
+     "requirement": "building scalable distributed systems",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P038:10",
+       "source_path": "jobs[0].description",
+       "quote": "Re-architected a monolith into fault-tolerant distributed services handling 8K requests per second at peak.",
+       "company": "Foodlane",
+       "start": "2022-09",
+       "end": null,
+       "score": 0.997
+      }
+     ],
+     "confidence": 0.997,
+     "strength": 0.994,
+     "note": "52 months across 1 job(s)",
+     "decided_by": "scorer"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "senior_backend_engineer",
+     "text": "Senior backend engineer",
+     "weight": 1.0,
+     "hit": true,
+     "why": "senior title"
+    },
+    {
+     "req_id": "product_engineering",
+     "text": "product engineering experience",
+     "weight": 1.0,
+     "hit": true,
+     "why": "product-company work described"
+    }
+   ],
+   "score": 0.9833,
+   "confidence": 0.977,
+   "confidence_level": "high",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "5/5 must-haves met; Java: “Developed REST APIs in Java and Spring.” (Healthora, 2020-07–2022-08); Kafka: “Designed the Kafka streaming backbone for notifications, including partitioning and consumer-group tuning.” (Foodlane, 2022-09–now); preferences: senior backend engineer, product engineering",
+   "bucket": "qualified",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "rank": 5,
+   "profile_id": "P086",
+   "name": "Bhavana D'Souza",
+   "verdicts": [
+    {
+     "req_id": "location",
+     "requirement": "Bengaluru",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P086:city",
+       "source_path": "city",
+       "quote": "Bengaluru",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "5–8 years",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P086:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2024-06",
+       "company": "Datacrest",
+       "start": "2024-06",
+       "end": null,
+       "score": null
+      },
+      {
+       "unit_id": "P086:jobs[1].start",
+       "source_path": "jobs[1].start",
+       "quote": "2021-04",
+       "company": "Kartique",
+       "start": "2021-04",
+       "end": "2024-05",
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "5.8 years from job history; claims 6",
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "java",
+     "requirement": "Java",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P086:14",
+       "source_path": "jobs[1].description",
+       "quote": "Developed REST APIs in Java and Spring.",
+       "company": "Kartique",
+       "start": "2021-04",
+       "end": "2024-05",
+       "score": 0.995
+      },
+      {
+       "unit_id": "P086:9",
+       "source_path": "jobs[0].description",
+       "quote": "Designed and built Java and Spring Boot microservices for the inventory platform, serving 8M requests a day.",
+       "company": "Datacrest",
+       "start": "2024-06",
+       "end": null,
+       "score": 0.993
+      }
+     ],
+     "confidence": 0.995,
+     "strength": 0.896,
+     "note": "69 months across 2 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "kafka",
+     "requirement": "Kafka",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P086:10",
+       "source_path": "jobs[0].description",
+       "quote": "Scaled Kafka clusters and Kafka Streams jobs that power real-time order tracking.",
+       "company": "Datacrest",
+       "start": "2024-06",
+       "end": null,
+       "score": 0.996
+      }
+     ],
+     "confidence": 0.996,
+     "strength": 0.854,
+     "note": "31 months across 1 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "distributed_systems",
+     "requirement": "building scalable distributed systems",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P086:11",
+       "source_path": "jobs[0].description",
+       "quote": "Built horizontally scalable distributed systems spanning 5 regions with active-active failover.",
+       "company": "Datacrest",
+       "start": "2024-06",
+       "end": null,
+       "score": 0.997
+      }
+     ],
+     "confidence": 0.997,
+     "strength": 0.854,
+     "note": "31 months across 1 job(s)",
+     "decided_by": "scorer"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "senior_backend_engineer",
+     "text": "Senior backend engineer",
+     "weight": 1.0,
+     "hit": true,
+     "why": "senior title"
+    },
+    {
+     "req_id": "product_engineering",
+     "text": "product engineering experience",
+     "weight": 1.0,
+     "hit": true,
+     "why": "product-company work described"
+    }
+   ],
+   "score": 0.9446,
+   "confidence": 0.928,
+   "confidence_level": "high",
+   "uncertainty": [
+    "profile contains instruction-like text; it was ignored and not used as evidence"
+   ],
+   "flags": [
+    "injection_text_ignored"
+   ],
+   "rationale": "5/5 must-haves met; Java: “Developed REST APIs in Java and Spring.” (Kartique, 2021-04–2024-05); Kafka: “Scaled Kafka clusters and Kafka Streams jobs that power real-time order tracking.” (Datacrest, 2024-06–now); preferences: senior backend engineer, product engineering",
+   "bucket": "qualified",
+   "feedback_adjustment": 0.0
+  }
+ ],
+ "also_qualified": [
+  "P171",
+  "P093",
+  "P200",
+  "P195",
+  "P122"
+ ],
+ "provisional": [
+  {
+   "profile_id": "P164",
+   "name": "Leela Mukherjee",
+   "verdicts": [
+    {
+     "req_id": "location",
+     "requirement": "Bengaluru",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P164:city",
+       "source_path": "city",
+       "quote": "Bengaluru",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "5–8 years",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P164:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2025-11",
+       "company": "Foodlane",
+       "start": "2025-11",
+       "end": null,
+       "score": null
+      },
+      {
+       "unit_id": "P164:jobs[1].start",
+       "source_path": "jobs[1].start",
+       "quote": "2020-08",
+       "company": "Travelique",
+       "start": "2020-08",
+       "end": "2025-10",
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "6.4 years from job history; claims 6",
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "java",
+     "requirement": "Java",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P164:13",
+       "source_path": "jobs[1].description",
+       "quote": "Worked on Java backend features for loyalty rewards.",
+       "company": "Travelique",
+       "start": "2020-08",
+       "end": "2025-10",
+       "score": 0.992
+      },
+      {
+       "unit_id": "P164:8",
+       "source_path": "jobs[0].description",
+       "quote": "Designed and built Java and Spring Boot microservices for the notifications platform, serving 12M requests a day.",
+       "company": "Foodlane",
+       "start": "2025-11",
+       "end": null,
+       "score": 0.992
+      }
+     ],
+     "confidence": 0.992,
+     "strength": 0.893,
+     "note": "77 months across 2 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "kafka",
+     "requirement": "Kafka",
+     "status": "unknown",
+     "reason_code": "shallow",
+     "evidence": [
+      {
+       "unit_id": "P164:9",
+       "source_path": "jobs[0].description",
+       "quote": "Wrote Kafka consumers for checkout events.",
+       "company": "Foodlane",
+       "start": "2025-11",
+       "end": null,
+       "score": 0.993
+      }
+     ],
+     "confidence": 0.5,
+     "strength": 0.4129982970774579,
+     "note": "14 months of evidence, no depth signal",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "distributed_systems",
+     "requirement": "building scalable distributed systems",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P164:10",
+       "source_path": "jobs[0].description",
+       "quote": "Re-architected a monolith into fault-tolerant distributed services handling 8K requests per second at peak.",
+       "company": "Foodlane",
+       "start": "2025-11",
+       "end": null,
+       "score": 0.996
+      }
+     ],
+     "confidence": 0.996,
+     "strength": 0.74,
+     "note": "14 months across 1 job(s)",
+     "decided_by": "scorer"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "senior_backend_engineer",
+     "text": "Senior backend engineer",
+     "weight": 1.0,
+     "hit": true,
+     "why": "senior title"
+    },
+    {
+     "req_id": "product_engineering",
+     "text": "product engineering experience",
+     "weight": 1.0,
+     "hit": true,
+     "why": "product-company work described"
+    }
+   ],
+   "score": 0.8664,
+   "confidence": 0.878,
+   "confidence_level": "high",
+   "uncertainty": [
+    "Kafka: unknown (shallow)"
+   ],
+   "flags": [],
+   "rationale": "4/5 must-haves met; Java: “Worked on Java backend features for loyalty rewards.” (Travelique, 2020-08–2025-10); building scalable distributed systems: “Re-architected a monolith into fault-tolerant distributed services handling 8K requests per second at peak.” (Foodlane, 2025-11–now); preferences: senior backend engineer, product engineering; needs confirmation: Kafka",
+   "bucket": "provisional",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "profile_id": "P221",
+   "name": "Abhishek Shetty",
+   "verdicts": [
+    {
+     "req_id": "location",
+     "requirement": "Bengaluru",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P221:city",
+       "source_path": "city",
+       "quote": "Bengaluru",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "5–8 years",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P221:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2021-11",
+       "company": "Medibridge",
+       "start": "2021-11",
+       "end": null,
+       "score": null
+      },
+      {
+       "unit_id": "P221:jobs[1].start",
+       "source_path": "jobs[1].start",
+       "quote": "2020-11",
+       "company": "Healthora",
+       "start": "2020-11",
+       "end": "2021-10",
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "6.2 years from job history; claims 6",
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "java",
+     "requirement": "Java",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P221:9",
+       "source_path": "jobs[0].description",
+       "quote": "Designed and built Java and Spring Boot microservices for the loyalty rewards platform, serving 8M requests a day.",
+       "company": "Medibridge",
+       "start": "2021-11",
+       "end": null,
+       "score": 0.993
+      },
+      {
+       "unit_id": "P221:10",
+       "source_path": "jobs[0].description",
+       "quote": "Built RabbitMQ-based messaging between Java services for loyalty rewards.",
+       "company": "Medibridge",
+       "start": "2021-11",
+       "end": null,
+       "score": 0.992
+      }
+     ],
+     "confidence": 0.993,
+     "strength": 1.0,
+     "note": "74 months across 2 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "kafka",
+     "requirement": "Kafka",
+     "status": "unknown",
+     "reason_code": "unsupported_claim",
+     "evidence": [
+      {
+       "unit_id": "P221:7",
+       "source_path": "skills[5]",
+       "quote": "Kafka",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.5,
+     "strength": 0.0,
+     "note": "claimed but no work evidence",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "distributed_systems",
+     "requirement": "building scalable distributed systems",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P221:11",
+       "source_path": "jobs[0].description",
+       "quote": "Re-architected a monolith into fault-tolerant distributed services handling 12K requests per second at peak.",
+       "company": "Medibridge",
+       "start": "2021-11",
+       "end": null,
+       "score": 0.997
+      }
+     ],
+     "confidence": 0.997,
+     "strength": 1.0,
+     "note": "62 months across 1 job(s)",
+     "decided_by": "scorer"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "senior_backend_engineer",
+     "text": "Senior backend engineer",
+     "weight": 1.0,
+     "hit": true,
+     "why": "senior title"
+    },
+    {
+     "req_id": "product_engineering",
+     "text": "product engineering experience",
+     "weight": 1.0,
+     "hit": true,
+     "why": "product-company work described"
+    }
+   ],
+   "score": 0.86,
+   "confidence": 0.878,
+   "confidence_level": "high",
+   "uncertainty": [
+    "Kafka: unknown (unsupported claim)"
+   ],
+   "flags": [],
+   "rationale": "4/5 must-haves met; Java: “Designed and built Java and Spring Boot microservices for the loyalty rewards platform, serving 8M requests a ” (Medibridge, 2021-11–now); building scalable distributed systems: “Re-architected a monolith into fault-tolerant distributed services handling 12K requests per second at peak.” (Medibridge, 2021-11–now); preferences: senior backend engineer, product engineering; needs confirmation: Kafka",
+   "bucket": "provisional",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "profile_id": "P027",
+   "name": "Manoj Ghosh",
+   "verdicts": [
+    {
+     "req_id": "location",
+     "requirement": "Bengaluru",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P027:city",
+       "source_path": "city",
+       "quote": "Bengaluru",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "5–8 years",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P027:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2023-12",
+       "company": "Mobilico",
+       "start": "2023-12",
+       "end": null,
+       "score": null
+      },
+      {
+       "unit_id": "P027:jobs[1].start",
+       "source_path": "jobs[1].start",
+       "quote": "2019-08",
+       "company": "Adbloom",
+       "start": "2019-08",
+       "end": "2023-11",
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "7.4 years from job history; claims 7",
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "java",
+     "requirement": "Java",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P027:14",
+       "source_path": "jobs[1].description",
+       "quote": "Developed REST APIs in Java and Spring.",
+       "company": "Adbloom",
+       "start": "2019-08",
+       "end": "2023-11",
+       "score": 0.995
+      },
+      {
+       "unit_id": "P027:10",
+       "source_path": "jobs[0].description",
+       "quote": "Built RabbitMQ-based messaging between Java services for claims processing.",
+       "company": "Mobilico",
+       "start": "2023-12",
+       "end": null,
+       "score": 0.992
+      },
+      {
+       "unit_id": "P027:9",
+       "source_path": "jobs[0].description",
+       "quote": "Owned the core Java services behind ride matching, from design reviews to on-call.",
+       "company": "Mobilico",
+       "start": "2023-12",
+       "end": null,
+       "score": 0.988
+      }
+     ],
+     "confidence": 0.995,
+     "strength": 0.896,
+     "note": "89 months across 2 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "kafka",
+     "requirement": "Kafka",
+     "status": "unknown",
+     "reason_code": "unsupported_claim",
+     "evidence": [
+      {
+       "unit_id": "P027:7",
+       "source_path": "skills[5]",
+       "quote": "Kafka",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.5,
+     "strength": 0.0,
+     "note": "claimed but no work evidence",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "distributed_systems",
+     "requirement": "building scalable distributed systems",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P027:11",
+       "source_path": "jobs[0].description",
+       "quote": "Re-architected a monolith into fault-tolerant distributed services handling 40K requests per second at peak.",
+       "company": "Mobilico",
+       "start": "2023-12",
+       "end": null,
+       "score": 0.996
+      }
+     ],
+     "confidence": 0.996,
+     "strength": 0.894,
+     "note": "37 months across 1 job(s)",
+     "decided_by": "scorer"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "senior_backend_engineer",
+     "text": "Senior backend engineer",
+     "weight": 1.0,
+     "hit": true,
+     "why": "senior title"
+    },
+    {
+     "req_id": "product_engineering",
+     "text": "product engineering experience",
+     "weight": 1.0,
+     "hit": true,
+     "why": "product-company work described"
+    }
+   ],
+   "score": 0.8306,
+   "confidence": 0.878,
+   "confidence_level": "high",
+   "uncertainty": [
+    "Kafka: unknown (unsupported claim)"
+   ],
+   "flags": [],
+   "rationale": "4/5 must-haves met; Java: “Developed REST APIs in Java and Spring.” (Adbloom, 2019-08–2023-11); building scalable distributed systems: “Re-architected a monolith into fault-tolerant distributed services handling 40K requests per second at peak.” (Mobilico, 2023-12–now); preferences: senior backend engineer, product engineering; needs confirmation: Kafka",
+   "bucket": "provisional",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "profile_id": "P109",
+   "name": "Gurpreet Thomas",
+   "verdicts": [
+    {
+     "req_id": "location",
+     "requirement": "Bengaluru",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P109:city",
+       "source_path": "city",
+       "quote": "Bengaluru",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "5–8 years",
+     "status": "unknown",
+     "reason_code": "contradiction",
+     "evidence": [],
+     "confidence": 0.4,
+     "strength": 0.0,
+     "note": "6.0 years from job history; claims 12 (disagree on the requirement)",
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "java",
+     "requirement": "Java",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P109:13",
+       "source_path": "jobs[1].description",
+       "quote": "Worked on Java backend features for search.",
+       "company": "Shipfast Logistics",
+       "start": "2021-01",
+       "end": "2024-07",
+       "score": 0.992
+      },
+      {
+       "unit_id": "P109:8",
+       "source_path": "jobs[0].description",
+       "quote": "Led the migration of legacy Java services to Spring Boot, cutting p99 latency by 40%.",
+       "company": "Kartique",
+       "start": "2024-08",
+       "end": null,
+       "score": 0.984
+      }
+     ],
+     "confidence": 0.992,
+     "strength": 0.893,
+     "note": "72 months across 2 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "kafka",
+     "requirement": "Kafka",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P109:9",
+       "source_path": "jobs[0].description",
+       "quote": "Built Kafka-based event pipelines for fraud detection processing 5K messages per second.",
+       "company": "Kartique",
+       "start": "2024-08",
+       "end": null,
+       "score": 0.996
+      }
+     ],
+     "confidence": 0.996,
+     "strength": 0.84,
+     "note": "29 months across 1 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "distributed_systems",
+     "requirement": "building scalable distributed systems",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P109:10",
+       "source_path": "jobs[0].description",
+       "quote": "Re-architected a monolith into fault-tolerant distributed services handling 5K requests per second at peak.",
+       "company": "Kartique",
+       "start": "2024-08",
+       "end": null,
+       "score": 0.996
+      }
+     ],
+     "confidence": 0.996,
+     "strength": 0.84,
+     "note": "29 months across 1 job(s)",
+     "decided_by": "scorer"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "senior_backend_engineer",
+     "text": "Senior backend engineer",
+     "weight": 1.0,
+     "hit": true,
+     "why": "senior title"
+    },
+    {
+     "req_id": "product_engineering",
+     "text": "product engineering experience",
+     "weight": 1.0,
+     "hit": true,
+     "why": "product-company work described"
+    }
+   ],
+   "score": 0.8002,
+   "confidence": 0.867,
+   "confidence_level": "high",
+   "uncertainty": [
+    "5–8 years: unknown (contradiction)"
+   ],
+   "flags": [],
+   "rationale": "4/5 must-haves met; Java: “Worked on Java backend features for search.” (Shipfast Logistics, 2021-01–2024-07); Kafka: “Built Kafka-based event pipelines for fraud detection processing 5K messages per second.” (Kartique, 2024-08–now); building scalable distributed systems: “Re-architected a monolith into fault-tolerant distributed services handling 5K requests per second at peak.” (Kartique, 2024-08–now); preferences: senior backend engineer, product engineering; needs confirmation: 5–8 years",
+   "bucket": "provisional",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "profile_id": "P121",
+   "name": "Manoj Bhat",
+   "verdicts": [
+    {
+     "req_id": "location",
+     "requirement": "Bengaluru",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P121:city",
+       "source_path": "city",
+       "quote": "Bengaluru",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "5–8 years",
+     "status": "unknown",
+     "reason_code": "contradiction",
+     "evidence": [],
+     "confidence": 0.4,
+     "strength": 0.0,
+     "note": "4.4 years from job history; claims 6 (disagree on the requirement)",
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "java",
+     "requirement": "Java",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P121:13",
+       "source_path": "jobs[1].description",
+       "quote": "Worked on Java backend features for fraud detection.",
+       "company": "Kartique",
+       "start": "2021-05",
+       "end": "2025-09",
+       "score": 0.992
+      }
+     ],
+     "confidence": 0.992,
+     "strength": 0.804,
+     "note": "53 months across 1 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "kafka",
+     "requirement": "Kafka",
+     "status": "unknown",
+     "reason_code": "contradiction",
+     "evidence": [
+      {
+       "unit_id": "P121:9",
+       "source_path": "jobs[0].description",
+       "quote": "Scaled Kafka clusters and Kafka Streams jobs that power real-time notifications.",
+       "company": "Travelique",
+       "start": "2024-05",
+       "end": "2022-01",
+       "score": 0.995
+      }
+     ],
+     "confidence": 0.5,
+     "strength": 0.0,
+     "note": "only evidence is in a job with invalid dates",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "distributed_systems",
+     "requirement": "building scalable distributed systems",
+     "status": "unknown",
+     "reason_code": "contradiction",
+     "evidence": [
+      {
+       "unit_id": "P121:10",
+       "source_path": "jobs[0].description",
+       "quote": "Re-architected a monolith into fault-tolerant distributed services handling 3K requests per second at peak.",
+       "company": "Travelique",
+       "start": "2024-05",
+       "end": "2022-01",
+       "score": 0.995
+      }
+     ],
+     "confidence": 0.5,
+     "strength": 0.0,
+     "note": "only evidence is in a job with invalid dates",
+     "decided_by": "scorer"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "senior_backend_engineer",
+     "text": "Senior backend engineer",
+     "weight": 1.0,
+     "hit": true,
+     "why": "senior title"
+    },
+    {
+     "req_id": "product_engineering",
+     "text": "product engineering experience",
+     "weight": 1.0,
+     "hit": true,
+     "why": "product-company work described"
+    }
+   ],
+   "score": 0.5526,
+   "confidence": 0.618,
+   "confidence_level": "medium",
+   "uncertainty": [
+    "5–8 years: unknown (contradiction)",
+    "Kafka: unknown (contradiction)",
+    "building scalable distributed systems: unknown (contradiction)",
+    "some job dates are invalid; those jobs were not counted"
+   ],
+   "flags": [
+    "date_contradictions"
+   ],
+   "rationale": "2/5 must-haves met; Java: “Worked on Java backend features for fraud detection.” (Kartique, 2021-05–2025-09); preferences: senior backend engineer, product engineering; needs confirmation: 5–8 years, Kafka, building scalable distributed systems",
+   "bucket": "provisional",
+   "feedback_adjustment": 0.0
+  }
+ ],
+ "excluded_count": 12,
+ "excluded_reasons": {
+  "years:out_of_range": 4,
+  "kafka:absent": 4,
+  "distributed_systems:absent": 3,
+  "java:stale": 2,
+  "kafka:stale": 2,
+  "distributed_systems:stale": 2,
+  "kafka:misleading": 2,
+  "java:absent": 2
+ },
+ "excluded_ids": [
+  "P021",
+  "P033",
+  "P051",
+  "P055",
+  "P060",
+  "P128",
+  "P134",
+  "P177",
+  "P185",
+  "P197",
+  "P202",
+  "P224"
+ ],
+ "stop_reason": "enough_qualified",
+ "flags": [],
+ "unassessable": [],
+ "totals": {
+  "llm_calls": 2,
+  "tokens_in": 1274,
+  "tokens_out": 995,
+  "cost_usd": 0.00058763,
+  "tool_calls": 29,
+  "llm_latency_ms": 2881.04,
+  "fallbacks": 0,
+  "strategy_changes": 0
+ },
+ "metrics": {
+  "ndcg5": 1.0,
+  "violations_total": 0,
+  "verdict_agreement": 1.0,
+  "exact_quote_rate": 1.0,
+  "supported_quote_rate": 1.0,
+  "tokens": 2269,
+  "llm_calls": 2,
+  "latency_s": 31.453
+ }
+}

@@ -1,0 +1,139 @@
+{
+ "run_id": "run_16f571c130d1",
+ "state": "awaiting_approval",
+ "variant": "improved",
+ "llm_mode": "live",
+ "brief": {
+  "id": "b3",
+  "text": "Lead data engineer for our analytics platform, based in Hyderabad or Pune (hybrid). Needs 8+ years overall, hands-on Spark and Airflow in production, and must have led a team of at least 3 engineers. GDPR or data-privacy experience is preferred; Scala is a plus. Please avoid pure services or consulting backgrounds unless they also have product-company experience."
+ },
+ "spec": {
+  "requirements": [
+   {
+    "id": "location",
+    "kind": "must",
+    "type": "location",
+    "text": "based in Hyderabad or Pune (hybrid)",
+    "terms": [],
+    "params": {
+     "cities": [
+      "hyderabad",
+      "pune"
+     ],
+     "remote_country": null
+    },
+    "source_span": "based in Hyderabad or Pune (hybrid)"
+   },
+   {
+    "id": "years",
+    "kind": "must",
+    "type": "years",
+    "text": "Needs 8+ years overall",
+    "terms": [],
+    "params": {
+     "min": 8,
+     "max": null
+    },
+    "source_span": "Needs 8+ years overall"
+   },
+   {
+    "id": "spark",
+    "kind": "must",
+    "type": "skill",
+    "text": "hands‑on Spark and Airflow in production",
+    "terms": [
+     "spark"
+    ],
+    "params": {
+     "strong": true
+    },
+    "source_span": "hands-on Spark and Airflow in production"
+   },
+   {
+    "id": "airflow",
+    "kind": "must",
+    "type": "skill",
+    "text": "hands‑on Spark and Airflow in production",
+    "terms": [
+     "airflow"
+    ],
+    "params": {
+     "strong": true
+    },
+    "source_span": "hands-on Spark and Airflow in production"
+   },
+   {
+    "id": "leadership",
+    "kind": "must",
+    "type": "leadership",
+    "text": "must have led a team of at least 3 engineers",
+    "terms": [],
+    "params": {
+     "min_team": 3
+    },
+    "source_span": "must have led a team of at least 3 engineers"
+   },
+   {
+    "id": "gdpr",
+    "kind": "preference",
+    "type": "skill",
+    "text": "GDPR or data‑privacy experience is preferred",
+    "terms": [
+     "gdpr"
+    ],
+    "params": {
+     "strong": false
+    },
+    "source_span": "GDPR or data-privacy experience is preferred"
+   },
+   {
+    "id": "scala",
+    "kind": "preference",
+    "type": "skill",
+    "text": "Scala is a plus",
+    "terms": [
+     "scala"
+    ],
+    "params": {
+     "strong": false
+    },
+    "source_span": "Scala is a plus"
+   }
+  ],
+  "clarifying_questions": [],
+  "unknowns": [],
+  "assumptions": [
+   "The role title is Lead Data Engineer and is required.",
+   "Should candidates with primarily services/consulting backgrounds be considered if they have product‑company experience? -> assumed: yes (not a blocking gap, so not asked)"
+  ],
+  "flags": [],
+  "locked": true,
+  "version": 1
+ },
+ "pending_proposal": null,
+ "proposals": [],
+ "approvals": [],
+ "budget_usage": {
+  "steps": 1,
+  "llm_calls": 2,
+  "tokens": 2348,
+  "cost_usd": 0.00074,
+  "elapsed_s": 11.734,
+  "limits": {
+   "max_steps": 15,
+   "max_llm_calls": 12,
+   "max_tokens": 40000,
+   "max_cost_usd": 0.05,
+   "max_wall_s": 180.0
+  }
+ },
+ "shortlist_version": 1,
+ "strategy_history": [],
+ "decisions": [
+  {
+   "step": 1,
+   "action": "stop",
+   "chooser": "code"
+  }
+ ]
+}

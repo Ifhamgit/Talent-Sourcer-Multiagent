@@ -1,5 +1,5 @@
 {
- "run_id": "run_e72d92f3fe8d",
+ "run_id": "run_69fb156e0fcc",
  "state": "awaiting_approval",
  "version": 2,
  "variant": "improved",
@@ -164,10 +164,10 @@
  ],
  "budget_usage": {
   "steps": 2,
-  "llm_calls": 4,
-  "tokens": 2290,
-  "cost_usd": 0.000317,
-  "elapsed_s": 1.172,
+  "llm_calls": 3,
+  "tokens": 1852,
+  "cost_usd": 0.000237,
+  "elapsed_s": 0.844,
   "limits": {
    "max_steps": 15,
    "max_llm_calls": 12,
@@ -180,6 +180,6 @@
  "approvals": [],
  "proposals": [],
  "error": null,
- "created_at": 1796391940.5925632,
- "updated_at": 1796391941.789199
+ "created_at": 1796398434.6580315,
+ "updated_at": 1796398435.5123394
 }
