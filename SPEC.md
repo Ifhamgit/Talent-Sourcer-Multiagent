@@ -1,6 +1,6 @@
 # HireSense — Agentic Shortlist Service · Specification
 
-**Version:** 1.1 · **Date:** 2026-12-04 · **Status:** approved (v1.0), amended per §14
+**Version:** 1.2 · **Date:** 2026-12-04 · **Status:** approved (v1.0), amended per §14
 
 This is the single source of truth. Every requirement has an ID. Every test in
 [docs/TEST_PLAN.md](docs/TEST_PLAN.md) and every eval check in
@@ -286,11 +286,11 @@ FastAPI. JSON in and out. Every mutating call accepts an `Idempotency-Key` heade
 | ID | Requirement |
 |---|---|
 | AI-01 | **Problem.** Given a requirement and an evidence unit, estimate P(unit is genuine work evidence of that capability). Recency is deliberately **not** the scorer's job: staleness is a transparent rule (EVID-04), and recency weights the ranking strength (RANK-04). |
-| AI-02 | **Representation.** Features that work for any skill, so they generalise to skills never seen: lexical alias match (exact or partial); embedding cosine between requirement and unit (fastembed); context type (one-hot); duration (months); depth-cue count; weak-cue or negation flag (training, exposure, alongside, learning, familiar); unsupported-claim flag; contradiction flag; injection flag. |
-| AI-03 | **Model.** Logistic regression (scikit-learn), class-balanced, trained on (requirement, unit) pairs taken from the **tuning split** of gold labels. Calibrated probabilities. τ_met is tuned on the tuning split. The artifact `models/evidence_scorer.json` is committed, along with a training command. |
+| AI-02 | **Representation.** Features that work for any skill, so they generalise to skills never seen: lexical alias match (exact or partial); embedding cosine between requirement and unit; a skill-neutral `learn_vs_do` score (similarity to learning/observing prototypes minus similarity to doing/owning prototypes); context type (one-hot); duration (months); depth-cue count; weak-cue or negation flag (training, exposure, alongside, learning, familiar); unsupported-claim flag; contradiction flag; injection flag. |
+| AI-03 | **Model.** Logistic regression (scikit-learn), class-balanced, features standardised before fitting (the scaler is folded into exported weights), trained on (requirement, unit) pairs from the **tuning split** of gold labels plus generic hard negatives (weak-cue templates, never the probe wording). τ_met is tuned on the tuning split. The artifact `models/evidence_scorer.json` is committed, along with a training command. |
 | AI-04 | **Baseline.** Keyword match (`met` if any alias appears anywhere in the profile). |
 | AI-05 | **Evaluation** on the **holdout** split: per-verdict accuracy, macro-F1 over met/not_met/unknown, precision on `met`. Scorer vs keyword baseline, plus scorer vs LLM-judge on the same items (accuracy and tokens). |
-| AI-06 | **Why not LLM-only.** The note gives the argument with measured numbers: cost and latency per candidate, repeatability, calibrated thresholds, exact evidence offsets, and robustness to injection. The LLM is kept for the gray zone (`0.35 ≤ p < τ_met`) and for brief understanding. |
+| AI-06 | **Why not LLM-only.** The note gives the argument with measured numbers: cost and latency per candidate, repeatability, calibrated thresholds, exact evidence offsets, and robustness to injection. The LLM is kept for the gray zone (`0.35 ≤ p < τ_met`), for brief understanding, and in live mode for one batched **verification of the cited evidence of shortlisted candidates** (covers the scorer's measured blind spot: cue-free misleading phrasings). |
 
 ---
 
@@ -365,4 +365,5 @@ docs/             TEST_PLAN, EVAL_PLAN, LOOP_LOG, TRACEABILITY, ENGINEERING_NOTE
 | Version | Date | Change | Reason |
 |---|---|---|---|
 | 1.0 | 2026-12-04 | First draft. | — |
+| 1.2 | 2026-12-04 | AI-02/03: `learn_vs_do` feature, hard-negative augmentation, standardisation. AI-06: live-mode shortlist evidence verification. | Loop iteration 4–5: misleading descriptions were accepted as evidence (probe 0/54). Fix measured: 66.7% probe, holdout F1 1.0. The residual cue-free cases are covered by the LLM verifier. |
 | 1.1 | 2026-12-04 | A-07: fastembed → onnxruntime + tokenizers, with the same bge-small model. EVID-02: `shallow` and `weak_evidence` reason codes. AI-01/02: the scorer target excludes recency. | fastembed's native deps are blocked by App Control on the dev machine. Making the depth and gray-zone outcomes explicit was needed for labelling. Keeping recency separate means one concern per mechanism. |

@@ -1,0 +1,49 @@
+{
+ "feature_names": [
+  "lex_match",
+  "sem_sim",
+  "ctx_job_description",
+  "ctx_job_title",
+  "ctx_summary",
+  "ctx_skills_list",
+  "ctx_profile_title",
+  "depth",
+  "weak",
+  "negation",
+  "lex_x_weak",
+  "duration",
+  "dates_invalid",
+  "injection",
+  "learn_vs_do"
+ ],
+ "coef": [
+  9.094547,
+  6.538945,
+  2.469877,
+  0.393628,
+  -6.492329,
+  -7.175091,
+  -6.62512,
+  1.712605,
+  -4.983182,
+  0.0,
+  -5.013697,
+  0.429065,
+  -0.170475,
+  0.0,
+  -2.448721
+ ],
+ "intercept": -11.973167,
+ "tau_met": 0.85,
+ "tau_gray": 0.35,
+ "embedder": "onnx",
+ "metrics": {
+  "pairs": 1135,
+  "positives": 160,
+  "tune_pair_accuracy": 0.9991,
+  "tune_verdict_macro_f1": 0.9838,
+  "splits": [
+   "tune"
+  ]
+ }
+}
