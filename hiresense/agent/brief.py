@@ -414,6 +414,10 @@ def validate_spec(text: str, raw: _LLMSpec) -> BriefSpec:
         if kind in ("must", "preference") and not span:
             kind = "inferred"  # BRIEF-02
         terms = _promote_capability(terms, f"{span or ''} {r.text or ''} {_brief_window(text, terms)}")
+        if rtype == "skill" and kind in ("must", "preference") and terms and not any(N.alias_spans(text, t) for t in terms):
+            # the span exists but never names the skill ("scale our platform" -> distributed_systems): an inference
+            demoted.append(f"'{r.text or terms[0]}' is inferred from '{span}', not stated; kept as inferred")
+            kind = "inferred"
         if rtype in ("skill", "domain", "other") and not terms:
             found = N.skills_in_text(r.text or "") or N.skills_in_text(span or "")
             terms = found[:1]

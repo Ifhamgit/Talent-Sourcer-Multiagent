@@ -134,3 +134,18 @@ def test_city_ignored_without_location_requirement():
     """T-FAIR-04 [RANK-05]"""
     text = "Backend engineer with strong Java and Kafka."
     assert score(profile(city="Bengaluru"), text).score == score(profile(city="Dubai"), text).score
+
+
+@pytest.mark.reliability
+def test_verifier_items_use_short_names_and_one_quote():
+    """Live regression (LOOP_LOG #10) [AI-06]: framing matches the measured verifier condition."""
+    import json
+    from hiresense.agent.judge import verify_shortlist
+    from hiresense.llm.client import LLMClient, ScriptedTransport
+    from hiresense.trace import Tracer
+    t = ScriptedTransport([json.dumps({"items": []})])
+    a = score(profile()).model_dump()
+    verify_shortlist(LLMClient(t, tracer=Tracer("v")), Tracer("v"), [a])
+    items = json.loads(t.calls[0]["messages"][-1]["content"])["items"]
+    assert items and all(len(i["quotes"]) == 1 and len(i["requirement"]) <= 30 for i in items)
+    assert {i["requirement"] for i in items} >= {"java", "kafka"}

@@ -173,3 +173,19 @@ def test_live_gpt_oss_brief_output_is_normalised():
     assert {r.id for r in spec.preferences()} == {"product_engineering"}
     assert spec.clarifying_questions == []  # location is not a gap: no pause on a clear brief
     assert any("on-site only" in a for a in spec.assumptions)
+
+
+@pytest.mark.reliability
+def test_skill_inferred_from_non_naming_span_is_not_a_must():
+    """Live regression (LOOP_LOG #10) [BRIEF-02, BRIEF-03]: 'help us scale our platform' -> distributed_systems must
+    emptied the vague brief's shortlist. A span that never names the skill is an inference."""
+    text = BRIEFS["b2"]
+    fake = {"requirements": [
+        {"id": "r1", "kind": "must", "type": "skill", "text": "cloud", "terms": ["cloud"], "params": {}, "source_span": "cloud stuff"},
+        {"id": "r2", "kind": "must", "type": "skill", "text": "scalable systems", "terms": ["distributed_systems"], "params": {},
+         "source_span": "scale our platform"}], "clarifying_questions": []}
+    tr = Tracer("t")
+    spec = B.parse_brief(text, llm=LLMClient(ScriptedTransport([json.dumps(fake)]), tracer=tr), tracer=tr)
+    by = {r.id: r for r in spec.requirements}
+    assert by["distributed_systems"].kind == "inferred" and by["cloud"].kind == "must"
+    assert any("inferred from" in a for a in spec.assumptions)

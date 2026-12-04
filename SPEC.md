@@ -1,6 +1,6 @@
 # HireSense — Agentic Shortlist Service · Specification
 
-**Version:** 1.3 · **Date:** 2026-12-04 · **Status:** approved (v1.0), amended per §14
+**Version:** 1.4 · **Date:** 2026-12-04 · **Status:** approved (v1.0), amended per §14
 
 This is the single source of truth. Every requirement has an ID. Every test in
 [docs/TEST_PLAN.md](docs/TEST_PLAN.md) and every eval check in
@@ -365,6 +365,7 @@ docs/             TEST_PLAN, EVAL_PLAN, LOOP_LOG, TRACEABILITY, ENGINEERING_NOTE
 | Version | Date | Change | Reason |
 |---|---|---|---|
 | 1.0 | 2026-12-04 | First draft. | — |
+| 1.4 | 2026-12-04 | BRIEF-02/04: LLM spans matched Unicode-tolerantly with a verbatim-alias fallback. Requirement ids are canonical terms. Unverifiable must-haves are demoted. Only real gaps are asked and the rest become assumptions. AGENT-03/06: no strategy change or proposal without a shortage. EVAL-02: B0 judges with the same light model as B1 and gets one call per candidate; live n=2 (free-tier quota). EVAL-03: adds a supported-quote rate next to the strict exact-quote rate. | First live runs (LOOP_LOG #9) exposed failure modes the offline tests could not, and the free-tier daily token quota bounds the live sample size. |
 | 1.3 | 2026-12-04 | AGENT-05: strategy changes are required where signals warrant (hard-to-fill), not forced on briefs that fill on the first page. Proposals target the must-have with the most *single-blocker* candidates. | Smoke run: clear/complex/transferable briefs reach 5 confident qualified on page 1, and forcing changes would waste budget. The first proposal picked kernel-bypass→linux, which is meaningless; single-blocker counting picks Rust→C++. |
 | 1.2 | 2026-12-04 | AI-02/03: `learn_vs_do` feature, hard-negative augmentation, standardisation. AI-06: live-mode shortlist evidence verification. | Loop iteration 4–5: misleading descriptions were accepted as evidence (probe 0/54). Fix measured: 66.7% probe, holdout F1 1.0. The residual cue-free cases are covered by the LLM verifier. |
 | 1.1 | 2026-12-04 | A-07: fastembed → onnxruntime + tokenizers, with the same bge-small model. EVID-02: `shallow` and `weak_evidence` reason codes. AI-01/02: the scorer target excludes recency. | fastembed's native deps are blocked by App Control on the dev machine. Making the depth and gray-zone outcomes explicit was needed for labelling. Keeping recency separate means one concern per mechanism. |

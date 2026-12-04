@@ -117,7 +117,7 @@ def test_unsupported_claim(assessor):
 
 @pytest.mark.edge
 def test_stale_skill(assessor):
-    """T-EDGE-10 [EVID-04]"""
+    """T-EDGE-10 [EVID-04, A-13]"""
     p = profile(jobs=[job("Builds dbt models and Python ETL for the analytics team.", start="2021-07"),
                       job("Designed the Kafka streaming backbone for inventory.", start="2014-01", end="2016-06")])
     v = verdict(assessor, p, skill("kafka"))
@@ -290,6 +290,6 @@ def test_training_reads_only_tune_split():
 
 @pytest.mark.unit
 def test_scorer_artifact_matches_feature_set():
-    """[AI-03]"""
+    """[AI-01, AI-03]"""
     sc = load_scorer("hash")
     assert sc.feature_names == F.FEATURE_NAMES and 0.3 < sc.tau_met < 0.95

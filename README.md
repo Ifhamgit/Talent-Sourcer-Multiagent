@@ -14,6 +14,21 @@ nothing without human approval**.
   measured impact.
 - AI usage: [docs/AI_LOG.md](docs/AI_LOG.md).
 
+## Results
+
+Live on the Groq free tier (gpt-oss-120b / gpt-oss-20b), 5 briefs × 2 runs per variant
+([report](eval/reports/20261204-201713-live/summary.md)):
+
+| | nDCG@5 | violations / run | verdict agreement | exact quotes | tokens / run | latency median |
+|---|---|---|---|---|---|---|
+| B0: LLM judges every candidate | 0.668 | 1.0 | 0.897 | 0.39 | 16,716 | 179 s |
+| B1: adaptive agent + evidence scorer | **0.804** | **0** | **0.986** | **1.00** | **3,009 (−82%)** | **6.1 s** |
+
+Offline (deterministic, n=3): B1 nDCG 0.986 vs B0-keyword 0.577. On held-out labels the evidence scorer reaches
+macro-F1 1.00 against keyword matching's 0.61. All 12 agentic journeys pass (55/55 checks). There are 207 tests. Three
+live B1 runs were affected by two issues that are now fixed and covered by regression tests, but not yet re-measured
+live because the daily quota ran out. See [docs/ENGINEERING_NOTE.md](docs/ENGINEERING_NOTE.md).
+
 ## Setup (about 10 minutes, no credentials)
 
 Requires Python 3.11+.
@@ -22,7 +37,7 @@ Requires Python 3.11+.
 python -m venv .venv
 .venv\Scripts\activate            # Windows   (macOS/Linux: source .venv/bin/activate)
 pip install -e ".[dev]"
-python -m pytest                   # 200+ tests, offline, deterministic (about 3-4 minutes)
+python -m pytest                   # 207 tests, offline, deterministic (about 3-4 minutes)
 ```
 
 Everything runs **offline by default**. With no API key, the LLM-dependent steps use deterministic fallbacks: a rule
