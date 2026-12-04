@@ -25,6 +25,7 @@ from .planner import (TRANSFORMS, Decision, LLMPlanner, PolicyPlanner, allowed_a
                       detect_signals, proposable, stop_reason_valid)
 
 PAGE = 20
+REVIEW_DEPTH = 40
 DECISION_SIGNALS = {"LOW_RESULTS", "LOW_YIELD", "STAGNATION", "BOTTLENECK", "TOO_MANY", "EXHAUSTED_RESULTS"}
 
 
@@ -248,8 +249,10 @@ class SearchAgent:
                 for s in sig:
                     if s["name"] not in state["last_signals"]:
                         self.tracer.event("signal", s["name"], output=s, reason=s.get("detail"))
-                enough = confident_qualified(state["assessments"]) >= 5
                 more = last["offset"] + last["returned"] < last["total"]
+                # "enough": 5 confident qualified AND the retrieved pool reviewed (no more pages, or >= REVIEW_DEPTH
+                # profiles read). Reading a page costs no LLM tokens, so stopping on page 1 would trade recall for nothing.
+                enough = confident_qualified(state["assessments"]) >= 5 and (not more or len(state["seen"]) >= REVIEW_DEPTH)
                 changed = bool((names & DECISION_SIGNALS) - set(state["last_signals"]))
                 state["last_signals"] = sorted(names)
                 if not (enough or changed or not more or state["stagnant"] >= 1):

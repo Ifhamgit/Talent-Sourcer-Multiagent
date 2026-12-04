@@ -33,7 +33,7 @@ def assessor() -> Assessor:
 
 
 def gateway(db_path, corp=None) -> MCPGateway:
-    return MCPGateway(build_server(corpus=corp or corpus(), db_path=db_path))
+    return MCPGateway(build_server(corpus=corp if corp is not None else corpus(), db_path=db_path))
 
 
 def spec_for(bid: str):

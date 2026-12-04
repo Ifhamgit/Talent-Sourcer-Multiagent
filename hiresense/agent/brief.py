@@ -54,9 +54,10 @@ def _segments(text: str) -> list[tuple[int, int]]:
 
 
 def _sentence_of(text: str, pos: int) -> str:
-    starts = [m.end() for m in re.finditer(r"[.!?](?=\s|$)", text[:pos])]
+    """The clause around pos, bounded by . ! ? or ; (a semicolon starts a new requirement clause)."""
+    starts = [m.end() for m in re.finditer(r"[.!?;](?=\s|$)", text[:pos])]
     s = starts[-1] if starts else 0
-    m = re.search(r"[.!?](?=\s|$)", text[pos:])
+    m = re.search(r"[.!?;](?=\s|$)", text[pos:])
     e = pos + m.end() if m else len(text)
     return text[s:e]
 
@@ -74,7 +75,8 @@ _TRAIL_PREF = re.compile(r"\b(?:is|are|would be|will be)\s+(?:a\s+)?(?:plus|bonu
 def _kind_for(text: str, a: int, b: int) -> str:
     seg = text[a:b]
     sent = _sentence_of(text, a)
-    if (_LEAD_PREF.search(sent) or _TRAIL_PREF.search(sent.strip())) and not _has(seg, NEG_MARKERS):
+    explicit_must = _has(seg, ["must", "strong", "required", "need ", "needs "])
+    if (_LEAD_PREF.search(sent) or _TRAIL_PREF.search(sent.strip().rstrip(";"))) and not _has(seg, NEG_MARKERS) and not explicit_must:
         return "preference"  # sentence-level marker governs the whole list ("X, Y or Z is a plus")
     if _has(seg, NEG_MARKERS) or _has(sent, NEG_MARKERS) and not _has(seg, ["must", "strong"]):
         return "negated"

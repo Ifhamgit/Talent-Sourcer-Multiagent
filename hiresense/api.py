@@ -131,7 +131,7 @@ def create_app(service: RunService | None = None, db_path: Path | None = None, c
     def build() -> RunService:
         s = settings()
         db = Path(db_path or s.db_path)
-        corp = corpus or Corpus.load()
+        corp = corpus if corpus is not None else Corpus.load()
         if s.mcp_transport == "stdio":
             env = {"HIRESENSE_DB": str(db), "HIRESENSE_DATA_DIR": str(s.data_dir), "HIRESENSE_EMBEDDER": s.embedder}
             gw = MCPGateway(stdio_target(env))

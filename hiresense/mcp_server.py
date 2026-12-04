@@ -146,7 +146,7 @@ class HireSenseMCP(MCPServer):
 
 
 def build_server(corpus: Corpus | None = None, db_path: Path | None = None) -> HireSenseMCP:
-    return HireSenseMCP(corpus or Corpus.load(), Store(db_path))
+    return HireSenseMCP(corpus if corpus is not None else Corpus.load(), Store(db_path))
 
 
 def main() -> int:

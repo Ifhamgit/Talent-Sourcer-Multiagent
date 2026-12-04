@@ -17,6 +17,8 @@ from .models import BriefSpec, CandidateAssessment, Profile, Requirement, Verdic
 
 SHORTLIST_MAX = 5
 CONFIDENT = 0.6
+# "Staff Engineer" is senior; "Member of Technical Staff" is an ambiguous title (rubric), so match roles, not words.
+SENIOR_RX = re.compile(r"\b(?:senior|sr\.?|lead|principal|head of|architect|staff\s+(?:software|data|ml|backend|platform|site|engineer))\b", re.I)
 
 
 def _cue(text: str, cues: list[str]) -> bool:
@@ -49,7 +51,7 @@ def preference_hits(profile: Profile, units, spec_prefs: list[Requirement], asse
             hit, why = bool(st), "startup experience" if st else ""
         elif r.type == "title" or r.id == "senior":
             titles = [profile.title or ""] + [j.title or "" for j in profile.jobs]
-            hit, why = any(_cue(t, vocab.SENIOR_TITLE_CUES) for t in titles), "senior title"
+            hit, why = any(SENIOR_RX.search(t) for t in titles), "senior title"
         elif r.terms:
             v = assessor.skill_verdict(profile, Requirement(id=r.id, kind="preference", type="skill", text=r.text,
                                                             terms=r.terms, params={}), units)
