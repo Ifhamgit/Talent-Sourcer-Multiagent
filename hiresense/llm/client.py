@@ -129,8 +129,15 @@ class ReplayTransport:
 class RateLimiter:
     def __init__(self, tpm: int, rpm: int, clock=time.monotonic, sleep=time.sleep):
         self.tpm, self.rpm, self.clock, self.sleep = tpm, rpm, clock, sleep
-        self.window: deque[tuple[float, int]] = deque()
+        self.window: deque[list] = deque()
+        self.last: list | None = None
         self.lock = threading.Lock()
+
+    def settle(self, entry: list | None, actual_tokens: int) -> None:
+        """Replace the pre-call estimate with the tokens actually used (estimates assume max_tokens)."""
+        if entry is not None:
+            with self.lock:
+                entry[1] = actual_tokens
 
     def acquire(self, est_tokens: int) -> float:
         waited = 0.0
@@ -139,9 +146,10 @@ class RateLimiter:
                 now = self.clock()
                 while self.window and now - self.window[0][0] >= 60:
                     self.window.popleft()
-                used = sum(t for _, t in self.window)
+                used = sum(e[1] for e in self.window)
                 if (used + est_tokens <= self.tpm or not self.window) and len(self.window) < self.rpm:
-                    self.window.append((now, est_tokens))
+                    self.window.append([now, est_tokens])
+                    self.last = self.window[-1]
                     return waited
                 wait = max(0.05, 60 - (now - self.window[0][0]))
                 self.sleep(wait)
@@ -193,8 +201,11 @@ class LLMClient:
         while True:
             if self.budget:
                 self.budget.check_llm()
+            entry = None
             if self.limiter_factory:
-                waited = self.limiter_factory(model).acquire(max_tokens + sum(len(m["content"]) for m in messages) // 4)
+                lim = self.limiter_factory(model)
+                waited = lim.acquire(max_tokens + sum(len(m["content"]) for m in messages) // 4)
+                entry = lim.last
                 if waited:
                     self.tracer.event("guard", "rate_limiter_wait", reason=f"waited {waited:.1f}s to respect TPM/RPM")
             t0 = time.perf_counter()
@@ -219,6 +230,8 @@ class LLMClient:
             u = out.get("usage") or {}
             tin, tout = int(u.get("prompt_tokens", 0)), int(u.get("completion_tokens", 0))
             cost = 0.0 if out.get("replayed") else self.cost(model, tin, tout)
+            if entry is not None:
+                self.limiter_factory(model).settle(entry, tin + tout)
             if self.budget:
                 self.budget.add_llm(tin, tout, cost)
             self.tracer.event("llm_call", task, model=model, input={"messages": len(messages)},

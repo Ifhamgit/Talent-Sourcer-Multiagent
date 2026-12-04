@@ -10,6 +10,7 @@ years/location/leadership, so B0 is runnable everywhere; reports always state wh
 from __future__ import annotations
 
 import json
+import re
 from typing import Literal
 
 from pydantic import BaseModel, Field
@@ -21,7 +22,7 @@ from .models import BriefSpec, CandidateAssessment, EvidenceRef, Profile, Verdic
 from .safety import wrap_untrusted
 from .trace import Tracer
 
-TOP_K = 30
+TOP_K = 20  # one page, the same first page B1 sees; one LLM call per candidate
 
 
 class _BReq(BaseModel):
@@ -79,7 +80,7 @@ def run_baseline(gw, assessor: Assessor, tracer: Tracer, bud, llm, spec: BriefSp
             try:
                 req_desc = [{"req_id": r.id, "type": r.type, "text": r.text, "params": r.params} for r in musts]
                 body = json.dumps({"requirements": req_desc}) + "\n" + wrap_untrusted(pid, json.dumps(raw, ensure_ascii=False))
-                o = llm.json_call("b0_judge", B0_SYSTEM, body, _BOut, role="primary", max_tokens=700)
+                o = llm.json_call("b0_judge", B0_SYSTEM, body, _BOut, role="light", max_tokens=700)
                 by = {x.req_id: x for x in o.requirements}
                 verdicts = []
                 for r in musts:
@@ -111,3 +112,32 @@ def run_baseline(gw, assessor: Assessor, tracer: Tracer, bud, llm, spec: BriefSp
 
 def quote_exact(raw: dict, ev: dict) -> bool:
     return bool(ev.get("quote")) and ev["quote"] in _field(raw, ev.get("source_path", ""))
+
+
+def _norm(t: str) -> str:
+    return re.sub(r"\s+", " ", re.sub(r"[\[\]{}\"']", " ", t)).strip().lower()
+
+
+def quote_supported(raw: dict, ev: dict) -> bool:
+    """Lenient evidence check: after stripping a leading `key:` and JSON punctuation, the quoted text exists in the
+    cited field (or, for list fields, every quoted item is in the list). Separates 'quoted the JSON' from fabrication."""
+    q, path = ev.get("quote") or "", ev.get("source_path") or ""
+    if not q:
+        return False
+    if quote_exact(raw, ev):
+        return True
+    key = path.split("[")[0].split(".")[-1]
+    q2 = re.sub(r"^\W*" + re.escape(key) + r"\W*[:=]\s*", "", q.strip(), flags=re.I)
+    m = re.match(r"jobs\[(\d+)\]\.(\w+)", path)
+    try:
+        val = raw["jobs"][int(m.group(1))].get(m.group(2)) if m else raw.get(path.split("[")[0])
+    except (IndexError, KeyError, TypeError, AttributeError):
+        return False
+    if val is None:
+        return False
+    if isinstance(val, list):
+        items = [_norm(x) for x in re.split(r",", _norm(q2)) if x.strip()]
+        vals = {_norm(str(v)) for v in val}
+        return bool(items) and all(any(i == v or i in v for v in vals) for i in items)
+    return _norm(q2) != "" and _norm(q2) in _norm(str(val))
+

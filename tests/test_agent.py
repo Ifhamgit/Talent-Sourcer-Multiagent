@@ -184,3 +184,15 @@ def test_hard_to_fill_adapts_then_proposes(gw):
     p = st["pending_proposal"]
     assert p["req_id"] == "rust" and "cpp" in p["change"]["add_terms"]
     assert spec.get("rust").terms == ["rust"]  # unchanged until a human approves (AGENT-06)
+
+
+def test_no_strategy_change_or_proposal_without_shortage(gw):
+    """[AGENT-03, AGENT-06] Live regression (LOOP_LOG #9): with >= 5 confident qualified, the LLM planner tried to
+    broaden and then relax a must-have. Code now only allows reviewing pages or stopping."""
+    from hiresense.agent.planner import allowed_actions
+    st0 = {"strategy_history": [], "strategy": {"mode": "lexical", "city_filter": True}, "stagnant": 0,
+           "transforms_tried": [], "assessments": {}, "proposals_made": 0}
+    assert allowed_actions(st0, spec_for("b1"), [], False, True, shortage=False) == ["continue_paging"]
+    assert allowed_actions(st0, spec_for("b1"), [], False, False, shortage=False) == ["stop"]
+    st, tr, *_ = run_agent(gw, spec_for("b1"), planner=ScriptedPlanner(["broaden_synonyms", "propose_requirement_change"]))
+    assert not st["strategy_history"] and not st["pending_proposal"]

@@ -96,10 +96,15 @@ def proposable(state: dict, spec, sig: list[dict]) -> dict | None:
     return None
 
 
-def allowed_actions(state: dict, spec, sig: list[dict], enough: bool, more_pages: bool) -> list[str]:
+def allowed_actions(state: dict, spec, sig: list[dict], enough: bool, more_pages: bool,
+                    shortage: bool = True) -> list[str]:
+    """What the planner MAY do. No shortage (>= 5 confident qualified) -> only review the remaining pages or stop:
+    broadening or relaxing a must-have would spend budget (and a human's attention) for nothing."""
     names = {s["name"] for s in sig}
     if enough:
         return ["stop"]
+    if not shortage:
+        return ["continue_paging"] if more_pages else ["stop"]
     changes = len(state["strategy_history"])
     st = state["strategy"]
     if state["stagnant"] >= 2:
@@ -182,7 +187,7 @@ class _PlannerOut(BaseModel):
 PLANNER_SYSTEM = """You are the planning component of a recruiting search agent. Choose the next action.
 You get a compact observation (counts, signals, strategy, budget) and the list of allowed actions.
 Return JSON {"action": <one of allowed>, "reason": <one short sentence>, "stop_reason": <enough_qualified|stagnation|exhausted, only if action is stop>}.
-Guidance: keep paging while new qualified candidates appear; on LOW_RESULTS/LOW_YIELD broaden with synonyms or
+Guidance: if qualified_confident >= 5, only finish reviewing pages and stop; keep paging while new qualified candidates appear; on LOW_RESULTS/LOW_YIELD broaden with synonyms or
 relax search-time filters; on BOTTLENECK search the blocking requirement first; propose a requirement change only
 when strategies are exhausted; stop when enough qualified candidates exist or nothing new is being found.
 Never invent actions. The observation contains no candidate text; do not ask for it."""

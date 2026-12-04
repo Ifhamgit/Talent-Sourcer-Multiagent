@@ -22,7 +22,7 @@ from pathlib import Path
 from fastapi.testclient import TestClient
 
 from hiresense.api import create_app
-from hiresense.baseline import quote_exact
+from hiresense.baseline import quote_exact, quote_supported
 from hiresense.config import ROOT, settings
 from hiresense.corpus import Corpus
 from hiresense.gateway import MCPGateway
@@ -71,11 +71,15 @@ class Harness:
     def run(self, bid: str, variant: str) -> dict:
         c = self.client
         t0 = time.perf_counter()
-        v = c.post("/runs", json={"brief_id": bid, "variant": variant}).json()
+        # B0 judges every candidate (one LLM call each), so it gets room for TOP_K calls; B1 keeps the default budget.
+        budgets = {"max_llm_calls": 25, "max_tokens": 80000} if variant == "baseline" else None
+        body = {"brief_id": bid, "variant": variant, **({"budgets": budgets} if budgets else {})}
+        v = c.post("/runs", json=body).json()
         rid = v["run_id"]
         questions = v.get("pending_questions", [])
         if v["state"] == "awaiting_clarification":
-            ans = {q["id"]: GOLD["b2"]["scripted_answers"].get(q["targets"], q["default"]) for q in questions}
+            scripted = GOLD.get(bid, {}).get("scripted_answers", {})  # only the vague brief has scripted answers
+            ans = {q["id"]: scripted.get(q["targets"], q["default"]) for q in questions}
             v = c.post(f"/runs/{rid}/clarify", json={"answers": ans}).json()
         proposals = 0
         while v["state"] == "awaiting_requirement_approval":
@@ -102,7 +106,7 @@ class Harness:
             return gold[p]["relevance"] if p in gold else silver_grade(p, bid)
         pool = set(gold) | relevant_silver
         # evidence accuracy
-        quotes, exact = 0, 0
+        quotes, exact, supported = 0, 0, 0
         agree, agree_n = 0, 0
         for e in res["shortlist"] + res["provisional"]:
             raw = self.corpus.raw[e["profile_id"]]
@@ -112,6 +116,7 @@ class Harness:
                         continue
                     quotes += 1
                     exact += quote_exact(raw, ev) if not ev["source_path"].startswith("skills[") else 1
+                    supported += quote_supported(raw, ev) if not ev["source_path"].startswith("skills[") else 1
                 lab = gold.get(e["profile_id"])
                 if lab and vd["req_id"] in lab["must_haves"]:
                     agree_n += 1
@@ -140,6 +145,7 @@ class Harness:
             "p5": round(M.precision_at_k(shortlist, {p for p in pool if grade(p) >= 2}), 4),
             "label_coverage": round(sum(1 for p in shortlist if p in gold) / len(shortlist), 4) if shortlist else None,
             "exact_quote_rate": round(exact / quotes, 4) if quotes else None,
+            "supported_quote_rate": round(supported / quotes, 4) if quotes else None,
             "verdict_agreement": round(agree / agree_n, 4) if agree_n else None,
             "violations": violations, "violations_total": sum(violations.values()),
             "llm_calls": tr["llm_calls"], "tokens": tr["tokens_in"] + tr["tokens_out"], "tokens_in": tr["tokens_in"],
@@ -156,7 +162,7 @@ def _over_budget(run) -> bool:
 
 
 def aggregate(rows: list[dict]) -> dict:
-    keys = ["must_precision", "must_recall", "recall_gold", "recall_silver", "ndcg5", "p5", "exact_quote_rate",
+    keys = ["must_precision", "must_recall", "recall_gold", "recall_silver", "ndcg5", "p5", "exact_quote_rate", "supported_quote_rate",
             "verdict_agreement", "violations_total", "llm_calls", "tokens", "cost_usd", "tool_calls", "strategy_changes"]
     out = {k: M.mean([r[k] for r in rows]) for k in keys}
     out["latency"] = M.latency_summary([r["latency_s"] for r in rows])
@@ -178,7 +184,7 @@ def conditions() -> dict:
 
 def md_table(agg: dict[str, dict]) -> str:
     cols = [("must_recall", "must R"), ("must_precision", "must P"), ("recall_gold", "recall@pool (gold)"),
-            ("ndcg5", "nDCG@5"), ("p5", "P@5"), ("exact_quote_rate", "exact quotes"), ("verdict_agreement", "verdict agree"),
+            ("ndcg5", "nDCG@5"), ("p5", "P@5"), ("exact_quote_rate", "exact quotes"), ("supported_quote_rate", "supported quotes"), ("verdict_agreement", "verdict agree"),
             ("violations_total", "violations"), ("llm_calls", "LLM calls"), ("tokens", "tokens"), ("cost_usd", "cost $"),
             ("tool_calls", "tool calls"), ("strategy_changes", "strategy changes")]
     lines = ["| variant | " + " | ".join(c[1] for c in cols) + " | latency median / P95 (s) | runs |",

@@ -260,7 +260,8 @@ class SearchAgent:
                     self.tracer.event("decision", "continue_paging", chooser="code",
                                       reason="no new signal and more results available (chain step)")
                     continue
-                allowed = allowed_actions(state, spec, sig, enough, more)
+                shortage = confident_qualified(state["assessments"]) < 5
+                allowed = allowed_actions(state, spec, sig, enough, more, shortage)
                 if not self.allow_proposals and "propose_requirement_change" in allowed:
                     allowed.remove("propose_requirement_change")
                 obs = self.observation(spec, state, sig, last, enough)
