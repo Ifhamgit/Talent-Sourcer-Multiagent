@@ -1,0 +1,17 @@
+{
+ "b1": {
+  "kind": "clear"
+ },
+ "b2": {
+  "kind": "vague"
+ },
+ "b3": {
+  "kind": "complex"
+ },
+ "b4": {
+  "kind": "hard_to_fill"
+ },
+ "b5": {
+  "kind": "transferable"
+ }
+}

@@ -1,0 +1,22 @@
+[
+ {
+  "id": "b1",
+  "text": "Senior backend engineer in Bengaluru, 5–8 years, strong Java and Kafka, preferably product engineering experience, with experience building scalable distributed systems."
+ },
+ {
+  "id": "b2",
+  "text": "We need a good engineer who can help us scale our platform. Should be comfortable with cloud stuff. Startup experience would be nice."
+ },
+ {
+  "id": "b3",
+  "text": "Lead data engineer for our analytics platform, based in Hyderabad or Pune (hybrid). Needs 8+ years overall, hands-on Spark and Airflow in production, and must have led a team of at least 3 engineers. GDPR or data-privacy experience is preferred; Scala is a plus. Please avoid pure services or consulting backgrounds unless they also have product-company experience."
+ },
+ {
+  "id": "b4",
+  "text": "Senior Rust engineer in Chennai with 6+ years who has built low-latency trading or matching-engine systems in production, plus hands-on kernel-bypass networking (DPDK or similar)."
+ },
+ {
+  "id": "b5",
+  "text": "MLOps / ML platform engineer, Bengaluru or remote within India, 4+ years. Must have built and operated Kubernetes-based infrastructure and be strong in Python. Prior ML experience is not required: strong SRE, DevOps or infrastructure engineers who want to move into ML platform work are welcome. Experience with ML tooling such as Kubeflow, MLflow or feature stores is a plus."
+ }
+]

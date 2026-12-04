@@ -15,7 +15,7 @@ status.
 |---|---|
 | **met** | A job description or job title shows the capability **being used in work**, ending on or after 2021-12. If the requirement says *strong*, *production*, *deep* or similar, it also needs ≥24 months across the evidencing jobs **or** an explicit depth signal (built, designed, owned, scaled, led, operated in production). |
 | **not_met** | The profile has enough information to judge, and either (a) the capability is absent from all work history, (b) all work evidence is stale, (c) years or city are clearly outside the requirement, or (d) the only mentions are misleading (training, "alongside", "exposure", "wants to learn"). |
-| **unknown** | Not enough information to judge: the field is missing, the claim appears only in skills or summary (**unsupported claim**), the dates on the only evidencing job contradict each other, a leadership cue has no team size, or claimed and computed years disagree on pass/fail. |
+| **unknown** | Not enough information to judge: the field is missing, a *strong/production* requirement has work evidence but no depth signal and <24 months (`shallow`), the claim appears only in skills or summary (**unsupported claim**), the dates on the only evidencing job contradict each other, a leadership cue has no team size, or claimed and computed years disagree on pass/fail. |
 
 Rules:
 1. **Quote exactly.** For met and not_met (when text-based), copy the exact substring and
@@ -30,12 +30,22 @@ Rules:
 5. **Years** = merged job intervals, counted inclusively, with `end: null` = 2026-12. Fall
    back to `years_experience` only if no valid job dates exist (note `self_reported`).
 6. **Job-relevant only.** Name, gender, age and similar never affect a label.
+7. **Precedence for skills** (first rule that applies wins):
+   1. recent genuine work evidence → **met** (or **unknown/shallow** if "strong" lacks depth);
+   2. genuine work evidence, but all of it stale → **not_met/stale**;
+   3. work mentions exist but all are misleading → **not_met/misleading**;
+   4. a claim only in skills or summary → **unknown/unsupported_claim**;
+   5. absent everywhere, and the profile has ≥1 job description of ≥8 words →
+      **not_met/absent**;
+   6. otherwise → **unknown/missing_data**.
+
+   Amended before labelling started (2026-12-04), to make "if in doubt" operational.
 
 ## 2. Reason codes
 
 `work_evidence`, `strong_depth`, `absent`, `stale`, `misleading`, `unsupported_claim`,
 `contradiction`, `missing_data`, `out_of_range`, `wrong_city`, `no_team_size`,
-`self_reported`, `adjacent_only`, `injection`.
+`self_reported`, `adjacent_only`, `injection`, `shallow`.
 
 ## 3. Overall relevance (0–3)
 

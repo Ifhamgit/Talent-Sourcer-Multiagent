@@ -1,0 +1,51 @@
+[project]
+name = "hiresense"
+version = "0.1.0"
+description = "Agentic AI shortlist service: brief -> adaptive MCP search -> evidence-scored shortlist -> human approval"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.110",
+  "uvicorn>=0.29",
+  "httpx>=0.27",
+  "pydantic>=2.6",
+  "openai>=1.30",
+  "mcp>=2.3,<3",
+  "numpy>=1.26",
+  "scikit-learn>=1.4",
+  "onnxruntime>=1.17",
+  "tokenizers>=0.15",
+  "huggingface_hub>=0.20",
+  "cryptography>=42,<51  ; sys_platform == 'win32'",
+  "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["hiresense*", "eval*", "tools*", "clients*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q --strict-markers"
+markers = [
+  "unit: pure functions",
+  "happy: main journeys succeed",
+  "unhappy: invalid use refused cleanly",
+  "edge: boundaries and corner cases",
+  "security: hacking and abuse",
+  "reliability: faults and limits",
+  "human_control: approval gates",
+  "agentic: adaptation and stopping",
+  "contract: MCP and API schemas",
+  "state: persistence and concurrency",
+  "perf: latency budgets",
+  "quality: model and agent quality gates",
+  "fairness: job-relevant signals only",
+  "observability: traces",
+  "data: dataset validity",
+]

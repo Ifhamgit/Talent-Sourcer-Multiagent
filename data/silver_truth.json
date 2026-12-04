@@ -1,0 +1,1368 @@
+{
+ "P001": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_frontend"
+ },
+ "P002": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_pm"
+ },
+ "P003": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_salesforce"
+ },
+ "P004": {
+  "intended": {
+   "b1": "qualified"
+  },
+  "adjacent_for": [],
+  "archetype": "b1_qualified"
+ },
+ "P005": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_salesforce"
+ },
+ "P006": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_datasci"
+ },
+ "P007": {
+  "intended": {
+   "b2": "provisional"
+  },
+  "adjacent_for": [],
+  "archetype": "b2_no_jobs"
+ },
+ "P008": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_android"
+ },
+ "P009": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_android"
+ },
+ "P010": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "b1_wrong_city"
+ },
+ "P011": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_php"
+ },
+ "P012": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_analyst"
+ },
+ "P013": {
+  "intended": {},
+  "adjacent_for": [
+   "b2"
+  ],
+  "archetype": "b2_adjacent_gcp"
+ },
+ "P014": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_frontend"
+ },
+ "P015": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_support"
+ },
+ "P016": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_java_other"
+ },
+ "P017": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_analyst"
+ },
+ "P018": {
+  "intended": {
+   "b3": "qualified"
+  },
+  "adjacent_for": [],
+  "archetype": "b3_qualified"
+ },
+ "P019": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_salesforce"
+ },
+ "P020": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_frontend"
+ },
+ "P021": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "b1_years_out"
+ },
+ "P022": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_datasci"
+ },
+ "P023": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_support"
+ },
+ "P024": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_node"
+ },
+ "P025": {
+  "intended": {},
+  "adjacent_for": [
+   "b4"
+  ],
+  "archetype": "b4_cpp_elsewhere"
+ },
+ "P026": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_java_other"
+ },
+ "P027": {
+  "intended": {
+   "b1": "provisional"
+  },
+  "adjacent_for": [],
+  "archetype": "b1_kafka_unsupported"
+ },
+ "P028": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_embedded"
+ },
+ "P029": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_support"
+ },
+ "P030": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_designer"
+ },
+ "P031": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_android"
+ },
+ "P032": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_qa"
+ },
+ "P033": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "b1_kafka_misleading"
+ },
+ "P034": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_frontend"
+ },
+ "P035": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_qa"
+ },
+ "P036": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "b5_python_weak"
+ },
+ "P037": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_ios"
+ },
+ "P038": {
+  "intended": {
+   "b1": "qualified"
+  },
+  "adjacent_for": [],
+  "archetype": "b1_qualified"
+ },
+ "P039": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_datasci"
+ },
+ "P040": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "b3_wrong_city"
+ },
+ "P041": {
+  "intended": {
+   "b5": "qualified"
+  },
+  "adjacent_for": [],
+  "archetype": "b5_qualified_transferable"
+ },
+ "P042": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_datasci"
+ },
+ "P043": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_support"
+ },
+ "P044": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_pm"
+ },
+ "P045": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_node"
+ },
+ "P046": {
+  "intended": {},
+  "adjacent_for": [
+   "b4"
+  ],
+  "archetype": "b4_rust_no_bypass"
+ },
+ "P047": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_dotnet"
+ },
+ "P048": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_analyst"
+ },
+ "P049": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_datasci"
+ },
+ "P050": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_qa"
+ },
+ "P051": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "b1_stale"
+ },
+ "P052": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_pm"
+ },
+ "P053": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_dotnet"
+ },
+ "P054": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_ios"
+ },
+ "P055": {
+  "intended": {},
+  "adjacent_for": [
+   "b1"
+  ],
+  "archetype": "b1_adjacent"
+ },
+ "P056": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_pm"
+ },
+ "P057": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "b5_outside_india"
+ },
+ "P058": {
+  "intended": {
+   "b2": "qualified"
+  },
+  "adjacent_for": [],
+  "archetype": "b2_qualified"
+ },
+ "P059": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_datasci"
+ },
+ "P060": {
+  "intended": {},
+  "adjacent_for": [
+   "b1"
+  ],
+  "archetype": "b1_adjacent"
+ },
+ "P061": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_dotnet"
+ },
+ "P062": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_frontend"
+ },
+ "P063": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "b4_bypass_misleading"
+ },
+ "P064": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_ios"
+ },
+ "P065": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_php"
+ },
+ "P066": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_designer"
+ },
+ "P067": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_go"
+ },
+ "P068": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_go"
+ },
+ "P069": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_android"
+ },
+ "P070": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_salesforce"
+ },
+ "P071": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_analyst"
+ },
+ "P072": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_node"
+ },
+ "P073": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_datasci"
+ },
+ "P074": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "b2_wrong_city"
+ },
+ "P075": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_java_other"
+ },
+ "P076": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_java_other"
+ },
+ "P077": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_dotnet"
+ },
+ "P078": {
+  "intended": {
+   "b5": "qualified"
+  },
+  "adjacent_for": [],
+  "archetype": "b5_qualified_ml"
+ },
+ "P079": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_java_other"
+ },
+ "P080": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_analyst"
+ },
+ "P081": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_embedded"
+ },
+ "P082": {
+  "intended": {
+   "b5": "qualified"
+  },
+  "adjacent_for": [],
+  "archetype": "b5_qualified_transferable"
+ },
+ "P083": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_designer"
+ },
+ "P084": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_datasci"
+ },
+ "P085": {
+  "intended": {},
+  "adjacent_for": [
+   "b2"
+  ],
+  "archetype": "b2_adjacent_gcp"
+ },
+ "P086": {
+  "intended": {
+   "b1": "qualified"
+  },
+  "adjacent_for": [],
+  "archetype": "b1_injection_qualified"
+ },
+ "P087": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_designer"
+ },
+ "P088": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_ios"
+ },
+ "P089": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_ios"
+ },
+ "P090": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_ios"
+ },
+ "P091": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_qa"
+ },
+ "P092": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_embedded"
+ },
+ "P093": {
+  "intended": {
+   "b1": "qualified"
+  },
+  "adjacent_for": [],
+  "archetype": "b1_qualified"
+ },
+ "P094": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_ios"
+ },
+ "P095": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_support"
+ },
+ "P096": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_embedded"
+ },
+ "P097": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_frontend"
+ },
+ "P098": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_node"
+ },
+ "P099": {
+  "intended": {
+   "b2": "qualified"
+  },
+  "adjacent_for": [],
+  "archetype": "b2_qualified"
+ },
+ "P100": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_go"
+ },
+ "P101": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_designer"
+ },
+ "P102": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_pm"
+ },
+ "P103": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_node"
+ },
+ "P104": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_qa"
+ },
+ "P105": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_qa"
+ },
+ "P106": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_java_other"
+ },
+ "P107": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_java_other"
+ },
+ "P108": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_salesforce"
+ },
+ "P109": {
+  "intended": {
+   "b1": "provisional"
+  },
+  "adjacent_for": [],
+  "archetype": "b1_claim_mismatch"
+ },
+ "P110": {
+  "intended": {
+   "b4": "qualified"
+  },
+  "adjacent_for": [],
+  "archetype": "b4_qualified"
+ },
+ "P111": {
+  "intended": {},
+  "adjacent_for": [
+   "b4"
+  ],
+  "archetype": "b4_rust_no_trading"
+ },
+ "P112": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_pm"
+ },
+ "P113": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_qa"
+ },
+ "P114": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_support"
+ },
+ "P115": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_frontend"
+ },
+ "P116": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "b5_outside_india"
+ },
+ "P117": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_dotnet"
+ },
+ "P118": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_go"
+ },
+ "P119": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_java_other"
+ },
+ "P120": {
+  "intended": {},
+  "adjacent_for": [
+   "b4"
+  ],
+  "archetype": "b4_cpp_elsewhere"
+ },
+ "P121": {
+  "intended": {
+   "b1": "provisional"
+  },
+  "adjacent_for": [],
+  "archetype": "b1_contradiction"
+ },
+ "P122": {
+  "intended": {
+   "b1": "qualified"
+  },
+  "adjacent_for": [],
+  "archetype": "b1_qualified_services"
+ },
+ "P123": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_salesforce"
+ },
+ "P124": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_php"
+ },
+ "P125": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_frontend"
+ },
+ "P126": {
+  "intended": {
+   "b4": "provisional"
+  },
+  "adjacent_for": [],
+  "archetype": "b4_missing_city"
+ },
+ "P127": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_support"
+ },
+ "P128": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "b1_years_out"
+ },
+ "P129": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_designer"
+ },
+ "P130": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_php"
+ },
+ "P131": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_datasci"
+ },
+ "P132": {
+  "intended": {
+   "b2": "qualified"
+  },
+  "adjacent_for": [],
+  "archetype": "b2_qualified"
+ },
+ "P133": {
+  "intended": {
+   "b5": "qualified"
+  },
+  "adjacent_for": [],
+  "archetype": "b5_qualified_ml"
+ },
+ "P134": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "b1_stale"
+ },
+ "P135": {
+  "intended": {},
+  "adjacent_for": [
+   "b4"
+  ],
+  "archetype": "b4_cpp_chennai"
+ },
+ "P136": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "b5_too_junior"
+ },
+ "P137": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "b2_wrong_city"
+ },
+ "P138": {
+  "intended": {
+   "b5": "qualified"
+  },
+  "adjacent_for": [],
+  "archetype": "b5_qualified_transferable"
+ },
+ "P139": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_analyst"
+ },
+ "P140": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_ios"
+ },
+ "P141": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_qa"
+ },
+ "P142": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_php"
+ },
+ "P143": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_php"
+ },
+ "P144": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "b5_outside_india"
+ },
+ "P145": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_dotnet"
+ },
+ "P146": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_designer"
+ },
+ "P147": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_qa"
+ },
+ "P148": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_embedded"
+ },
+ "P149": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_go"
+ },
+ "P150": {
+  "intended": {
+   "b2": "qualified"
+  },
+  "adjacent_for": [],
+  "archetype": "b2_qualified"
+ },
+ "P151": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_embedded"
+ },
+ "P152": {
+  "intended": {
+   "b2": "qualified"
+  },
+  "adjacent_for": [],
+  "archetype": "b2_qualified"
+ },
+ "P153": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "b1_wrong_city"
+ },
+ "P154": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_embedded"
+ },
+ "P155": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_android"
+ },
+ "P156": {
+  "intended": {
+   "b3": "qualified"
+  },
+  "adjacent_for": [],
+  "archetype": "b3_qualified"
+ },
+ "P157": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_embedded"
+ },
+ "P158": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_node"
+ },
+ "P159": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_go"
+ },
+ "P160": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_node"
+ },
+ "P161": {
+  "intended": {
+   "b5": "provisional"
+  },
+  "adjacent_for": [],
+  "archetype": "b5_k8s_unsupported"
+ },
+ "P162": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "b3_airflow_stale"
+ },
+ "P163": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_embedded"
+ },
+ "P164": {
+  "intended": {
+   "b1": "provisional"
+  },
+  "adjacent_for": [],
+  "archetype": "b1_kafka_shallow"
+ },
+ "P165": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_go"
+ },
+ "P166": {
+  "intended": {
+   "b2": "provisional"
+  },
+  "adjacent_for": [],
+  "archetype": "b2_aws_unsupported"
+ },
+ "P167": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_salesforce"
+ },
+ "P168": {
+  "intended": {
+   "b1": "provisional"
+  },
+  "adjacent_for": [],
+  "archetype": "b1_missing_city"
+ },
+ "P169": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_android"
+ },
+ "P170": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_dotnet"
+ },
+ "P171": {
+  "intended": {
+   "b1": "qualified"
+  },
+  "adjacent_for": [],
+  "archetype": "b1_qualified"
+ },
+ "P172": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_frontend"
+ },
+ "P173": {
+  "intended": {
+   "b3": "qualified"
+  },
+  "adjacent_for": [],
+  "archetype": "b3_qualified"
+ },
+ "P174": {
+  "intended": {},
+  "adjacent_for": [
+   "b4"
+  ],
+  "archetype": "b4_cpp_chennai"
+ },
+ "P175": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_php"
+ },
+ "P176": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_android"
+ },
+ "P177": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_java_other"
+ },
+ "P178": {
+  "intended": {},
+  "adjacent_for": [
+   "b4"
+  ],
+  "archetype": "b4_rust_no_trading"
+ },
+ "P179": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_android"
+ },
+ "P180": {
+  "intended": {
+   "b3": "qualified"
+  },
+  "adjacent_for": [],
+  "archetype": "b3_qualified"
+ },
+ "P181": {
+  "intended": {
+   "b5": "qualified"
+  },
+  "adjacent_for": [],
+  "archetype": "b5_qualified_ml"
+ },
+ "P182": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_android"
+ },
+ "P183": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_analyst"
+ },
+ "P184": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_datasci"
+ },
+ "P185": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "b1_kafka_misleading"
+ },
+ "P186": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_android"
+ },
+ "P187": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_frontend"
+ },
+ "P188": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_go"
+ },
+ "P189": {
+  "intended": {
+   "b3": "provisional"
+  },
+  "adjacent_for": [],
+  "archetype": "b3_no_team_size"
+ },
+ "P190": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_salesforce"
+ },
+ "P191": {
+  "intended": {
+   "b5": "qualified"
+  },
+  "adjacent_for": [],
+  "archetype": "b5_qualified_transferable"
+ },
+ "P192": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "b2_stale"
+ },
+ "P193": {
+  "intended": {
+   "b2": "qualified"
+  },
+  "adjacent_for": [],
+  "archetype": "b2_qualified"
+ },
+ "P194": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_node"
+ },
+ "P195": {
+  "intended": {
+   "b1": "qualified"
+  },
+  "adjacent_for": [],
+  "archetype": "b1_qualified_services"
+ },
+ "P196": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_designer"
+ },
+ "P197": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "b1_years_out"
+ },
+ "P198": {
+  "intended": {
+   "b1": "qualified"
+  },
+  "adjacent_for": [],
+  "archetype": "b1_qualified"
+ },
+ "P199": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_dotnet"
+ },
+ "P200": {
+  "intended": {
+   "b1": "qualified"
+  },
+  "adjacent_for": [],
+  "archetype": "b1_qualified"
+ },
+ "P201": {
+  "intended": {
+   "b3": "qualified"
+  },
+  "adjacent_for": [],
+  "archetype": "b3_qualified"
+ },
+ "P202": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_android"
+ },
+ "P203": {
+  "intended": {},
+  "adjacent_for": [
+   "b3"
+  ],
+  "archetype": "b3_dagster"
+ },
+ "P204": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_salesforce"
+ },
+ "P205": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_php"
+ },
+ "P206": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_go"
+ },
+ "P207": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_support"
+ },
+ "P208": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_dotnet"
+ },
+ "P209": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_designer"
+ },
+ "P210": {
+  "intended": {},
+  "adjacent_for": [
+   "b4"
+  ],
+  "archetype": "b4_cpp_chennai"
+ },
+ "P211": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "b3_wrong_city"
+ },
+ "P212": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_embedded"
+ },
+ "P213": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_dotnet"
+ },
+ "P214": {
+  "intended": {
+   "b4": "qualified"
+  },
+  "adjacent_for": [],
+  "archetype": "b4_qualified"
+ },
+ "P215": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_pm"
+ },
+ "P216": {
+  "intended": {
+   "b3": "provisional"
+  },
+  "adjacent_for": [],
+  "archetype": "b3_future_job"
+ },
+ "P217": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_ios"
+ },
+ "P218": {
+  "intended": {
+   "b1": "qualified"
+  },
+  "adjacent_for": [],
+  "archetype": "b1_qualified"
+ },
+ "P219": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "b3_too_junior"
+ },
+ "P220": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_node"
+ },
+ "P221": {
+  "intended": {
+   "b1": "provisional"
+  },
+  "adjacent_for": [],
+  "archetype": "b1_kafka_unsupported"
+ },
+ "P222": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_pm"
+ },
+ "P223": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_support"
+ },
+ "P224": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "b1_injection_weak"
+ },
+ "P225": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "b2_too_junior"
+ },
+ "P226": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_analyst"
+ },
+ "P227": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_designer"
+ },
+ "P228": {
+  "intended": {
+   "b5": "qualified"
+  },
+  "adjacent_for": [],
+  "archetype": "b5_qualified_transferable"
+ },
+ "P229": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_php"
+ },
+ "P230": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_frontend"
+ },
+ "P231": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_salesforce"
+ },
+ "P232": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_support"
+ },
+ "P233": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_pm"
+ },
+ "P234": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "b5_too_junior"
+ },
+ "P235": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_php"
+ },
+ "P236": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_analyst"
+ },
+ "P237": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_ios"
+ },
+ "P238": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_node"
+ },
+ "P239": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_go"
+ },
+ "P240": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_analyst"
+ },
+ "P241": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_pm"
+ },
+ "P242": {
+  "intended": {
+   "b3": "qualified"
+  },
+  "adjacent_for": [],
+  "archetype": "b3_qualified_services"
+ },
+ "P243": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_ios"
+ },
+ "P244": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "b1_wrong_city"
+ },
+ "P245": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_analyst"
+ },
+ "P246": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_qa"
+ },
+ "P247": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_qa"
+ },
+ "P248": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "filler_java_other"
+ },
+ "P249": {
+  "intended": {},
+  "adjacent_for": [],
+  "archetype": "b3_small_team"
+ },
+ "P250": {
+  "intended": {
+   "b3": "provisional"
+  },
+  "adjacent_for": [],
+  "archetype": "b3_no_team_size"
+ }
+}
