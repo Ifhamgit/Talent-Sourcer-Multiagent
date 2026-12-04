@@ -109,7 +109,9 @@ class Assessor:
                 months = sum(jobs.values())
                 deep = any(has_strong_depth(u.text) for u, _ in valid)
                 top = recent[0][1]
-                strength = min(1.0, top * (1.0 if recent[0][0].end is None else 0.85) + (0.1 if deep else 0.0))
+                # strength: confidence x recency x depth-of-tenure (more months of evidence -> stronger)
+                tenure = 0.6 + 0.4 * min(months, 60) / 60
+                strength = min(1.0, top * (1.0 if recent[0][0].end is None else 0.85) * tenure + (0.05 if deep else 0.0))
                 refs = [_ref(u, p) for u, p in recent[:3]]
                 if strong and not (deep or months >= 24):
                     return Verdict(**base, status="unknown", reason_code="shallow", evidence=refs, confidence=0.5,

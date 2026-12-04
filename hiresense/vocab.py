@@ -67,7 +67,7 @@ SKILLS: dict[str, list[str]] = {
     "selenium": ["selenium"],
     "figma": ["figma"],
     "salesforce": ["salesforce", "apex"],
-    "gdpr": ["gdpr", "dpdp", "data privacy", "data protection", "privacy compliance"],
+    "gdpr": ["gdpr", "dpdp", "data privacy", "data-privacy", "data protection", "privacy compliance", "pii"],
 }
 
 # Multi-word capabilities: canonical -> phrases. Judged by the scorer like skills (semantic, not just lexical).
@@ -78,14 +78,13 @@ CAPABILITIES: dict[str, list[str]] = {
     ],
     "low_latency_trading": [
         "low-latency trading", "low latency trading", "matching engine", "order matching", "trading engine",
-        "order book", "market data feed", "high-frequency trading", "hft", "exchange connectivity",
+        "order book", "market data feed", "high-frequency trading", "hft", "exchange connectivity", "matching-engine",
     ],
     "kernel_bypass": ["kernel bypass", "kernel-bypass", "dpdk", "rdma", "onload", "ef_vi", "solarflare", "infiniband"],
     "ml_tooling": ["kubeflow", "mlflow", "feature store", "sagemaker", "vertex ai", "model serving", "ml pipelines"],
     "cloud": ["cloud", "aws", "gcp", "azure", "google cloud", "amazon web services"],
-    "product_engineering": ["product engineering", "product company", "product-based", "consumer product", "saas product"],
+    "product_engineering": ["product engineering", "product company", "product-company", "product-based", "consumer product", "saas product"],
     "startup": ["startup", "start-up", "early-stage", "seed-stage", "series a"],
-    "data_privacy": ["gdpr", "dpdp", "data privacy", "data protection", "privacy compliance", "pii"],
 }
 
 # Aliases matched case-SENSITIVELY (too ambiguous otherwise). "Go" the language vs "go" the verb.
@@ -96,7 +95,7 @@ ADJACENT: dict[str, list[str]] = {
     "kafka": ["pulsar", "kinesis", "rabbitmq", "flink"],
     "java": ["kotlin", "scala", "csharp"],
     "kotlin": ["java"],
-    "rust": ["cpp", "go", "c"],
+    "rust": ["cpp", "c"],
     "cpp": ["rust", "c"],
     "python": ["go"],
     "spark": ["flink", "hadoop"],
@@ -106,7 +105,6 @@ ADJACENT: dict[str, list[str]] = {
     "azure": ["aws", "gcp"],
     "kubernetes": ["docker", "terraform"],
     "dpdk": ["rdma"],
-    "kernel_bypass": ["linux", "fpga"],
     "low_latency_trading": ["distributed_systems"],
     "postgresql": ["mysql"],
     "react": ["angular"],
