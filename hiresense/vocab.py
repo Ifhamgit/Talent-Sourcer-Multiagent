@@ -163,7 +163,7 @@ SENIOR_TITLE_CUES = ["senior", "sr.", "sr ", "lead", "staff", "principal", "arch
 
 # Words that describe a person, not a job (RANK-05). Stripped from anything the ranker or judge sees.
 PROTECTED_TERMS = [
-    "he", "she", "him", "her", "his", "hers", "mr", "mrs", "ms", "married", "single", "divorced",
+    "he", "she", "him", "her", "his", "hers", "mr", "mrs", "ms", "married", "divorced",
     "years old", "age", "born in", "nationality", "religion", "caste", "gender", "male", "female",
     "mother of", "father of", "wife", "husband",
 ]

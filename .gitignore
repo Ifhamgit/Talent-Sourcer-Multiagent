@@ -8,3 +8,4 @@ __pycache__/
 *.db-journal
 outputs/_scratch/
 eval/reports/_scratch/
+*.egg-info/
