@@ -1,0 +1,906 @@
+{
+ "run_id": "run_4be7c63e35c6",
+ "state": "awaiting_approval",
+ "shortlist_version": 1,
+ "spec_version": 1,
+ "shortlist": [
+  {
+   "rank": 1,
+   "profile_id": "P058",
+   "name": "Nisha Mehta",
+   "verdicts": [
+    {
+     "req_id": "python",
+     "requirement": "Python",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P058:8",
+       "source_path": "jobs[0].description",
+       "quote": "Designed Python automation and backend services used by 3 internal teams.",
+       "company": "Brewbox (startup)",
+       "start": "2022-02",
+       "end": null,
+       "score": 0.996
+      },
+      {
+       "unit_id": "P058:12",
+       "source_path": "jobs[1].description",
+       "quote": "Wrote Python scripts and services for search.",
+       "company": "Cloudnook",
+       "start": "2021-03",
+       "end": "2022-01",
+       "score": 0.99
+      }
+     ],
+     "confidence": 0.996,
+     "strength": 1.0,
+     "note": "70 months across 2 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "aws",
+     "requirement": "AWS",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P058:9",
+       "source_path": "jobs[0].description",
+       "quote": "Migrated checkout workloads to AWS and owned cost and reliability on EC2 and Lambda.",
+       "company": "Brewbox (startup)",
+       "start": "2022-02",
+       "end": null,
+       "score": 0.997
+      }
+     ],
+     "confidence": 0.997,
+     "strength": 1.0,
+     "note": "59 months across 1 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "location",
+     "requirement": "Pune, on-site.",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P058:city",
+       "source_path": "city",
+       "quote": "Pune, MH",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "At least 3 years",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P058:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2022-02",
+       "company": "Brewbox (startup)",
+       "start": "2022-02",
+       "end": null,
+       "score": null
+      },
+      {
+       "unit_id": "P058:jobs[1].start",
+       "source_path": "jobs[1].start",
+       "quote": "2021-03",
+       "company": "Cloudnook",
+       "start": "2021-03",
+       "end": "2022-01",
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "5.8 years from job history; claims 6",
+     "decided_by": "rule"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "startup",
+     "text": "Startup",
+     "weight": 1.0,
+     "hit": true,
+     "why": "startup experience"
+    }
+   ],
+   "score": 1.0,
+   "confidence": 0.973,
+   "confidence_level": "high",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "4/4 must-haves met; Python: “Designed Python automation and backend services used by 3 internal teams.” (Brewbox (startup), 2022-02–now); AWS: “Migrated checkout workloads to AWS and owned cost and reliability on EC2 and Lambda.” (Brewbox (startup), 2022-02–now); preferences: startup",
+   "bucket": "qualified",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "rank": 2,
+   "profile_id": "P193",
+   "name": "Varun Varghese",
+   "verdicts": [
+    {
+     "req_id": "python",
+     "requirement": "Python",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P193:8",
+       "source_path": "jobs[0].description",
+       "quote": "Built Python services and data APIs for ride matching, owning them in production.",
+       "company": "Zapwise (seed-stage startup)",
+       "start": "2024-07",
+       "end": null,
+       "score": 0.997
+      },
+      {
+       "unit_id": "P193:12",
+       "source_path": "jobs[1].description",
+       "quote": "Wrote Python scripts and services for fraud detection.",
+       "company": "Ridewell",
+       "start": "2022-03",
+       "end": "2024-06",
+       "score": 0.991
+      }
+     ],
+     "confidence": 0.997,
+     "strength": 1.0,
+     "note": "58 months across 2 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "aws",
+     "requirement": "AWS",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P193:9",
+       "source_path": "jobs[0].description",
+       "quote": "Migrated user onboarding workloads to AWS and owned cost and reliability on EC2 and Lambda.",
+       "company": "Zapwise (seed-stage startup)",
+       "start": "2024-07",
+       "end": null,
+       "score": 0.996
+      }
+     ],
+     "confidence": 0.996,
+     "strength": 0.847,
+     "note": "30 months across 1 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "location",
+     "requirement": "Pune, on-site.",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P193:city",
+       "source_path": "city",
+       "quote": "Pune",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "At least 3 years",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P193:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2024-07",
+       "company": "Zapwise (seed-stage startup)",
+       "start": "2024-07",
+       "end": null,
+       "score": null
+      },
+      {
+       "unit_id": "P193:jobs[1].start",
+       "source_path": "jobs[1].start",
+       "quote": "2022-03",
+       "company": "Ridewell",
+       "start": "2022-03",
+       "end": "2024-06",
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "4.8 years from job history; claims 5",
+     "decided_by": "rule"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "startup",
+     "text": "Startup",
+     "weight": 1.0,
+     "hit": true,
+     "why": "startup experience"
+    }
+   ],
+   "score": 0.9732,
+   "confidence": 0.973,
+   "confidence_level": "high",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "4/4 must-haves met; Python: “Built Python services and data APIs for ride matching, owning them in production.” (Zapwise (seed-stage startup), 2024-07–now); AWS: “Migrated user onboarding workloads to AWS and owned cost and reliability on EC2 and Lambda.” (Zapwise (seed-stage startup), 2024-07–now); preferences: startup",
+   "bucket": "qualified",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "rank": 3,
+   "profile_id": "P150",
+   "name": "Brinda Müller",
+   "verdicts": [
+    {
+     "req_id": "python",
+     "requirement": "Python",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P150:8",
+       "source_path": "jobs[0].description",
+       "quote": "Built Python services and data APIs for order tracking, owning them in production.",
+       "company": "Brewbox (startup)",
+       "start": "2025-03",
+       "end": null,
+       "score": 0.997
+      },
+      {
+       "unit_id": "P150:12",
+       "source_path": "jobs[1].description",
+       "quote": "Wrote Python scripts and services for claims processing.",
+       "company": "Paynova",
+       "start": "2023-09",
+       "end": "2025-02",
+       "score": 0.99
+      }
+     ],
+     "confidence": 0.997,
+     "strength": 0.914,
+     "note": "40 months across 2 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "aws",
+     "requirement": "AWS",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P150:9",
+       "source_path": "jobs[0].description",
+       "quote": "Designed AWS infrastructure (ECS, Lambda, S3, RDS) for order tracking and ran it in production.",
+       "company": "Brewbox (startup)",
+       "start": "2025-03",
+       "end": null,
+       "score": 0.997
+      }
+     ],
+     "confidence": 0.997,
+     "strength": 0.794,
+     "note": "22 months across 1 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "location",
+     "requirement": "Pune, on-site.",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P150:city",
+       "source_path": "city",
+       "quote": "Pune",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "At least 3 years",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P150:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2025-03",
+       "company": "Brewbox (startup)",
+       "start": "2025-03",
+       "end": null,
+       "score": null
+      },
+      {
+       "unit_id": "P150:jobs[1].start",
+       "source_path": "jobs[1].start",
+       "quote": "2023-09",
+       "company": "Paynova",
+       "start": "2023-09",
+       "end": "2025-02",
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "3.3 years from job history; claims 3",
+     "decided_by": "rule"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "startup",
+     "text": "Startup",
+     "weight": 1.0,
+     "hit": true,
+     "why": "startup experience"
+    }
+   ],
+   "score": 0.9489,
+   "confidence": 0.974,
+   "confidence_level": "high",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "4/4 must-haves met; Python: “Built Python services and data APIs for order tracking, owning them in production.” (Brewbox (startup), 2025-03–now); AWS: “Designed AWS infrastructure (ECS, Lambda, S3, RDS) for order tracking and ran it in production.” (Brewbox (startup), 2025-03–now); preferences: startup",
+   "bucket": "qualified",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "rank": 4,
+   "profile_id": "P132",
+   "name": "Irfan Das",
+   "verdicts": [
+    {
+     "req_id": "python",
+     "requirement": "Python",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P132:7",
+       "source_path": "jobs[0].description",
+       "quote": "Designed Python automation and backend services used by 20 internal teams.",
+       "company": "Shipfast Logistics",
+       "start": "2023-06",
+       "end": null,
+       "score": 0.995
+      },
+      {
+       "unit_id": "P132:10",
+       "source_path": "jobs[1].description",
+       "quote": "Wrote Python scripts and services for payments.",
+       "company": "Streamora",
+       "start": "2021-05",
+       "end": "2023-05",
+       "score": 0.991
+      }
+     ],
+     "confidence": 0.995,
+     "strength": 1.0,
+     "note": "68 months across 2 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "aws",
+     "requirement": "AWS",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P132:8",
+       "source_path": "jobs[0].description",
+       "quote": "Migrated user onboarding workloads to AWS and owned cost and reliability on EC2 and Lambda.",
+       "company": "Shipfast Logistics",
+       "start": "2023-06",
+       "end": null,
+       "score": 0.997
+      }
+     ],
+     "confidence": 0.997,
+     "strength": 0.934,
+     "note": "43 months across 1 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "location",
+     "requirement": "Pune, on-site.",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P132:city",
+       "source_path": "city",
+       "quote": "Poona",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "At least 3 years",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P132:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2023-06",
+       "company": "Shipfast Logistics",
+       "start": "2023-06",
+       "end": null,
+       "score": null
+      },
+      {
+       "unit_id": "P132:jobs[1].start",
+       "source_path": "jobs[1].start",
+       "quote": "2021-05",
+       "company": "Streamora",
+       "start": "2021-05",
+       "end": "2023-05",
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "5.7 years from job history; claims 6",
+     "decided_by": "rule"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "startup",
+     "text": "Startup",
+     "weight": 1.0,
+     "hit": false,
+     "why": ""
+    }
+   ],
+   "score": 0.6885,
+   "confidence": 0.973,
+   "confidence_level": "high",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "4/4 must-haves met; Python: “Designed Python automation and backend services used by 20 internal teams.” (Shipfast Logistics, 2023-06–now); AWS: “Migrated user onboarding workloads to AWS and owned cost and reliability on EC2 and Lambda.” (Shipfast Logistics, 2023-06–now)",
+   "bucket": "qualified",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "rank": 5,
+   "profile_id": "P152",
+   "name": "Divya Okafor",
+   "verdicts": [
+    {
+     "req_id": "python",
+     "requirement": "Python",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P152:7",
+       "source_path": "jobs[0].description",
+       "quote": "Designed Python automation and backend services used by 5 internal teams.",
+       "company": "Medibridge",
+       "start": "2024-06",
+       "end": null,
+       "score": 0.994
+      },
+      {
+       "unit_id": "P152:10",
+       "source_path": "jobs[1].description",
+       "quote": "Wrote Python scripts and services for checkout.",
+       "company": "Learnova",
+       "start": "2020-12",
+       "end": "2024-05",
+       "score": 0.993
+      }
+     ],
+     "confidence": 0.994,
+     "strength": 1.0,
+     "note": "73 months across 2 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "aws",
+     "requirement": "AWS",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P152:8",
+       "source_path": "jobs[0].description",
+       "quote": "Designed AWS infrastructure (ECS, Lambda, S3, RDS) for fraud detection and ran it in production.",
+       "company": "Medibridge",
+       "start": "2024-06",
+       "end": null,
+       "score": 0.997
+      }
+     ],
+     "confidence": 0.997,
+     "strength": 0.854,
+     "note": "31 months across 1 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "location",
+     "requirement": "Pune, on-site.",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P152:city",
+       "source_path": "city",
+       "quote": "Pune",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "At least 3 years",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P152:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2024-06",
+       "company": "Medibridge",
+       "start": "2024-06",
+       "end": null,
+       "score": null
+      },
+      {
+       "unit_id": "P152:jobs[1].start",
+       "source_path": "jobs[1].start",
+       "quote": "2020-12",
+       "company": "Learnova",
+       "start": "2020-12",
+       "end": "2024-05",
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "6.1 years from job history; claims 6",
+     "decided_by": "rule"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "startup",
+     "text": "Startup",
+     "weight": 1.0,
+     "hit": false,
+     "why": ""
+    }
+   ],
+   "score": 0.6744,
+   "confidence": 0.973,
+   "confidence_level": "high",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "4/4 must-haves met; Python: “Designed Python automation and backend services used by 5 internal teams.” (Medibridge, 2024-06–now); AWS: “Designed AWS infrastructure (ECS, Lambda, S3, RDS) for fraud detection and ran it in production.” (Medibridge, 2024-06–now)",
+   "bucket": "qualified",
+   "feedback_adjustment": 0.0
+  }
+ ],
+ "also_qualified": [
+  "P099"
+ ],
+ "provisional": [
+  {
+   "profile_id": "P166",
+   "name": "Irfan Chen",
+   "verdicts": [
+    {
+     "req_id": "python",
+     "requirement": "Python",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P166:7",
+       "source_path": "jobs[0].description",
+       "quote": "Designed Python automation and backend services used by 20 internal teams.",
+       "company": "Brewbox (startup)",
+       "start": "2025-01",
+       "end": null,
+       "score": 0.994
+      },
+      {
+       "unit_id": "P166:11",
+       "source_path": "jobs[1].description",
+       "quote": "Wrote Python scripts and services for checkout.",
+       "company": "Mobilico",
+       "start": "2019-05",
+       "end": "2024-12",
+       "score": 0.994
+      }
+     ],
+     "confidence": 0.994,
+     "strength": 1.0,
+     "note": "92 months across 2 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "aws",
+     "requirement": "AWS",
+     "status": "unknown",
+     "reason_code": "unsupported_claim",
+     "evidence": [
+      {
+       "unit_id": "P166:4",
+       "source_path": "skills[1]",
+       "quote": "AWS",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.5,
+     "strength": 0.0,
+     "note": "claimed but no work evidence",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "location",
+     "requirement": "Pune, on-site.",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P166:city",
+       "source_path": "city",
+       "quote": "Pune",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "At least 3 years",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P166:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2025-01",
+       "company": "Brewbox (startup)",
+       "start": "2025-01",
+       "end": null,
+       "score": null
+      },
+      {
+       "unit_id": "P166:jobs[1].start",
+       "source_path": "jobs[1].start",
+       "quote": "2019-05",
+       "company": "Mobilico",
+       "start": "2019-05",
+       "end": "2024-12",
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "7.7 years from job history; claims 8",
+     "decided_by": "rule"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "startup",
+     "text": "Startup",
+     "weight": 1.0,
+     "hit": true,
+     "why": "startup experience"
+    }
+   ],
+   "score": 0.825,
+   "confidence": 0.849,
+   "confidence_level": "high",
+   "uncertainty": [
+    "AWS: unknown (unsupported claim)"
+   ],
+   "flags": [],
+   "rationale": "3/4 must-haves met; Python: “Designed Python automation and backend services used by 20 internal teams.” (Brewbox (startup), 2025-01–now); preferences: startup; needs confirmation: AWS",
+   "bucket": "provisional",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "profile_id": "P007",
+   "name": "Zoya Mishra",
+   "verdicts": [
+    {
+     "req_id": "python",
+     "requirement": "Python",
+     "status": "unknown",
+     "reason_code": "unsupported_claim",
+     "evidence": [
+      {
+       "unit_id": "P007:3",
+       "source_path": "skills[0]",
+       "quote": "Python",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.5,
+     "strength": 0.0,
+     "note": "claimed but no work evidence",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "aws",
+     "requirement": "AWS",
+     "status": "unknown",
+     "reason_code": "unsupported_claim",
+     "evidence": [
+      {
+       "unit_id": "P007:5",
+       "source_path": "skills[2]",
+       "quote": "AWS",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.5,
+     "strength": 0.0,
+     "note": "claimed but no work evidence",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "location",
+     "requirement": "Pune, on-site.",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P007:city",
+       "source_path": "city",
+       "quote": "Pune",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "At least 3 years",
+     "status": "met",
+     "reason_code": "self_reported",
+     "evidence": [
+      {
+       "unit_id": "P007:years_experience",
+       "source_path": "years_experience",
+       "quote": "5",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.6,
+     "strength": 0.6,
+     "note": "self-reported 5 years; no dated job history",
+     "decided_by": "rule"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "startup",
+     "text": "Startup",
+     "weight": 1.0,
+     "hit": false,
+     "why": ""
+    }
+   ],
+   "score": 0.28,
+   "confidence": 0.637,
+   "confidence_level": "medium",
+   "uncertainty": [
+    "Python: unknown (unsupported claim)",
+    "AWS: unknown (unsupported claim)",
+    "At least 3 years: self-reported, not verified by job dates"
+   ],
+   "flags": [],
+   "rationale": "2/4 must-haves met; needs confirmation: Python, AWS",
+   "bucket": "provisional",
+   "feedback_adjustment": 0.0
+  }
+ ],
+ "excluded_count": 9,
+ "excluded_reasons": {
+  "aws:absent": 5,
+  "python:stale": 2,
+  "python:absent": 2,
+  "aws:stale": 1,
+  "years:out_of_range": 1
+ },
+ "unassessable": [],
+ "stop_reason": "enough_qualified",
+ "flags": [],
+ "feedback_diff": null,
+ "scenarios": null,
+ "assumptions": [],
+ "saved": null,
+ "totals": {
+  "llm_calls": 0,
+  "tokens_in": 0,
+  "tokens_out": 0,
+  "cost_usd": 0,
+  "tool_calls": 18,
+  "llm_latency_ms": 0,
+  "fallbacks": 0,
+  "strategy_changes": 0
+ }
+}

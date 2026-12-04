@@ -1,0 +1,146 @@
+{
+ "run_id": "run_4be7c63e35c6",
+ "state": "awaiting_approval",
+ "version": 3,
+ "variant": "improved",
+ "llm_mode": "offline",
+ "brief": {
+  "id": "b2",
+  "text": "We need a good engineer who can help us scale our platform. Should be comfortable with cloud stuff. Startup experience would be nice."
+ },
+ "spec": {
+  "requirements": [
+   {
+    "id": "startup",
+    "kind": "preference",
+    "type": "domain",
+    "text": "Startup",
+    "terms": [
+     "startup"
+    ],
+    "params": {
+     "weight": 1.0
+    },
+    "source_span": "Startup"
+   },
+   {
+    "id": "python",
+    "kind": "must",
+    "type": "skill",
+    "text": "Python",
+    "terms": [
+     "python"
+    ],
+    "params": {
+     "strong": false,
+     "weight": 1.0
+    },
+    "source_span": "Python"
+   },
+   {
+    "id": "aws",
+    "kind": "must",
+    "type": "skill",
+    "text": "AWS",
+    "terms": [
+     "aws"
+    ],
+    "params": {
+     "strong": false,
+     "weight": 1.0
+    },
+    "source_span": "AWS"
+   },
+   {
+    "id": "location",
+    "kind": "must",
+    "type": "location",
+    "text": "Pune, on-site.",
+    "terms": [],
+    "params": {
+     "cities": [
+      "pune"
+     ],
+     "remote_country": null
+    },
+    "source_span": null
+   },
+   {
+    "id": "years",
+    "kind": "must",
+    "type": "years",
+    "text": "At least 3 years",
+    "terms": [],
+    "params": {
+     "min": 3,
+     "max": null
+    },
+    "source_span": null
+   }
+  ],
+  "clarifying_questions": [],
+  "unknowns": [
+   "stack",
+   "location",
+   "seniority",
+   "vague wording: role and success criteria are not specified"
+  ],
+  "assumptions": [],
+  "flags": [],
+  "locked": true,
+  "version": 1
+ },
+ "pending_questions": [],
+ "pending_proposal": null,
+ "shortlist_version": 1,
+ "shortlist_ids": [
+  "P058",
+  "P193",
+  "P150",
+  "P132",
+  "P152"
+ ],
+ "provisional_ids": [
+  "P166",
+  "P007"
+ ],
+ "stop_reason": "enough_qualified",
+ "flags": [],
+ "strategy_history": [],
+ "searches": [
+  {
+   "step": 1,
+   "query": "python aws",
+   "mode": "lexical",
+   "cities": [
+    "pune"
+   ],
+   "min_years": null,
+   "offset": 0,
+   "returned": 17,
+   "new": 17,
+   "total": 17,
+   "strategy": "S0"
+  }
+ ],
+ "budget_usage": {
+  "steps": 1,
+  "llm_calls": 0,
+  "tokens": 0,
+  "cost_usd": 0.0,
+  "elapsed_s": 0.031,
+  "limits": {
+   "max_steps": 15,
+   "max_llm_calls": 12,
+   "max_tokens": 40000,
+   "max_cost_usd": 0.05,
+   "max_wall_s": 180.0
+  }
+ },
+ "saved": null,
+ "approvals": [],
+ "proposals": [],
+ "error": null,
+ "created_at": 1796391939.0041478,
+ "updated_at": 1796391939.082165
+}

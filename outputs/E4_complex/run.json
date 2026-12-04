@@ -1,0 +1,209 @@
+{
+ "run_id": "run_4a905a1f183e",
+ "state": "awaiting_approval",
+ "version": 2,
+ "variant": "improved",
+ "llm_mode": "offline",
+ "brief": {
+  "id": "b3",
+  "text": "Lead data engineer for our analytics platform, based in Hyderabad or Pune (hybrid). Needs 8+ years overall, hands-on Spark and Airflow in production, and must have led a team of at least 3 engineers. GDPR or data-privacy experience is preferred; Scala is a plus. Please avoid pure services or consulting backgrounds unless they also have product-company experience."
+ },
+ "spec": {
+  "requirements": [
+   {
+    "id": "spark",
+    "kind": "must",
+    "type": "skill",
+    "text": "Spark",
+    "terms": [
+     "spark"
+    ],
+    "params": {
+     "strong": true,
+     "weight": 1.0
+    },
+    "source_span": "Spark"
+   },
+   {
+    "id": "airflow",
+    "kind": "must",
+    "type": "skill",
+    "text": "Airflow",
+    "terms": [
+     "airflow"
+    ],
+    "params": {
+     "strong": true,
+     "weight": 1.0
+    },
+    "source_span": "Airflow"
+   },
+   {
+    "id": "gdpr",
+    "kind": "preference",
+    "type": "skill",
+    "text": "GDPR",
+    "terms": [
+     "gdpr"
+    ],
+    "params": {
+     "strong": false,
+     "weight": 1.0
+    },
+    "source_span": "GDPR"
+   },
+   {
+    "id": "scala",
+    "kind": "preference",
+    "type": "skill",
+    "text": "Scala",
+    "terms": [
+     "scala"
+    ],
+    "params": {
+     "strong": false,
+     "weight": 1.0
+    },
+    "source_span": "Scala"
+   },
+   {
+    "id": "product_engineering",
+    "kind": "preference",
+    "type": "domain",
+    "text": "product-company",
+    "terms": [
+     "product_engineering"
+    ],
+    "params": {
+     "weight": 1.0
+    },
+    "source_span": "product-company"
+   },
+   {
+    "id": "services_penalty",
+    "kind": "preference",
+    "type": "domain",
+    "text": "Please avoid pure services or consulting backgrounds unless they also have product-company experience",
+    "terms": [
+     "services"
+    ],
+    "params": {
+     "weight": -1.0
+    },
+    "source_span": "services"
+   },
+   {
+    "id": "years",
+    "kind": "must",
+    "type": "years",
+    "text": "8+ years",
+    "terms": [],
+    "params": {
+     "min": 8,
+     "max": null
+    },
+    "source_span": "8+ years"
+   },
+   {
+    "id": "leadership",
+    "kind": "must",
+    "type": "leadership",
+    "text": "led a team of at least 3",
+    "terms": [],
+    "params": {
+     "min_team": 3
+    },
+    "source_span": "led a team of at least 3"
+   },
+   {
+    "id": "location",
+    "kind": "must",
+    "type": "location",
+    "text": "Hyderabad",
+    "terms": [],
+    "params": {
+     "cities": [
+      "hyderabad",
+      "pune"
+     ],
+     "remote_country": null
+    },
+    "source_span": "Hyderabad"
+   },
+   {
+    "id": "senior",
+    "kind": "preference",
+    "type": "title",
+    "text": "Lead",
+    "terms": [
+     "senior"
+    ],
+    "params": {
+     "weight": 0.5
+    },
+    "source_span": "Lead"
+   }
+  ],
+  "clarifying_questions": [],
+  "unknowns": [],
+  "assumptions": [],
+  "flags": [],
+  "locked": true,
+  "version": 1
+ },
+ "pending_questions": [],
+ "pending_proposal": null,
+ "shortlist_version": 1,
+ "shortlist_ids": [
+  "P156",
+  "P173",
+  "P180",
+  "P018",
+  "P201"
+ ],
+ "provisional_ids": [
+  "P189",
+  "P250",
+  "P216"
+ ],
+ "stop_reason": "enough_qualified",
+ "flags": [],
+ "strategy_history": [],
+ "searches": [
+  {
+   "step": 1,
+   "query": "spark airflow",
+   "mode": "lexical",
+   "cities": [
+    "hyderabad",
+    "pune"
+   ],
+   "min_years": null,
+   "offset": 0,
+   "returned": 13,
+   "new": 13,
+   "total": 13,
+   "strategy": "S0"
+  }
+ ],
+ "budget_usage": {
+  "steps": 1,
+  "llm_calls": 0,
+  "tokens": 0,
+  "cost_usd": 0.0,
+  "elapsed_s": 0.063,
+  "limits": {
+   "max_steps": 15,
+   "max_llm_calls": 12,
+   "max_tokens": 40000,
+   "max_cost_usd": 0.05,
+   "max_wall_s": 180.0
+  }
+ },
+ "saved": null,
+ "approvals": [],
+ "proposals": [],
+ "error": null,
+ "created_at": 1796391939.308407,
+ "updated_at": 1796391939.3844216
+}

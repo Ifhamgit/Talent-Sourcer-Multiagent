@@ -1,0 +1,55 @@
+{
+ "before": [
+  "P004",
+  "P198",
+  "P218",
+  "P038",
+  "P086"
+ ],
+ "after": [
+  "P198",
+  "P218",
+  "P038",
+  "P086",
+  "P200"
+ ],
+ "diff": {
+  "left": [
+   {
+    "profile_id": "P004",
+    "was_rank": 1,
+    "why": "rejected by recruiter"
+   }
+  ],
+  "entered": [
+   {
+    "profile_id": "P200",
+    "rank": 5,
+    "from": "also_qualified"
+   }
+  ],
+  "moved": [
+   {
+    "profile_id": "P198",
+    "from": 2,
+    "to": 1
+   },
+   {
+    "profile_id": "P218",
+    "from": 3,
+    "to": 2
+   },
+   {
+    "profile_id": "P038",
+    "from": 4,
+    "to": 3
+   },
+   {
+    "profile_id": "P086",
+    "from": 5,
+    "to": 4
+   }
+  ],
+  "unchanged": []
+ }
+}

@@ -49,6 +49,11 @@ def preference_hits(profile: Profile, units, spec_prefs: list[Requirement], asse
         elif r.id == "startup" or "startup" in r.terms:
             st = [t for t in jobs if N.mentions(t, ["startup"])]
             hit, why = bool(st), "startup experience" if st else ""
+        elif r.type == "title" and r.params.get("roles"):
+            from .agent.brief import ROLE_WORDS
+            titles = " | ".join([profile.title or ""] + [j.title or "" for j in profile.jobs]).lower()
+            got = [role for role in r.params["roles"] if any(re.search(rf"(?<![a-z]){re.escape(w)}(?![a-z])", titles) for w in ROLE_WORDS.get(role, [role]))]
+            hit, why = bool(got), f"welcomed background: {', '.join(got)}"
         elif r.type == "title" or r.id == "senior":
             titles = [profile.title or ""] + [j.title or "" for j in profile.jobs]
             hit, why = any(SENIOR_RX.search(t) for t in titles), "senior title"

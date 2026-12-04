@@ -167,15 +167,19 @@ class Assessor:
                                    note=note + " (disagree on the requirement)")
             if borderline(cy):
                 note += " (borderline, within tolerance)"
+            ev = [EvidenceRef(unit_id=f"{profile.id}:jobs[{i}].start", source_path=f"jobs[{i}].start", quote=j.start,
+                              company=j.company, start=j.start, end=j.end)
+                  for i, j in enumerate(profile.jobs) if N.job_span(j, self.as_of).valid][:3]
             if ok:
-                return Verdict(**base, status="met", reason_code="work_evidence", confidence=0.95, strength=1.0, note=note)
-            return Verdict(**base, status="not_met", reason_code="out_of_range", confidence=0.95, note=note)
+                return Verdict(**base, status="met", reason_code="work_evidence", evidence=ev, confidence=0.95, strength=1.0, note=note)
+            return Verdict(**base, status="not_met", reason_code="out_of_range", evidence=ev, confidence=0.95, note=note)
         if claimed is not None:
             note = f"self-reported {claimed:g} years; no dated job history"
             if borderline(claimed):
                 note += " (borderline)"
             st = "met" if passes(claimed) else "not_met"
-            return Verdict(**base, status=st, reason_code="self_reported", confidence=0.6,
+            ev = [EvidenceRef(unit_id=f"{profile.id}:years_experience", source_path="years_experience", quote=f"{claimed:g}")]
+            return Verdict(**base, status=st, reason_code="self_reported", confidence=0.6, evidence=ev,
                            strength=0.6 if st == "met" else 0.0, note=note)
         return Verdict(**base, status="unknown", reason_code="missing_data", confidence=0.3)
 

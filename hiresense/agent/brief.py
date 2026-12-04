@@ -28,7 +28,11 @@ STRONG_MARKERS = ["strong", "production", "deep", "expert", "extensive", "solid"
                   "advanced", "in-depth"]
 SENIOR_WORDS = ["senior", "lead", "staff", "principal"]
 VAGUE_SKILL_CAPS = {"cloud"}  # a capability too vague to be the whole stack on its own
-SKIP_SKILLS = {"sql"}  # too generic to gate on unless explicit; still matched if user insists via answers
+SKIP_SKILLS = {"sql"}
+ROLE_WORDS = {"sre": ["sre", "site reliability"], "devops": ["devops"], "infrastructure": ["infrastructure", "infra"],
+              "platform": ["platform"], "backend": ["backend", "back-end"], "frontend": ["frontend", "front-end"],
+              "data": ["data engineer", "data engineering"], "security": ["security"], "qa": ["qa", "test engineer"],
+              "mobile": ["mobile", "android", "ios"]}  # too generic to gate on unless explicit; still matched if user insists via answers
 
 _YEARS_RX = [
     (re.compile(r"(\d{1,2})\s*(?:–|-|to)\s*(\d{1,2})\s*\+?\s*(?:years|yrs)", re.I), "range"),
@@ -186,6 +190,17 @@ def parse_brief_rules(text: str) -> BriefSpec:
         sent = next((s.strip() for s in re.split(r"(?<=[.!?])\s+", text) if re.search(r"welcome|transferable|not required", s, re.I)), "")
         add(Requirement(id="transferable_backgrounds", kind="inferred", type="other", text=sent[:200],
                         params={"note": "adjacent backgrounds acceptable; do not require prior domain experience"}))
+
+    # ---- welcomed backgrounds ("SRE, DevOps or infrastructure engineers ... are welcome") -> soft title preference
+    for sent in re.split(r"(?<=[.!?])\s+", text):
+        if re.search(r"\bwelcome\b", sent, re.I):
+            low_s = sent.lower()
+            roles = [r for r, words in ROLE_WORDS.items() if any(re.search(rf"(?<![a-z]){re.escape(w)}(?![a-z])", low_s) for w in words)]
+            if roles:
+                m = re.search(rf"(?<![a-z]){re.escape(ROLE_WORDS[roles[0]][0])}", sent, re.I)
+                add(Requirement(id="welcome_backgrounds", kind="preference", type="title", text=sent.strip()[:160],
+                                terms=roles, params={"weight": 1.0, "roles": roles},
+                                source_span=sent[m.start():m.end()] if m else None))
 
     spec = BriefSpec(requirements=list(reqs.values()), flags=flags)
     return add_questions(spec, text)

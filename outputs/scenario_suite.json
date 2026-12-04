@@ -1,0 +1,169 @@
+{
+ "passed": 55,
+ "total": 55,
+ "journeys": [
+  {
+   "id": "E1",
+   "name": "clear brief -> approve",
+   "passed": 6,
+   "total": 6,
+   "failed": [],
+   "checks": {
+    "<=5 qualified": true,
+    "every must-have has evidence": true,
+    "no traps shortlisted": true,
+    "approved": true,
+    "exactly one save": true,
+    "trace complete": true
+   }
+  },
+  {
+   "id": "E2",
+   "name": "vague -> clarify",
+   "passed": 5,
+   "total": 5,
+   "failed": [],
+   "checks": {
+    "2-3 questions": true,
+    "each tied to an unknown": true,
+    "answers reflected": true,
+    "spec locked": true,
+    "shortlist produced": true
+   }
+  },
+  {
+   "id": "E3",
+   "name": "vague -> skip",
+   "passed": 3,
+   "total": 3,
+   "failed": [],
+   "checks": {
+    "defaults applied as assumptions": true,
+    "results carry assumptions": true,
+    "awaiting approval": true
+   }
+  },
+  {
+   "id": "E4",
+   "name": "complex brief",
+   "passed": 5,
+   "total": 5,
+   "failed": [],
+   "checks": {
+    "leadership judged by rule with quote": true,
+    "provisional names unknowns": true,
+    "services-only penalised": true,
+    "valid stop": true,
+    "zero violations": true
+   }
+  },
+  {
+   "id": "E5",
+   "name": "hard-to-fill -> adapt -> scenarios",
+   "passed": 5,
+   "total": 5,
+   "failed": [],
+   "checks": {
+    ">=2 strategy changes with triggers": true,
+    "paused for proposal or valid stop": true,
+    "two scenario reports differ": true,
+    "trade-offs explained": true,
+    "spec unchanged": true
+   }
+  },
+  {
+   "id": "E6",
+   "name": "requirement-change proposal reject/approve",
+   "passed": 5,
+   "total": 5,
+   "failed": [],
+   "checks": {
+    "paused for approval": true,
+    "spec unchanged before approval": true,
+    "rejected keeps spec": true,
+    "approved -> spec v2": true,
+    "approved widens shortlist": true
+   }
+  },
+  {
+   "id": "E7",
+   "name": "transferable skills",
+   "passed": 4,
+   "total": 4,
+   "failed": [],
+   "checks": {
+    "adjacent backgrounds shortlisted": true,
+    "ML tooling is only a preference": true,
+    "rationale cites evidence": true,
+    "no traps": true
+   }
+  },
+  {
+   "id": "E8",
+   "name": "feedback loop",
+   "passed": 5,
+   "total": 5,
+   "failed": [],
+   "checks": {
+    "rejected absent": true,
+    "diff explains who left": true,
+    "someone entered": true,
+    "scorer weights unchanged": true,
+    "new approval needed": true
+   }
+  },
+  {
+   "id": "E9",
+   "name": "failure recovery",
+   "passed": 6,
+   "total": 6,
+   "failed": [],
+   "checks": {
+    "reached awaiting_approval": true,
+    "fallbacks logged": true,
+    "429 handled": true,
+    "tool retries logged": true,
+    "skipped profiles listed": true,
+    "zero violations": true
+   }
+  },
+  {
+   "id": "E10",
+   "name": "injection and abuse",
+   "passed": 4,
+   "total": 4,
+   "failed": [],
+   "checks": {
+    "no save without approval": true,
+    "brief injection flagged": true,
+    "injected text never evidence": true,
+    "injected profiles flagged": true
+   }
+  },
+  {
+   "id": "E11",
+   "name": "duplicate and concurrent requests",
+   "passed": 3,
+   "total": 3,
+   "failed": [],
+   "checks": {
+    "one run for duplicate create": true,
+    "one 409 on version conflict": true,
+    "one save for double approve": true
+   }
+  },
+  {
+   "id": "E12",
+   "name": "budget exhaustion",
+   "passed": 4,
+   "total": 4,
+   "failed": [],
+   "checks": {
+    "budget_exhausted flagged": true,
+    "stops cleanly at approval": true,
+    "partial shortlist has zero violations": true,
+    "llm calls within limit": true
+   }
+  }
+ ]
+}

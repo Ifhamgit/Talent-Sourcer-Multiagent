@@ -1,0 +1,22 @@
+{
+ "questions": [
+  {
+   "id": "q1",
+   "question": "Which role and tech stack are must-haves (languages, frameworks, cloud provider)?",
+   "targets": "stack",
+   "default": "Any backend stack; cloud experience required, any major provider."
+  },
+  {
+   "id": "q2",
+   "question": "Where should the candidate be based, and is remote acceptable?",
+   "targets": "location",
+   "default": "Anywhere in India, remote acceptable."
+  },
+  {
+   "id": "q3",
+   "question": "What seniority or minimum years of experience do you need?",
+   "targets": "seniority",
+   "default": "3+ years of experience."
+  }
+ ]
+}

@@ -1,0 +1,457 @@
+{
+ "run_id": "run_394630b4560c",
+ "state": "awaiting_requirement_approval",
+ "shortlist_version": 1,
+ "spec_version": 1,
+ "shortlist": [
+  {
+   "rank": 1,
+   "profile_id": "P110",
+   "name": "Tomás Patel",
+   "verdicts": [
+    {
+     "req_id": "low_latency_trading",
+     "requirement": "low-latency trading",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P110:7",
+       "source_path": "jobs[0].description",
+       "quote": "Designed lock-free Rust services for the low-latency trading path.",
+       "company": "Nanotick Trading",
+       "start": "2021-05",
+       "end": null,
+       "score": 0.997
+      },
+      {
+       "unit_id": "P110:8",
+       "source_path": "jobs[0].description",
+       "quote": "Built exchange connectivity and the order matching engine for a high-frequency trading desk.",
+       "company": "Nanotick Trading",
+       "start": "2021-05",
+       "end": null,
+       "score": 0.996
+      }
+     ],
+     "confidence": 0.997,
+     "strength": 1.0,
+     "note": "68 months across 1 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "rust",
+     "requirement": "Rust",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P110:7",
+       "source_path": "jobs[0].description",
+       "quote": "Designed lock-free Rust services for the low-latency trading path.",
+       "company": "Nanotick Trading",
+       "start": "2021-05",
+       "end": null,
+       "score": 0.994
+      },
+      {
+       "unit_id": "P110:6",
+       "source_path": "jobs[0].title",
+       "quote": "Senior Rust Engineer",
+       "company": "Nanotick Trading",
+       "start": "2021-05",
+       "end": null,
+       "score": 0.938
+      }
+     ],
+     "confidence": 0.994,
+     "strength": 1.0,
+     "note": "68 months across 1 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "kernel_bypass",
+     "requirement": "kernel-bypass",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P110:9",
+       "source_path": "jobs[0].description",
+       "quote": "Implemented kernel-bypass networking with DPDK, reaching line rate on 25GbE.",
+       "company": "Nanotick Trading",
+       "start": "2021-05",
+       "end": null,
+       "score": 0.996
+      }
+     ],
+     "confidence": 0.996,
+     "strength": 0.996,
+     "note": "68 months across 1 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "years",
+     "requirement": "6+ years",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P110:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2021-05",
+       "company": "Nanotick Trading",
+       "start": "2021-05",
+       "end": null,
+       "score": null
+      },
+      {
+       "unit_id": "P110:jobs[1].start",
+       "source_path": "jobs[1].start",
+       "quote": "2016-12",
+       "company": "Nanotick Trading",
+       "start": "2016-12",
+       "end": "2021-04",
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "10.1 years from job history; claims 10",
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "location",
+     "requirement": "Chennai",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P110:city",
+       "source_path": "city",
+       "quote": "Madras",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "senior",
+     "text": "Senior",
+     "weight": 0.5,
+     "hit": true,
+     "why": "senior title"
+    }
+   ],
+   "score": 0.9994,
+   "confidence": 0.977,
+   "confidence_level": "high",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "5/5 must-haves met; low-latency trading: “Designed lock-free Rust services for the low-latency trading path.” (Nanotick Trading, 2021-05–now); Rust: “Designed lock-free Rust services for the low-latency trading path.” (Nanotick Trading, 2021-05–now); kernel-bypass: “Implemented kernel-bypass networking with DPDK, reaching line rate on 25GbE.” (Nanotick Trading, 2021-05–now); preferences: senior",
+   "bucket": "qualified",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "rank": 2,
+   "profile_id": "P214",
+   "name": "Harsh Hegde",
+   "verdicts": [
+    {
+     "req_id": "low_latency_trading",
+     "requirement": "low-latency trading",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P214:8",
+       "source_path": "jobs[0].description",
+       "quote": "Owned the low-latency trading gateway and order book for equity derivatives.",
+       "company": "Nanotick Trading",
+       "start": "2021-10",
+       "end": null,
+       "score": 0.997
+      },
+      {
+       "unit_id": "P214:7",
+       "source_path": "jobs[0].description",
+       "quote": "Built a matching engine in Rust handling 12M orders per second with microsecond latency.",
+       "company": "Nanotick Trading",
+       "start": "2021-10",
+       "end": null,
+       "score": 0.994
+      }
+     ],
+     "confidence": 0.997,
+     "strength": 1.0,
+     "note": "63 months across 1 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "rust",
+     "requirement": "Rust",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P214:7",
+       "source_path": "jobs[0].description",
+       "quote": "Built a matching engine in Rust handling 12M orders per second with microsecond latency.",
+       "company": "Nanotick Trading",
+       "start": "2021-10",
+       "end": null,
+       "score": 0.994
+      },
+      {
+       "unit_id": "P214:6",
+       "source_path": "jobs[0].title",
+       "quote": "Senior Rust Engineer",
+       "company": "Nanotick Trading",
+       "start": "2021-10",
+       "end": null,
+       "score": 0.938
+      }
+     ],
+     "confidence": 0.994,
+     "strength": 1.0,
+     "note": "63 months across 1 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "kernel_bypass",
+     "requirement": "kernel-bypass",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P214:9",
+       "source_path": "jobs[0].description",
+       "quote": "Implemented kernel-bypass networking with DPDK, reaching line rate on 25GbE.",
+       "company": "Nanotick Trading",
+       "start": "2021-10",
+       "end": null,
+       "score": 0.996
+      }
+     ],
+     "confidence": 0.996,
+     "strength": 0.996,
+     "note": "63 months across 1 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "years",
+     "requirement": "6+ years",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P214:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2021-10",
+       "company": "Nanotick Trading",
+       "start": "2021-10",
+       "end": null,
+       "score": null
+      },
+      {
+       "unit_id": "P214:jobs[1].start",
+       "source_path": "jobs[1].start",
+       "quote": "2017-02",
+       "company": "Velox Exchange",
+       "start": "2017-02",
+       "end": "2021-09",
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "9.9 years from job history; claims 10",
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "location",
+     "requirement": "Chennai",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P214:city",
+       "source_path": "city",
+       "quote": "Chennai",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "senior",
+     "text": "Senior",
+     "weight": 0.5,
+     "hit": true,
+     "why": "senior title"
+    }
+   ],
+   "score": 0.9994,
+   "confidence": 0.977,
+   "confidence_level": "high",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "5/5 must-haves met; low-latency trading: “Owned the low-latency trading gateway and order book for equity derivatives.” (Nanotick Trading, 2021-10–now); Rust: “Built a matching engine in Rust handling 12M orders per second with microsecond latency.” (Nanotick Trading, 2021-10–now); kernel-bypass: “Implemented kernel-bypass networking with DPDK, reaching line rate on 25GbE.” (Nanotick Trading, 2021-10–now); preferences: senior",
+   "bucket": "qualified",
+   "feedback_adjustment": 0.0
+  }
+ ],
+ "also_qualified": [],
+ "provisional": [],
+ "excluded_count": 7,
+ "excluded_reasons": {
+  "kernel_bypass:absent": 3,
+  "rust:absent": 3,
+  "low_latency_trading:absent": 2,
+  "kernel_bypass:misleading": 1
+ },
+ "unassessable": [],
+ "stop_reason": null,
+ "flags": [],
+ "feedback_diff": null,
+ "scenarios": {
+  "strict": {
+   "qualified": 2,
+   "qualified_ids": [
+    "P110",
+    "P214"
+   ],
+   "shortlist": [
+    "P110",
+    "P214"
+   ],
+   "provisional": 0,
+   "mean_confidence": 0.977,
+   "steps": 3,
+   "strategy_changes": [
+    "reorder_by_bottleneck",
+    "broaden_synonyms"
+   ],
+   "stop_reason": "exhausted",
+   "tool_calls": 12,
+   "spec_musts": {
+    "low_latency_trading": [
+     "low_latency_trading"
+    ],
+    "rust": [
+     "rust"
+    ],
+    "kernel_bypass": [
+     "kernel_bypass"
+    ],
+    "years": {
+     "min": 6,
+     "max": null
+    },
+    "location": {
+     "cities": [
+      "chennai"
+     ],
+     "remote_country": null
+    }
+   }
+  },
+  "relaxed": {
+   "qualified": 7,
+   "qualified_ids": [
+    "P110",
+    "P120",
+    "P135",
+    "P214",
+    "P025",
+    "P174",
+    "P210"
+   ],
+   "shortlist": [
+    "P110",
+    "P120",
+    "P135",
+    "P214",
+    "P025"
+   ],
+   "provisional": 1,
+   "mean_confidence": 0.977,
+   "steps": 1,
+   "strategy_changes": [],
+   "stop_reason": "enough_qualified",
+   "tool_calls": 13,
+   "spec_musts": {
+    "low_latency_trading": [
+     "low_latency_trading"
+    ],
+    "rust": [
+     "rust",
+     "cpp",
+     "c"
+    ],
+    "kernel_bypass": [
+     "kernel_bypass"
+    ],
+    "years": {
+     "min": 6,
+     "max": null
+    },
+    "location": {
+     "cities": [
+      "chennai"
+     ],
+     "remote_country": "india"
+    }
+   }
+  },
+  "relaxations": [
+   "rust: also accept adjacent ['cpp', 'c']",
+   "location: accept anywhere in India (relocation/remote) instead of ['chennai']"
+  ],
+  "overlap": 2,
+  "only_in_relaxed": [
+   "P120",
+   "P135",
+   "P025",
+   "P174",
+   "P210"
+  ],
+  "tradeoffs": [
+   "Strict finds 2 qualified (0 provisional); relaxed finds 7 (1 provisional).",
+   "Relaxed adds 5 candidate(s) ['P120', 'P135', 'P025', 'P174', 'P210'] who qualify only through: rust: also accept adjacent ['cpp', 'c']; location: accept anywhere in India (relocation/remote) instead of ['chennai'].",
+   "Risk: adjacent-skill hires need ramp-up time, and relocation/remote adds offer and onboarding risk.",
+   "Strict pool is too thin for a competitive process (fewer than 3); consider the relaxed scenario or wider sourcing.",
+   "Cost: strict used 3 steps / 12 tool calls; relaxed 1 / 13."
+  ],
+  "adopt_hint": "To adopt the relaxed scenario, POST /runs/{id}/refine with requirement_changes; a must-have change requires explicit approval (HC-02).",
+  "spec_version_unchanged": 1
+ },
+ "assumptions": [],
+ "saved": null,
+ "totals": {
+  "llm_calls": 0,
+  "tokens_in": 0,
+  "tokens_out": 0,
+  "cost_usd": 0,
+  "tool_calls": 12,
+  "llm_latency_ms": 0,
+  "fallbacks": 0,
+  "strategy_changes": 2
+ }
+}

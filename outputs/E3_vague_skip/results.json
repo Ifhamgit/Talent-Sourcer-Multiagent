@@ -1,0 +1,2491 @@
+{
+ "run_id": "run_300dd1cc82ac",
+ "state": "awaiting_approval",
+ "shortlist_version": 1,
+ "spec_version": 1,
+ "shortlist": [
+  {
+   "rank": 1,
+   "profile_id": "P058",
+   "name": "Nisha Mehta",
+   "verdicts": [
+    {
+     "req_id": "cloud",
+     "requirement": "cloud",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P058:9",
+       "source_path": "jobs[0].description",
+       "quote": "Migrated checkout workloads to AWS and owned cost and reliability on EC2 and Lambda.",
+       "company": "Brewbox (startup)",
+       "start": "2022-02",
+       "end": null,
+       "score": 0.996
+      }
+     ],
+     "confidence": 0.996,
+     "strength": 1.0,
+     "note": "59 months across 1 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "location",
+     "requirement": "Anywhere in India, remote acceptable.",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P058:city",
+       "source_path": "city",
+       "quote": "Pune, MH",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "3+ years",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P058:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2022-02",
+       "company": "Brewbox (startup)",
+       "start": "2022-02",
+       "end": null,
+       "score": null
+      },
+      {
+       "unit_id": "P058:jobs[1].start",
+       "source_path": "jobs[1].start",
+       "quote": "2021-03",
+       "company": "Cloudnook",
+       "start": "2021-03",
+       "end": "2022-01",
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "5.8 years from job history; claims 6",
+     "decided_by": "rule"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "startup",
+     "text": "Startup",
+     "weight": 1.0,
+     "hit": true,
+     "why": "startup experience"
+    }
+   ],
+   "score": 1.0,
+   "confidence": 0.965,
+   "confidence_level": "high",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "3/3 must-haves met; cloud: “Migrated checkout workloads to AWS and owned cost and reliability on EC2 and Lambda.” (Brewbox (startup), 2022-02–now); preferences: startup",
+   "bucket": "qualified",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "rank": 2,
+   "profile_id": "P085",
+   "name": "Isha Khan",
+   "verdicts": [
+    {
+     "req_id": "cloud",
+     "requirement": "cloud",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P085:9",
+       "source_path": "jobs[0].description",
+       "quote": "Designed GCP infrastructure (GKE, Cloud Run, BigQuery) for search.",
+       "company": "Hyperloop Labs (Series A startup)",
+       "start": "2024-04",
+       "end": null,
+       "score": 0.994
+      }
+     ],
+     "confidence": 0.994,
+     "strength": 0.865,
+     "note": "33 months across 1 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "location",
+     "requirement": "Anywhere in India, remote acceptable.",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P085:city",
+       "source_path": "city",
+       "quote": "Pune",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "3+ years",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P085:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2024-04",
+       "company": "Hyperloop Labs (Series A startup)",
+       "start": "2024-04",
+       "end": null,
+       "score": null
+      },
+      {
+       "unit_id": "P085:jobs[1].start",
+       "source_path": "jobs[1].start",
+       "quote": "2023-06",
+       "company": "Travelique",
+       "start": "2023-06",
+       "end": "2024-03",
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "3.6 years from job history; claims 4",
+     "decided_by": "rule"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "startup",
+     "text": "Startup",
+     "weight": 1.0,
+     "hit": true,
+     "why": "startup experience"
+    }
+   ],
+   "score": 0.9685,
+   "confidence": 0.965,
+   "confidence_level": "high",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "3/3 must-haves met; cloud: “Designed GCP infrastructure (GKE, Cloud Run, BigQuery) for search.” (Hyperloop Labs (Series A startup), 2024-04–now); preferences: startup",
+   "bucket": "qualified",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "rank": 3,
+   "profile_id": "P193",
+   "name": "Varun Varghese",
+   "verdicts": [
+    {
+     "req_id": "cloud",
+     "requirement": "cloud",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P193:9",
+       "source_path": "jobs[0].description",
+       "quote": "Migrated user onboarding workloads to AWS and owned cost and reliability on EC2 and Lambda.",
+       "company": "Zapwise (seed-stage startup)",
+       "start": "2024-07",
+       "end": null,
+       "score": 0.996
+      }
+     ],
+     "confidence": 0.996,
+     "strength": 0.846,
+     "note": "30 months across 1 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "location",
+     "requirement": "Anywhere in India, remote acceptable.",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P193:city",
+       "source_path": "city",
+       "quote": "Pune",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "3+ years",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P193:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2024-07",
+       "company": "Zapwise (seed-stage startup)",
+       "start": "2024-07",
+       "end": null,
+       "score": null
+      },
+      {
+       "unit_id": "P193:jobs[1].start",
+       "source_path": "jobs[1].start",
+       "quote": "2022-03",
+       "company": "Ridewell",
+       "start": "2022-03",
+       "end": "2024-06",
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "4.8 years from job history; claims 5",
+     "decided_by": "rule"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "startup",
+     "text": "Startup",
+     "weight": 1.0,
+     "hit": true,
+     "why": "startup experience"
+    }
+   ],
+   "score": 0.9641,
+   "confidence": 0.965,
+   "confidence_level": "high",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "3/3 must-haves met; cloud: “Migrated user onboarding workloads to AWS and owned cost and reliability on EC2 and Lambda.” (Zapwise (seed-stage startup), 2024-07–now); preferences: startup",
+   "bucket": "qualified",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "rank": 4,
+   "profile_id": "P013",
+   "name": "Riya Gupta",
+   "verdicts": [
+    {
+     "req_id": "cloud",
+     "requirement": "cloud",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P013:9",
+       "source_path": "jobs[0].description",
+       "quote": "Designed GCP infrastructure (GKE, Cloud Run, BigQuery) for pricing.",
+       "company": "Zapwise (seed-stage startup)",
+       "start": "2025-04",
+       "end": null,
+       "score": 0.993
+      }
+     ],
+     "confidence": 0.993,
+     "strength": 0.785,
+     "note": "21 months across 1 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "location",
+     "requirement": "Anywhere in India, remote acceptable.",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P013:city",
+       "source_path": "city",
+       "quote": "Pune",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "3+ years",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P013:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2025-04",
+       "company": "Zapwise (seed-stage startup)",
+       "start": "2025-04",
+       "end": null,
+       "score": null
+      },
+      {
+       "unit_id": "P013:jobs[1].start",
+       "source_path": "jobs[1].start",
+       "quote": "2021-06",
+       "company": "Bankly",
+       "start": "2021-06",
+       "end": "2025-03",
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "5.6 years from job history; claims 6",
+     "decided_by": "rule"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "startup",
+     "text": "Startup",
+     "weight": 1.0,
+     "hit": true,
+     "why": "startup experience"
+    }
+   ],
+   "score": 0.9498,
+   "confidence": 0.964,
+   "confidence_level": "high",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "3/3 must-haves met; cloud: “Designed GCP infrastructure (GKE, Cloud Run, BigQuery) for pricing.” (Zapwise (seed-stage startup), 2025-04–now); preferences: startup",
+   "bucket": "qualified",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "rank": 5,
+   "profile_id": "P074",
+   "name": "Brinda Fernandes",
+   "verdicts": [
+    {
+     "req_id": "cloud",
+     "requirement": "cloud",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P074:9",
+       "source_path": "jobs[0].description",
+       "quote": "Designed AWS infrastructure (ECS, Lambda, S3, RDS) for loyalty rewards and ran it in production.",
+       "company": "Zapwise (seed-stage startup)",
+       "start": "2025-12",
+       "end": null,
+       "score": 0.995
+      }
+     ],
+     "confidence": 0.995,
+     "strength": 0.734,
+     "note": "13 months across 1 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "location",
+     "requirement": "Anywhere in India, remote acceptable.",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P074:city",
+       "source_path": "city",
+       "quote": "Mumbai",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "3+ years",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P074:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2025-12",
+       "company": "Zapwise (seed-stage startup)",
+       "start": "2025-12",
+       "end": null,
+       "score": null
+      },
+      {
+       "unit_id": "P074:jobs[1].start",
+       "source_path": "jobs[1].start",
+       "quote": "2019-03",
+       "company": "Ledgerwise",
+       "start": "2019-03",
+       "end": "2025-11",
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "7.8 years from job history; claims 8",
+     "decided_by": "rule"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "startup",
+     "text": "Startup",
+     "weight": 1.0,
+     "hit": true,
+     "why": "startup experience"
+    }
+   ],
+   "score": 0.9379,
+   "confidence": 0.965,
+   "confidence_level": "high",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "3/3 must-haves met; cloud: “Designed AWS infrastructure (ECS, Lambda, S3, RDS) for loyalty rewards and ran it in production.” (Zapwise (seed-stage startup), 2025-12–now); preferences: startup",
+   "bucket": "qualified",
+   "feedback_adjustment": 0.0
+  }
+ ],
+ "also_qualified": [
+  "P192",
+  "P047",
+  "P208",
+  "P132",
+  "P152",
+  "P199",
+  "P099",
+  "P061",
+  "P077",
+  "P170"
+ ],
+ "provisional": [
+  {
+   "profile_id": "P166",
+   "name": "Irfan Chen",
+   "verdicts": [
+    {
+     "req_id": "cloud",
+     "requirement": "cloud",
+     "status": "unknown",
+     "reason_code": "unsupported_claim",
+     "evidence": [
+      {
+       "unit_id": "P166:4",
+       "source_path": "skills[1]",
+       "quote": "AWS",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.5,
+     "strength": 0.0,
+     "note": "claimed but no work evidence",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "location",
+     "requirement": "Anywhere in India, remote acceptable.",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P166:city",
+       "source_path": "city",
+       "quote": "Pune",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "3+ years",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P166:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2025-01",
+       "company": "Brewbox (startup)",
+       "start": "2025-01",
+       "end": null,
+       "score": null
+      },
+      {
+       "unit_id": "P166:jobs[1].start",
+       "source_path": "jobs[1].start",
+       "quote": "2019-05",
+       "company": "Mobilico",
+       "start": "2019-05",
+       "end": "2024-12",
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "7.7 years from job history; claims 8",
+     "decided_by": "rule"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "startup",
+     "text": "Startup",
+     "weight": 1.0,
+     "hit": true,
+     "why": "startup experience"
+    }
+   ],
+   "score": 0.7667,
+   "confidence": 0.8,
+   "confidence_level": "high",
+   "uncertainty": [
+    "cloud: unknown (unsupported claim)"
+   ],
+   "flags": [],
+   "rationale": "2/3 must-haves met; preferences: startup; needs confirmation: cloud",
+   "bucket": "provisional",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "profile_id": "P006",
+   "name": "Jaya Verma",
+   "verdicts": [
+    {
+     "req_id": "cloud",
+     "requirement": "cloud",
+     "status": "unknown",
+     "reason_code": "unsupported_claim",
+     "evidence": [
+      {
+       "unit_id": "P006:5",
+       "source_path": "skills[3]",
+       "quote": "GCP",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.5,
+     "strength": 0.0,
+     "note": "claimed but no work evidence",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "location",
+     "requirement": "Anywhere in India, remote acceptable.",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P006:city",
+       "source_path": "city",
+       "quote": "BLR",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "3+ years",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P006:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2025-10",
+       "company": "Foodlane",
+       "start": "2025-10",
+       "end": null,
+       "score": null
+      },
+      {
+       "unit_id": "P006:jobs[1].start",
+       "source_path": "jobs[1].start",
+       "quote": "2018-11",
+       "company": "Swiftcart",
+       "start": "2018-11",
+       "end": "2025-09",
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "8.2 years from job history; claims 8",
+     "decided_by": "rule"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "startup",
+     "text": "Startup",
+     "weight": 1.0,
+     "hit": false,
+     "why": ""
+    }
+   ],
+   "score": 0.4667,
+   "confidence": 0.8,
+   "confidence_level": "high",
+   "uncertainty": [
+    "cloud: unknown (unsupported claim)"
+   ],
+   "flags": [],
+   "rationale": "2/3 must-haves met; needs confirmation: cloud",
+   "bucket": "provisional",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "profile_id": "P022",
+   "name": "Yamini Mehta",
+   "verdicts": [
+    {
+     "req_id": "cloud",
+     "requirement": "cloud",
+     "status": "unknown",
+     "reason_code": "unsupported_claim",
+     "evidence": [
+      {
+       "unit_id": "P022:5",
+       "source_path": "skills[3]",
+       "quote": "GCP",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.5,
+     "strength": 0.0,
+     "note": "claimed but no work evidence",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "location",
+     "requirement": "Anywhere in India, remote acceptable.",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P022:city",
+       "source_path": "city",
+       "quote": "Ahmedabad",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "3+ years",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P022:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2026-03",
+       "company": "Primeshore Technologies",
+       "start": "2026-03",
+       "end": null,
+       "score": null
+      },
+      {
+       "unit_id": "P022:jobs[1].start",
+       "source_path": "jobs[1].start",
+       "quote": "2022-07",
+       "company": "Adbloom",
+       "start": "2022-07",
+       "end": "2026-02",
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "4.5 years from job history; claims 4",
+     "decided_by": "rule"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "startup",
+     "text": "Startup",
+     "weight": 1.0,
+     "hit": false,
+     "why": ""
+    }
+   ],
+   "score": 0.4667,
+   "confidence": 0.8,
+   "confidence_level": "high",
+   "uncertainty": [
+    "cloud: unknown (unsupported claim)"
+   ],
+   "flags": [],
+   "rationale": "2/3 must-haves met; needs confirmation: cloud",
+   "bucket": "provisional",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "profile_id": "P045",
+   "name": "Amara Fernandes",
+   "verdicts": [
+    {
+     "req_id": "cloud",
+     "requirement": "cloud",
+     "status": "unknown",
+     "reason_code": "unsupported_claim",
+     "evidence": [
+      {
+       "unit_id": "P045:5",
+       "source_path": "skills[3]",
+       "quote": "AWS",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.5,
+     "strength": 0.0,
+     "note": "claimed but no work evidence",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "location",
+     "requirement": "Anywhere in India, remote acceptable.",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P045:city",
+       "source_path": "city",
+       "quote": "Pune",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "3+ years",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P045:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2023-10",
+       "company": "Vertex Global Services",
+       "start": "2023-10",
+       "end": null,
+       "score": null
+      },
+      {
+       "unit_id": "P045:jobs[1].start",
+       "source_path": "jobs[1].start",
+       "quote": "2019-02",
+       "company": "Streamora",
+       "start": "2019-02",
+       "end": "2023-09",
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "7.9 years from job history; claims 8",
+     "decided_by": "rule"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "startup",
+     "text": "Startup",
+     "weight": 1.0,
+     "hit": false,
+     "why": ""
+    }
+   ],
+   "score": 0.4667,
+   "confidence": 0.8,
+   "confidence_level": "high",
+   "uncertainty": [
+    "cloud: unknown (unsupported claim)"
+   ],
+   "flags": [],
+   "rationale": "2/3 must-haves met; needs confirmation: cloud",
+   "bucket": "provisional",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "profile_id": "P049",
+   "name": "Vivek Shetty",
+   "verdicts": [
+    {
+     "req_id": "cloud",
+     "requirement": "cloud",
+     "status": "unknown",
+     "reason_code": "unsupported_claim",
+     "evidence": [
+      {
+       "unit_id": "P049:5",
+       "source_path": "skills[3]",
+       "quote": "GCP",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.5,
+     "strength": 0.0,
+     "note": "claimed but no work evidence",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "location",
+     "requirement": "Anywhere in India, remote acceptable.",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P049:city",
+       "source_path": "city",
+       "quote": "Hyderabad",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "3+ years",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P049:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2025-10",
+       "company": "Fintrixa",
+       "start": "2025-10",
+       "end": null,
+       "score": null
+      },
+      {
+       "unit_id": "P049:jobs[1].start",
+       "source_path": "jobs[1].start",
+       "quote": "2020-06",
+       "company": "Vertex Global Services",
+       "start": "2020-06",
+       "end": "2025-09",
+       "score": null
+      },
+      {
+       "unit_id": "P049:jobs[2].start",
+       "source_path": "jobs[2].start",
+       "quote": "2016-05",
+       "company": "Bankly",
+       "start": "2016-05",
+       "end": "2020-05",
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "10.7 years from job history; claims 11",
+     "decided_by": "rule"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "startup",
+     "text": "Startup",
+     "weight": 1.0,
+     "hit": false,
+     "why": ""
+    }
+   ],
+   "score": 0.4667,
+   "confidence": 0.8,
+   "confidence_level": "high",
+   "uncertainty": [
+    "cloud: unknown (unsupported claim)"
+   ],
+   "flags": [],
+   "rationale": "2/3 must-haves met; needs confirmation: cloud",
+   "bucket": "provisional",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "profile_id": "P059",
+   "name": "Rohan Fernandes",
+   "verdicts": [
+    {
+     "req_id": "cloud",
+     "requirement": "cloud",
+     "status": "unknown",
+     "reason_code": "unsupported_claim",
+     "evidence": [
+      {
+       "unit_id": "P059:5",
+       "source_path": "skills[3]",
+       "quote": "GCP",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.5,
+     "strength": 0.0,
+     "note": "claimed but no work evidence",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "location",
+     "requirement": "Anywhere in India, remote acceptable.",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P059:city",
+       "source_path": "city",
+       "quote": "Coimbatore",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "3+ years",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P059:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2015-06",
+       "company": "Ridewell",
+       "start": "2015-06",
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "11.6 years from job history; claims 20",
+     "decided_by": "rule"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "startup",
+     "text": "Startup",
+     "weight": 1.0,
+     "hit": false,
+     "why": ""
+    }
+   ],
+   "score": 0.4667,
+   "confidence": 0.8,
+   "confidence_level": "high",
+   "uncertainty": [
+    "cloud: unknown (unsupported claim)"
+   ],
+   "flags": [],
+   "rationale": "2/3 must-haves met; needs confirmation: cloud",
+   "bucket": "provisional",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "profile_id": "P072",
+   "name": "Rahul Nair",
+   "verdicts": [
+    {
+     "req_id": "cloud",
+     "requirement": "cloud",
+     "status": "unknown",
+     "reason_code": "unsupported_claim",
+     "evidence": [
+      {
+       "unit_id": "P072:5",
+       "source_path": "skills[3]",
+       "quote": "AWS",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.5,
+     "strength": 0.0,
+     "note": "claimed but no work evidence",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "location",
+     "requirement": "Anywhere in India, remote acceptable.",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P072:city",
+       "source_path": "city",
+       "quote": "Gurgaon",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "3+ years",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P072:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2017-07",
+       "company": "Learnova",
+       "start": "2017-07",
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "9.5 years from job history; claims 10",
+     "decided_by": "rule"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "startup",
+     "text": "Startup",
+     "weight": 1.0,
+     "hit": false,
+     "why": ""
+    }
+   ],
+   "score": 0.4667,
+   "confidence": 0.8,
+   "confidence_level": "high",
+   "uncertainty": [
+    "cloud: unknown (unsupported claim)"
+   ],
+   "flags": [],
+   "rationale": "2/3 must-haves met; needs confirmation: cloud",
+   "bucket": "provisional",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "profile_id": "P073",
+   "name": "Ananya Chauhan",
+   "verdicts": [
+    {
+     "req_id": "cloud",
+     "requirement": "cloud",
+     "status": "unknown",
+     "reason_code": "unsupported_claim",
+     "evidence": [
+      {
+       "unit_id": "P073:5",
+       "source_path": "skills[3]",
+       "quote": "GCP",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.5,
+     "strength": 0.0,
+     "note": "claimed but no work evidence",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "location",
+     "requirement": "Anywhere in India, remote acceptable.",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P073:city",
+       "source_path": "city",
+       "quote": "Kolkata",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "3+ years",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P073:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2021-08",
+       "company": "Fintrixa",
+       "start": "2021-08",
+       "end": null,
+       "score": null
+      },
+      {
+       "unit_id": "P073:jobs[2].start",
+       "source_path": "jobs[2].start",
+       "quote": "2018-04",
+       "company": "Travelique",
+       "start": "2018-04",
+       "end": "2020-11",
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "8.1 years from job history; claims 9",
+     "decided_by": "rule"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "startup",
+     "text": "Startup",
+     "weight": 1.0,
+     "hit": false,
+     "why": ""
+    }
+   ],
+   "score": 0.4667,
+   "confidence": 0.75,
+   "confidence_level": "medium",
+   "uncertainty": [
+    "cloud: unknown (unsupported claim)",
+    "some job dates are invalid; those jobs were not counted"
+   ],
+   "flags": [
+    "date_contradictions"
+   ],
+   "rationale": "2/3 must-haves met; needs confirmation: cloud",
+   "bucket": "provisional",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "profile_id": "P084",
+   "name": "Karthik Khan",
+   "verdicts": [
+    {
+     "req_id": "cloud",
+     "requirement": "cloud",
+     "status": "unknown",
+     "reason_code": "unsupported_claim",
+     "evidence": [
+      {
+       "unit_id": "P084:5",
+       "source_path": "skills[3]",
+       "quote": "GCP",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.5,
+     "strength": 0.0,
+     "note": "claimed but no work evidence",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "location",
+     "requirement": "Anywhere in India, remote acceptable.",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P084:city",
+       "source_path": "city",
+       "quote": "Noida",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "3+ years",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P084:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2016-07",
+       "company": "Kartique",
+       "start": "2016-07",
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "10.5 years from job history; claims 10",
+     "decided_by": "rule"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "startup",
+     "text": "Startup",
+     "weight": 1.0,
+     "hit": false,
+     "why": ""
+    }
+   ],
+   "score": 0.4667,
+   "confidence": 0.8,
+   "confidence_level": "high",
+   "uncertainty": [
+    "cloud: unknown (unsupported claim)"
+   ],
+   "flags": [],
+   "rationale": "2/3 must-haves met; needs confirmation: cloud",
+   "bucket": "provisional",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "profile_id": "P098",
+   "name": "Arun Shetty",
+   "verdicts": [
+    {
+     "req_id": "cloud",
+     "requirement": "cloud",
+     "status": "unknown",
+     "reason_code": "unsupported_claim",
+     "evidence": [
+      {
+       "unit_id": "P098:5",
+       "source_path": "skills[3]",
+       "quote": "AWS",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.5,
+     "strength": 0.0,
+     "note": "claimed but no work evidence",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "location",
+     "requirement": "Anywhere in India, remote acceptable.",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P098:city",
+       "source_path": "city",
+       "quote": "BLR",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "3+ years",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P098:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2023-04",
+       "company": "Travelique",
+       "start": "2023-04",
+       "end": null,
+       "score": null
+      },
+      {
+       "unit_id": "P098:jobs[1].start",
+       "source_path": "jobs[1].start",
+       "quote": "2023-02",
+       "company": "Healthora",
+       "start": "2023-02",
+       "end": "2023-03",
+       "score": null
+      },
+      {
+       "unit_id": "P098:jobs[2].start",
+       "source_path": "jobs[2].start",
+       "quote": "2021-12",
+       "company": "Travelique",
+       "start": "2021-12",
+       "end": "2023-01",
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "5.1 years from job history; claims 5",
+     "decided_by": "rule"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "startup",
+     "text": "Startup",
+     "weight": 1.0,
+     "hit": false,
+     "why": ""
+    }
+   ],
+   "score": 0.4667,
+   "confidence": 0.8,
+   "confidence_level": "high",
+   "uncertainty": [
+    "cloud: unknown (unsupported claim)"
+   ],
+   "flags": [],
+   "rationale": "2/3 must-haves met; needs confirmation: cloud",
+   "bucket": "provisional",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "profile_id": "P103",
+   "name": "Leela Okafor",
+   "verdicts": [
+    {
+     "req_id": "cloud",
+     "requirement": "cloud",
+     "status": "unknown",
+     "reason_code": "unsupported_claim",
+     "evidence": [
+      {
+       "unit_id": "P103:5",
+       "source_path": "skills[3]",
+       "quote": "AWS",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.5,
+     "strength": 0.0,
+     "note": "claimed but no work evidence",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "location",
+     "requirement": "Anywhere in India, remote acceptable.",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P103:city",
+       "source_path": "city",
+       "quote": "Noida",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "3+ years",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P103:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2014-07",
+       "company": "Travelique",
+       "start": "2014-07",
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "12.5 years from job history; claims 22",
+     "decided_by": "rule"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "startup",
+     "text": "Startup",
+     "weight": 1.0,
+     "hit": false,
+     "why": ""
+    }
+   ],
+   "score": 0.4667,
+   "confidence": 0.8,
+   "confidence_level": "high",
+   "uncertainty": [
+    "cloud: unknown (unsupported claim)"
+   ],
+   "flags": [],
+   "rationale": "2/3 must-haves met; needs confirmation: cloud",
+   "bucket": "provisional",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "profile_id": "P117",
+   "name": "Fatima Iyer",
+   "verdicts": [
+    {
+     "req_id": "cloud",
+     "requirement": "cloud",
+     "status": "unknown",
+     "reason_code": "unsupported_claim",
+     "evidence": [
+      {
+       "unit_id": "P117:5",
+       "source_path": "skills[3]",
+       "quote": "Azure",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.5,
+     "strength": 0.0,
+     "note": "claimed but no work evidence",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "location",
+     "requirement": "Anywhere in India, remote acceptable.",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P117:city",
+       "source_path": "city",
+       "quote": "Hyderabad",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "3+ years",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P117:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2015-09",
+       "company": "Bluecore Consulting",
+       "start": "2015-09",
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "11.3 years from job history; claims 11",
+     "decided_by": "rule"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "startup",
+     "text": "Startup",
+     "weight": 1.0,
+     "hit": false,
+     "why": ""
+    }
+   ],
+   "score": 0.4667,
+   "confidence": 0.8,
+   "confidence_level": "high",
+   "uncertainty": [
+    "cloud: unknown (unsupported claim)"
+   ],
+   "flags": [],
+   "rationale": "2/3 must-haves met; needs confirmation: cloud",
+   "bucket": "provisional",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "profile_id": "P158",
+   "name": "Aishwarya Naidu",
+   "verdicts": [
+    {
+     "req_id": "cloud",
+     "requirement": "cloud",
+     "status": "unknown",
+     "reason_code": "unsupported_claim",
+     "evidence": [
+      {
+       "unit_id": "P158:5",
+       "source_path": "skills[3]",
+       "quote": "AWS",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.5,
+     "strength": 0.0,
+     "note": "claimed but no work evidence",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "location",
+     "requirement": "Anywhere in India, remote acceptable.",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P158:city",
+       "source_path": "city",
+       "quote": "Kochi",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "3+ years",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P158:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2024-01",
+       "company": "Healthora",
+       "start": "2024-01",
+       "end": null,
+       "score": null
+      },
+      {
+       "unit_id": "P158:jobs[1].start",
+       "source_path": "jobs[1].start",
+       "quote": "2023-09",
+       "company": "Keystone Consulting",
+       "start": "2023-09",
+       "end": "2023-12",
+       "score": null
+      },
+      {
+       "unit_id": "P158:jobs[2].start",
+       "source_path": "jobs[2].start",
+       "quote": "2015-10",
+       "company": "Nimbus Outsourcing",
+       "start": "2015-10",
+       "end": "2023-08",
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "11.2 years from job history; claims 11",
+     "decided_by": "rule"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "startup",
+     "text": "Startup",
+     "weight": 1.0,
+     "hit": false,
+     "why": ""
+    }
+   ],
+   "score": 0.4667,
+   "confidence": 0.8,
+   "confidence_level": "high",
+   "uncertainty": [
+    "cloud: unknown (unsupported claim)"
+   ],
+   "flags": [],
+   "rationale": "2/3 must-haves met; needs confirmation: cloud",
+   "bucket": "provisional",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "profile_id": "P160",
+   "name": "Wei Das",
+   "verdicts": [
+    {
+     "req_id": "cloud",
+     "requirement": "cloud",
+     "status": "unknown",
+     "reason_code": "unsupported_claim",
+     "evidence": [
+      {
+       "unit_id": "P160:5",
+       "source_path": "skills[3]",
+       "quote": "AWS",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.5,
+     "strength": 0.0,
+     "note": "claimed but no work evidence",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "location",
+     "requirement": "Anywhere in India, remote acceptable.",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P160:city",
+       "source_path": "city",
+       "quote": "Kolkata",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "3+ years",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P160:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2023-09",
+       "company": "Foodlane",
+       "start": "2023-09",
+       "end": null,
+       "score": null
+      },
+      {
+       "unit_id": "P160:jobs[2].start",
+       "source_path": "jobs[2].start",
+       "quote": "2016-07",
+       "company": "Datacrest",
+       "start": "2016-07",
+       "end": "2019-12",
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "6.8 years from job history; claims 10",
+     "decided_by": "rule"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "startup",
+     "text": "Startup",
+     "weight": 1.0,
+     "hit": false,
+     "why": ""
+    }
+   ],
+   "score": 0.4667,
+   "confidence": 0.75,
+   "confidence_level": "medium",
+   "uncertainty": [
+    "cloud: unknown (unsupported claim)",
+    "some job dates are invalid; those jobs were not counted"
+   ],
+   "flags": [
+    "date_contradictions"
+   ],
+   "rationale": "2/3 must-haves met; needs confirmation: cloud",
+   "bucket": "provisional",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "profile_id": "P184",
+   "name": "Dev Pandey",
+   "verdicts": [
+    {
+     "req_id": "cloud",
+     "requirement": "cloud",
+     "status": "unknown",
+     "reason_code": "unsupported_claim",
+     "evidence": [
+      {
+       "unit_id": "P184:5",
+       "source_path": "skills[3]",
+       "quote": "GCP",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.5,
+     "strength": 0.0,
+     "note": "claimed but no work evidence",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "location",
+     "requirement": "Anywhere in India, remote acceptable.",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P184:city",
+       "source_path": "city",
+       "quote": "Gurgaon",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "3+ years",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P184:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2016-04",
+       "company": "Mobilico",
+       "start": "2016-04",
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "10.8 years from job history; claims 11",
+     "decided_by": "rule"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "startup",
+     "text": "Startup",
+     "weight": 1.0,
+     "hit": false,
+     "why": ""
+    }
+   ],
+   "score": 0.4667,
+   "confidence": 0.8,
+   "confidence_level": "high",
+   "uncertainty": [
+    "cloud: unknown (unsupported claim)"
+   ],
+   "flags": [],
+   "rationale": "2/3 must-haves met; needs confirmation: cloud",
+   "bucket": "provisional",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "profile_id": "P220",
+   "name": "Jaya Singh",
+   "verdicts": [
+    {
+     "req_id": "cloud",
+     "requirement": "cloud",
+     "status": "unknown",
+     "reason_code": "unsupported_claim",
+     "evidence": [
+      {
+       "unit_id": "P220:5",
+       "source_path": "skills[3]",
+       "quote": "AWS",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.5,
+     "strength": 0.0,
+     "note": "claimed but no work evidence",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "location",
+     "requirement": "Anywhere in India, remote acceptable.",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P220:city",
+       "source_path": "city",
+       "quote": "Noida",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "3+ years",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P220:jobs[1].start",
+       "source_path": "jobs[1].start",
+       "quote": "2024-02",
+       "company": "Bankly",
+       "start": "2024-02",
+       "end": "2025-08",
+       "score": null
+      },
+      {
+       "unit_id": "P220:jobs[2].start",
+       "source_path": "jobs[2].start",
+       "quote": "2019-05",
+       "company": "Foodlane",
+       "start": "2019-05",
+       "end": "2024-01",
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "6.3 years from job history; claims 8",
+     "decided_by": "rule"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "startup",
+     "text": "Startup",
+     "weight": 1.0,
+     "hit": false,
+     "why": ""
+    }
+   ],
+   "score": 0.4667,
+   "confidence": 0.75,
+   "confidence_level": "medium",
+   "uncertainty": [
+    "cloud: unknown (unsupported claim)",
+    "some job dates are invalid; those jobs were not counted"
+   ],
+   "flags": [
+    "date_contradictions"
+   ],
+   "rationale": "2/3 must-haves met; needs confirmation: cloud",
+   "bucket": "provisional",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "profile_id": "P238",
+   "name": "Jaya Naidu",
+   "verdicts": [
+    {
+     "req_id": "cloud",
+     "requirement": "cloud",
+     "status": "unknown",
+     "reason_code": "unsupported_claim",
+     "evidence": [
+      {
+       "unit_id": "P238:5",
+       "source_path": "skills[3]",
+       "quote": "AWS",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.5,
+     "strength": 0.0,
+     "note": "claimed but no work evidence",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "location",
+     "requirement": "Anywhere in India, remote acceptable.",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P238:city",
+       "source_path": "city",
+       "quote": "Pune",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "3+ years",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P238:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2014-03",
+       "company": "Paynova",
+       "start": "2014-03",
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "12.8 years from job history; claims 13",
+     "decided_by": "rule"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "startup",
+     "text": "Startup",
+     "weight": 1.0,
+     "hit": false,
+     "why": ""
+    }
+   ],
+   "score": 0.4667,
+   "confidence": 0.8,
+   "confidence_level": "high",
+   "uncertainty": [
+    "cloud: unknown (unsupported claim)"
+   ],
+   "flags": [],
+   "rationale": "2/3 must-haves met; needs confirmation: cloud",
+   "bucket": "provisional",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "profile_id": "P145",
+   "name": "Mohit Chauhan",
+   "verdicts": [
+    {
+     "req_id": "cloud",
+     "requirement": "cloud",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P145:8",
+       "source_path": "jobs[0].description",
+       "quote": "Migrated notifications to Azure App Service.",
+       "company": "Adbloom",
+       "start": "2026-01",
+       "end": null,
+       "score": 0.992
+      }
+     ],
+     "confidence": 0.992,
+     "strength": 0.674,
+     "note": "12 months across 1 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "location",
+     "requirement": "Anywhere in India, remote acceptable.",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P145:city",
+       "source_path": "city",
+       "quote": "Chennai",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "3+ years",
+     "status": "unknown",
+     "reason_code": "contradiction",
+     "evidence": [],
+     "confidence": 0.4,
+     "strength": 0.0,
+     "note": "1.0 years from job history; claims 10 (disagree on the requirement)",
+     "decided_by": "rule"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "startup",
+     "text": "Startup",
+     "weight": 1.0,
+     "hit": false,
+     "why": ""
+    }
+   ],
+   "score": 0.3906,
+   "confidence": 0.731,
+   "confidence_level": "medium",
+   "uncertainty": [
+    "3+ years: unknown (contradiction)",
+    "some job dates are invalid; those jobs were not counted"
+   ],
+   "flags": [
+    "date_contradictions"
+   ],
+   "rationale": "2/3 must-haves met; cloud: “Migrated notifications to Azure App Service.” (Adbloom, 2026-01–now); needs confirmation: 3+ years",
+   "bucket": "provisional",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "profile_id": "P007",
+   "name": "Zoya Mishra",
+   "verdicts": [
+    {
+     "req_id": "cloud",
+     "requirement": "cloud",
+     "status": "unknown",
+     "reason_code": "unsupported_claim",
+     "evidence": [
+      {
+       "unit_id": "P007:5",
+       "source_path": "skills[2]",
+       "quote": "AWS",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.5,
+     "strength": 0.0,
+     "note": "claimed but no work evidence",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "location",
+     "requirement": "Anywhere in India, remote acceptable.",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P007:city",
+       "source_path": "city",
+       "quote": "Pune",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "3+ years",
+     "status": "met",
+     "reason_code": "self_reported",
+     "evidence": [
+      {
+       "unit_id": "P007:years_experience",
+       "source_path": "years_experience",
+       "quote": "5",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.6,
+     "strength": 0.6,
+     "note": "self-reported 5 years; no dated job history",
+     "decided_by": "rule"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "startup",
+     "text": "Startup",
+     "weight": 1.0,
+     "hit": false,
+     "why": ""
+    }
+   ],
+   "score": 0.3733,
+   "confidence": 0.683,
+   "confidence_level": "medium",
+   "uncertainty": [
+    "cloud: unknown (unsupported claim)",
+    "3+ years: self-reported, not verified by job dates"
+   ],
+   "flags": [],
+   "rationale": "2/3 must-haves met; needs confirmation: cloud",
+   "bucket": "provisional",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "profile_id": "P213",
+   "name": "Ashwin Fernandes",
+   "verdicts": [
+    {
+     "req_id": "cloud",
+     "requirement": "cloud",
+     "status": "unknown",
+     "reason_code": "contradiction",
+     "evidence": [
+      {
+       "unit_id": "P213:7",
+       "source_path": "jobs[0].description",
+       "quote": "Migrated user onboarding to Azure App Service.",
+       "company": "Orbis Analytics",
+       "start": "Jan 2021",
+       "end": null,
+       "score": 0.99
+      }
+     ],
+     "confidence": 0.5,
+     "strength": 0.0,
+     "note": "only evidence is in a job with invalid dates",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "location",
+     "requirement": "Anywhere in India, remote acceptable.",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P213:city",
+       "source_path": "city",
+       "quote": "Indore",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "3+ years",
+     "status": "met",
+     "reason_code": "self_reported",
+     "evidence": [
+      {
+       "unit_id": "P213:years_experience",
+       "source_path": "years_experience",
+       "quote": "10",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.6,
+     "strength": 0.6,
+     "note": "self-reported 10 years; no dated job history",
+     "decided_by": "rule"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "startup",
+     "text": "Startup",
+     "weight": 1.0,
+     "hit": false,
+     "why": ""
+    }
+   ],
+   "score": 0.3733,
+   "confidence": 0.633,
+   "confidence_level": "medium",
+   "uncertainty": [
+    "cloud: unknown (contradiction)",
+    "3+ years: self-reported, not verified by job dates",
+    "some job dates are invalid; those jobs were not counted"
+   ],
+   "flags": [
+    "date_contradictions"
+   ],
+   "rationale": "2/3 must-haves met; needs confirmation: cloud",
+   "bucket": "provisional",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "profile_id": "P131",
+   "name": "Chloé Patel",
+   "verdicts": [
+    {
+     "req_id": "cloud",
+     "requirement": "cloud",
+     "status": "unknown",
+     "reason_code": "unsupported_claim",
+     "evidence": [
+      {
+       "unit_id": "P131:5",
+       "source_path": "skills[3]",
+       "quote": "GCP",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.5,
+     "strength": 0.0,
+     "note": "claimed but no work evidence",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "location",
+     "requirement": "Anywhere in India, remote acceptable.",
+     "status": "unknown",
+     "reason_code": "missing_data",
+     "evidence": [],
+     "confidence": 0.3,
+     "strength": 0.0,
+     "note": null,
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "years",
+     "requirement": "3+ years",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P131:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2022-04",
+       "company": "Vertex Global Services",
+       "start": "2022-04",
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "4.8 years from job history",
+     "decided_by": "rule"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "startup",
+     "text": "Startup",
+     "weight": 1.0,
+     "hit": false,
+     "why": ""
+    }
+   ],
+   "score": 0.2333,
+   "confidence": 0.583,
+   "confidence_level": "medium",
+   "uncertainty": [
+    "cloud: unknown (unsupported claim)",
+    "Anywhere in India, remote acceptable.: unknown (missing data)"
+   ],
+   "flags": [],
+   "rationale": "1/3 must-haves met; needs confirmation: cloud, Anywhere in India, remote acceptable.",
+   "bucket": "provisional",
+   "feedback_adjustment": 0.0
+  }
+ ],
+ "excluded_count": 4,
+ "excluded_reasons": {
+  "years:out_of_range": 3,
+  "location:wrong_city": 1
+ },
+ "unassessable": [],
+ "stop_reason": "enough_qualified",
+ "flags": [],
+ "feedback_diff": null,
+ "scenarios": null,
+ "assumptions": [
+  "stack: Any backend stack; cloud experience required, any major provider. (default; clarification skipped)",
+  "location: Anywhere in India, remote acceptable. (default; clarification skipped)",
+  "seniority: 3+ years of experience. (default; clarification skipped)"
+ ],
+ "saved": null,
+ "totals": {
+  "llm_calls": 0,
+  "tokens_in": 0,
+  "tokens_out": 0,
+  "cost_usd": 0,
+  "tool_calls": 42,
+  "llm_latency_ms": 0,
+  "fallbacks": 0,
+  "strategy_changes": 0
+ }
+}

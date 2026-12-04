@@ -1,0 +1,822 @@
+{
+ "run_id": "run_2bb67945ee81",
+ "state": "awaiting_approval",
+ "shortlist_version": 2,
+ "spec_version": 2,
+ "shortlist": [
+  {
+   "rank": 1,
+   "profile_id": "P110",
+   "name": "Tomás Patel",
+   "verdicts": [
+    {
+     "req_id": "low_latency_trading",
+     "requirement": "low-latency trading",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P110:7",
+       "source_path": "jobs[0].description",
+       "quote": "Designed lock-free Rust services for the low-latency trading path.",
+       "company": "Nanotick Trading",
+       "start": "2021-05",
+       "end": null,
+       "score": 0.997
+      },
+      {
+       "unit_id": "P110:8",
+       "source_path": "jobs[0].description",
+       "quote": "Built exchange connectivity and the order matching engine for a high-frequency trading desk.",
+       "company": "Nanotick Trading",
+       "start": "2021-05",
+       "end": null,
+       "score": 0.996
+      }
+     ],
+     "confidence": 0.997,
+     "strength": 1.0,
+     "note": "68 months across 1 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "rust",
+     "requirement": "Rust (or adjacent: cpp, c)",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P110:7",
+       "source_path": "jobs[0].description",
+       "quote": "Designed lock-free Rust services for the low-latency trading path.",
+       "company": "Nanotick Trading",
+       "start": "2021-05",
+       "end": null,
+       "score": 0.993
+      },
+      {
+       "unit_id": "P110:6",
+       "source_path": "jobs[0].title",
+       "quote": "Senior Rust Engineer",
+       "company": "Nanotick Trading",
+       "start": "2021-05",
+       "end": null,
+       "score": 0.926
+      }
+     ],
+     "confidence": 0.993,
+     "strength": 1.0,
+     "note": "121 months across 2 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "kernel_bypass",
+     "requirement": "kernel-bypass",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P110:9",
+       "source_path": "jobs[0].description",
+       "quote": "Implemented kernel-bypass networking with DPDK, reaching line rate on 25GbE.",
+       "company": "Nanotick Trading",
+       "start": "2021-05",
+       "end": null,
+       "score": 0.996
+      }
+     ],
+     "confidence": 0.996,
+     "strength": 0.996,
+     "note": "68 months across 1 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "years",
+     "requirement": "6+ years",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P110:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2021-05",
+       "company": "Nanotick Trading",
+       "start": "2021-05",
+       "end": null,
+       "score": null
+      },
+      {
+       "unit_id": "P110:jobs[1].start",
+       "source_path": "jobs[1].start",
+       "quote": "2016-12",
+       "company": "Nanotick Trading",
+       "start": "2016-12",
+       "end": "2021-04",
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "10.1 years from job history; claims 10",
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "location",
+     "requirement": "Chennai",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P110:city",
+       "source_path": "city",
+       "quote": "Madras",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "senior",
+     "text": "Senior",
+     "weight": 0.5,
+     "hit": true,
+     "why": "senior title"
+    }
+   ],
+   "score": 0.9994,
+   "confidence": 0.977,
+   "confidence_level": "high",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "5/5 must-haves met; low-latency trading: “Designed lock-free Rust services for the low-latency trading path.” (Nanotick Trading, 2021-05–now); Rust (or adjacent: cpp, c): “Designed lock-free Rust services for the low-latency trading path.” (Nanotick Trading, 2021-05–now); kernel-bypass: “Implemented kernel-bypass networking with DPDK, reaching line rate on 25GbE.” (Nanotick Trading, 2021-05–now); preferences: senior",
+   "bucket": "qualified",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "rank": 2,
+   "profile_id": "P135",
+   "name": "Tanvi Singh",
+   "verdicts": [
+    {
+     "req_id": "low_latency_trading",
+     "requirement": "low-latency trading",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P135:8",
+       "source_path": "jobs[0].description",
+       "quote": "Owned the low-latency trading gateway and order book for equity derivatives.",
+       "company": "Velox Exchange",
+       "start": "2020-04",
+       "end": null,
+       "score": 0.997
+      },
+      {
+       "unit_id": "P135:7",
+       "source_path": "jobs[0].description",
+       "quote": "Built a low-latency order matching engine in C++ with nanosecond-level timestamping.",
+       "company": "Velox Exchange",
+       "start": "2020-04",
+       "end": null,
+       "score": 0.995
+      }
+     ],
+     "confidence": 0.997,
+     "strength": 1.0,
+     "note": "81 months across 1 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "rust",
+     "requirement": "Rust (or adjacent: cpp, c)",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P135:7",
+       "source_path": "jobs[0].description",
+       "quote": "Built a low-latency order matching engine in C++ with nanosecond-level timestamping.",
+       "company": "Velox Exchange",
+       "start": "2020-04",
+       "end": null,
+       "score": 0.993
+      },
+      {
+       "unit_id": "P135:6",
+       "source_path": "jobs[0].title",
+       "quote": "Senior C++ Engineer",
+       "company": "Velox Exchange",
+       "start": "2020-04",
+       "end": null,
+       "score": 0.904
+      }
+     ],
+     "confidence": 0.993,
+     "strength": 1.0,
+     "note": "121 months across 2 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "kernel_bypass",
+     "requirement": "kernel-bypass",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P135:9",
+       "source_path": "jobs[0].description",
+       "quote": "Implemented kernel-bypass networking with DPDK, reaching line rate on 25GbE.",
+       "company": "Velox Exchange",
+       "start": "2020-04",
+       "end": null,
+       "score": 0.996
+      }
+     ],
+     "confidence": 0.996,
+     "strength": 0.996,
+     "note": "81 months across 1 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "years",
+     "requirement": "6+ years",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P135:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2020-04",
+       "company": "Velox Exchange",
+       "start": "2020-04",
+       "end": null,
+       "score": null
+      },
+      {
+       "unit_id": "P135:jobs[1].start",
+       "source_path": "jobs[1].start",
+       "quote": "2016-12",
+       "company": "Velox Exchange",
+       "start": "2016-12",
+       "end": "2020-03",
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "10.1 years from job history; claims 10",
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "location",
+     "requirement": "Chennai",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P135:city",
+       "source_path": "city",
+       "quote": "Chennai",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "senior",
+     "text": "Senior",
+     "weight": 0.5,
+     "hit": true,
+     "why": "senior title"
+    }
+   ],
+   "score": 0.9994,
+   "confidence": 0.977,
+   "confidence_level": "high",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "5/5 must-haves met; low-latency trading: “Owned the low-latency trading gateway and order book for equity derivatives.” (Velox Exchange, 2020-04–now); Rust (or adjacent: cpp, c): “Built a low-latency order matching engine in C++ with nanosecond-level timestamping.” (Velox Exchange, 2020-04–now); kernel-bypass: “Implemented kernel-bypass networking with DPDK, reaching line rate on 25GbE.” (Velox Exchange, 2020-04–now); preferences: senior",
+   "bucket": "qualified",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "rank": 3,
+   "profile_id": "P214",
+   "name": "Harsh Hegde",
+   "verdicts": [
+    {
+     "req_id": "low_latency_trading",
+     "requirement": "low-latency trading",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P214:8",
+       "source_path": "jobs[0].description",
+       "quote": "Owned the low-latency trading gateway and order book for equity derivatives.",
+       "company": "Nanotick Trading",
+       "start": "2021-10",
+       "end": null,
+       "score": 0.997
+      },
+      {
+       "unit_id": "P214:7",
+       "source_path": "jobs[0].description",
+       "quote": "Built a matching engine in Rust handling 12M orders per second with microsecond latency.",
+       "company": "Nanotick Trading",
+       "start": "2021-10",
+       "end": null,
+       "score": 0.994
+      }
+     ],
+     "confidence": 0.997,
+     "strength": 1.0,
+     "note": "63 months across 1 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "rust",
+     "requirement": "Rust (or adjacent: cpp, c)",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P214:7",
+       "source_path": "jobs[0].description",
+       "quote": "Built a matching engine in Rust handling 12M orders per second with microsecond latency.",
+       "company": "Nanotick Trading",
+       "start": "2021-10",
+       "end": null,
+       "score": 0.993
+      },
+      {
+       "unit_id": "P214:6",
+       "source_path": "jobs[0].title",
+       "quote": "Senior Rust Engineer",
+       "company": "Nanotick Trading",
+       "start": "2021-10",
+       "end": null,
+       "score": 0.926
+      }
+     ],
+     "confidence": 0.993,
+     "strength": 1.0,
+     "note": "119 months across 2 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "kernel_bypass",
+     "requirement": "kernel-bypass",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P214:9",
+       "source_path": "jobs[0].description",
+       "quote": "Implemented kernel-bypass networking with DPDK, reaching line rate on 25GbE.",
+       "company": "Nanotick Trading",
+       "start": "2021-10",
+       "end": null,
+       "score": 0.996
+      }
+     ],
+     "confidence": 0.996,
+     "strength": 0.996,
+     "note": "63 months across 1 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "years",
+     "requirement": "6+ years",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P214:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2021-10",
+       "company": "Nanotick Trading",
+       "start": "2021-10",
+       "end": null,
+       "score": null
+      },
+      {
+       "unit_id": "P214:jobs[1].start",
+       "source_path": "jobs[1].start",
+       "quote": "2017-02",
+       "company": "Velox Exchange",
+       "start": "2017-02",
+       "end": "2021-09",
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "9.9 years from job history; claims 10",
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "location",
+     "requirement": "Chennai",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P214:city",
+       "source_path": "city",
+       "quote": "Chennai",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "senior",
+     "text": "Senior",
+     "weight": 0.5,
+     "hit": true,
+     "why": "senior title"
+    }
+   ],
+   "score": 0.9994,
+   "confidence": 0.977,
+   "confidence_level": "high",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "5/5 must-haves met; low-latency trading: “Owned the low-latency trading gateway and order book for equity derivatives.” (Nanotick Trading, 2021-10–now); Rust (or adjacent: cpp, c): “Built a matching engine in Rust handling 12M orders per second with microsecond latency.” (Nanotick Trading, 2021-10–now); kernel-bypass: “Implemented kernel-bypass networking with DPDK, reaching line rate on 25GbE.” (Nanotick Trading, 2021-10–now); preferences: senior",
+   "bucket": "qualified",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "rank": 4,
+   "profile_id": "P174",
+   "name": "Gurpreet Banerjee",
+   "verdicts": [
+    {
+     "req_id": "low_latency_trading",
+     "requirement": "low-latency trading",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P174:8",
+       "source_path": "jobs[0].description",
+       "quote": "Owned the low-latency trading gateway and order book for equity derivatives.",
+       "company": "Quantedge Capital",
+       "start": "2019-12",
+       "end": null,
+       "score": 0.997
+      },
+      {
+       "unit_id": "P174:7",
+       "source_path": "jobs[0].description",
+       "quote": "Optimised C++ market data feed handlers for sub-10-microsecond tick-to-trade.",
+       "company": "Quantedge Capital",
+       "start": "2019-12",
+       "end": null,
+       "score": 0.994
+      }
+     ],
+     "confidence": 0.997,
+     "strength": 1.0,
+     "note": "85 months across 1 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "rust",
+     "requirement": "Rust (or adjacent: cpp, c)",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P174:7",
+       "source_path": "jobs[0].description",
+       "quote": "Optimised C++ market data feed handlers for sub-10-microsecond tick-to-trade.",
+       "company": "Quantedge Capital",
+       "start": "2019-12",
+       "end": null,
+       "score": 0.993
+      },
+      {
+       "unit_id": "P174:6",
+       "source_path": "jobs[0].title",
+       "quote": "Senior C++ Engineer",
+       "company": "Quantedge Capital",
+       "start": "2019-12",
+       "end": null,
+       "score": 0.904
+      }
+     ],
+     "confidence": 0.993,
+     "strength": 1.0,
+     "note": "130 months across 2 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "kernel_bypass",
+     "requirement": "kernel-bypass",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P174:9",
+       "source_path": "jobs[0].description",
+       "quote": "Tuned Solarflare Onload and ef_vi kernel bypass for the market data path.",
+       "company": "Quantedge Capital",
+       "start": "2019-12",
+       "end": null,
+       "score": 0.994
+      }
+     ],
+     "confidence": 0.994,
+     "strength": 0.994,
+     "note": "85 months across 1 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "years",
+     "requirement": "6+ years",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P174:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2019-12",
+       "company": "Quantedge Capital",
+       "start": "2019-12",
+       "end": null,
+       "score": null
+      },
+      {
+       "unit_id": "P174:jobs[1].start",
+       "source_path": "jobs[1].start",
+       "quote": "2016-03",
+       "company": "Nanotick Trading",
+       "start": "2016-03",
+       "end": "2019-11",
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "10.8 years from job history; claims 11",
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "location",
+     "requirement": "Chennai",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P174:city",
+       "source_path": "city",
+       "quote": "Chennai",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "senior",
+     "text": "Senior",
+     "weight": 0.5,
+     "hit": true,
+     "why": "senior title"
+    }
+   ],
+   "score": 0.9992,
+   "confidence": 0.977,
+   "confidence_level": "high",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "5/5 must-haves met; low-latency trading: “Owned the low-latency trading gateway and order book for equity derivatives.” (Quantedge Capital, 2019-12–now); Rust (or adjacent: cpp, c): “Optimised C++ market data feed handlers for sub-10-microsecond tick-to-trade.” (Quantedge Capital, 2019-12–now); kernel-bypass: “Tuned Solarflare Onload and ef_vi kernel bypass for the market data path.” (Quantedge Capital, 2019-12–now); preferences: senior",
+   "bucket": "qualified",
+   "feedback_adjustment": 0.0
+  },
+  {
+   "rank": 5,
+   "profile_id": "P210",
+   "name": "Ganesh Bhat",
+   "verdicts": [
+    {
+     "req_id": "low_latency_trading",
+     "requirement": "low-latency trading",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P210:8",
+       "source_path": "jobs[0].description",
+       "quote": "Built exchange connectivity and the order matching engine for a high-frequency trading desk.",
+       "company": "Velox Exchange",
+       "start": "2022-06",
+       "end": null,
+       "score": 0.996
+      },
+      {
+       "unit_id": "P210:7",
+       "source_path": "jobs[0].description",
+       "quote": "Optimised C++ market data feed handlers for sub-10-microsecond tick-to-trade.",
+       "company": "Velox Exchange",
+       "start": "2022-06",
+       "end": null,
+       "score": 0.994
+      }
+     ],
+     "confidence": 0.996,
+     "strength": 1.0,
+     "note": "55 months across 1 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "rust",
+     "requirement": "Rust (or adjacent: cpp, c)",
+     "status": "met",
+     "reason_code": "strong_depth",
+     "evidence": [
+      {
+       "unit_id": "P210:11",
+       "source_path": "jobs[1].description",
+       "quote": "Built C++ and Linux systems software.",
+       "company": "Nanotick Trading",
+       "start": "2016-07",
+       "end": "2022-05",
+       "score": 0.994
+      },
+      {
+       "unit_id": "P210:7",
+       "source_path": "jobs[0].description",
+       "quote": "Optimised C++ market data feed handlers for sub-10-microsecond tick-to-trade.",
+       "company": "Velox Exchange",
+       "start": "2022-06",
+       "end": null,
+       "score": 0.993
+      },
+      {
+       "unit_id": "P210:6",
+       "source_path": "jobs[0].title",
+       "quote": "Senior C++ Engineer",
+       "company": "Velox Exchange",
+       "start": "2022-06",
+       "end": null,
+       "score": 0.901
+      }
+     ],
+     "confidence": 0.994,
+     "strength": 0.895,
+     "note": "126 months across 2 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "kernel_bypass",
+     "requirement": "kernel-bypass",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P210:9",
+       "source_path": "jobs[0].description",
+       "quote": "Tuned Solarflare Onload and ef_vi kernel bypass for the market data path.",
+       "company": "Velox Exchange",
+       "start": "2022-06",
+       "end": null,
+       "score": 0.994
+      }
+     ],
+     "confidence": 0.994,
+     "strength": 0.961,
+     "note": "55 months across 1 job(s)",
+     "decided_by": "scorer"
+    },
+    {
+     "req_id": "years",
+     "requirement": "6+ years",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P210:jobs[0].start",
+       "source_path": "jobs[0].start",
+       "quote": "2022-06",
+       "company": "Velox Exchange",
+       "start": "2022-06",
+       "end": null,
+       "score": null
+      },
+      {
+       "unit_id": "P210:jobs[1].start",
+       "source_path": "jobs[1].start",
+       "quote": "2016-07",
+       "company": "Nanotick Trading",
+       "start": "2016-07",
+       "end": "2022-05",
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": "10.5 years from job history; claims 10",
+     "decided_by": "rule"
+    },
+    {
+     "req_id": "location",
+     "requirement": "Chennai",
+     "status": "met",
+     "reason_code": "work_evidence",
+     "evidence": [
+      {
+       "unit_id": "P210:city",
+       "source_path": "city",
+       "quote": "Chennai",
+       "company": null,
+       "start": null,
+       "end": null,
+       "score": null
+      }
+     ],
+     "confidence": 0.95,
+     "strength": 1.0,
+     "note": null,
+     "decided_by": "rule"
+    }
+   ],
+   "preference_hits": [
+    {
+     "req_id": "senior",
+     "text": "Senior",
+     "weight": 0.5,
+     "hit": true,
+     "why": "senior title"
+    }
+   ],
+   "score": 0.9798,
+   "confidence": 0.977,
+   "confidence_level": "high",
+   "uncertainty": [],
+   "flags": [],
+   "rationale": "5/5 must-haves met; low-latency trading: “Built exchange connectivity and the order matching engine for a high-frequency trading desk.” (Velox Exchange, 2022-06–now); Rust (or adjacent: cpp, c): “Built C++ and Linux systems software.” (Nanotick Trading, 2016-07–2022-05); kernel-bypass: “Tuned Solarflare Onload and ef_vi kernel bypass for the market data path.” (Velox Exchange, 2022-06–now); preferences: senior",
+   "bucket": "qualified",
+   "feedback_adjustment": 0.0
+  }
+ ],
+ "also_qualified": [],
+ "provisional": [],
+ "excluded_count": 4,
+ "excluded_reasons": {
+  "kernel_bypass:absent": 3,
+  "low_latency_trading:absent": 2,
+  "kernel_bypass:misleading": 1
+ },
+ "unassessable": [],
+ "stop_reason": "enough_qualified",
+ "flags": [],
+ "feedback_diff": null,
+ "scenarios": null,
+ "assumptions": [],
+ "saved": null,
+ "totals": {
+  "llm_calls": 0,
+  "tokens_in": 0,
+  "tokens_out": 0,
+  "cost_usd": 0,
+  "tool_calls": 13,
+  "llm_latency_ms": 0,
+  "fallbacks": 0,
+  "strategy_changes": 2
+ }
+}

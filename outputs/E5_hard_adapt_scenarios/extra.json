@@ -1,0 +1,114 @@
+{
+ "scenarios": {
+  "strict": {
+   "qualified": 2,
+   "qualified_ids": [
+    "P110",
+    "P214"
+   ],
+   "shortlist": [
+    "P110",
+    "P214"
+   ],
+   "provisional": 0,
+   "mean_confidence": 0.977,
+   "steps": 3,
+   "strategy_changes": [
+    "reorder_by_bottleneck",
+    "broaden_synonyms"
+   ],
+   "stop_reason": "exhausted",
+   "tool_calls": 12,
+   "spec_musts": {
+    "low_latency_trading": [
+     "low_latency_trading"
+    ],
+    "rust": [
+     "rust"
+    ],
+    "kernel_bypass": [
+     "kernel_bypass"
+    ],
+    "years": {
+     "min": 6,
+     "max": null
+    },
+    "location": {
+     "cities": [
+      "chennai"
+     ],
+     "remote_country": null
+    }
+   }
+  },
+  "relaxed": {
+   "qualified": 7,
+   "qualified_ids": [
+    "P110",
+    "P120",
+    "P135",
+    "P214",
+    "P025",
+    "P174",
+    "P210"
+   ],
+   "shortlist": [
+    "P110",
+    "P120",
+    "P135",
+    "P214",
+    "P025"
+   ],
+   "provisional": 1,
+   "mean_confidence": 0.977,
+   "steps": 1,
+   "strategy_changes": [],
+   "stop_reason": "enough_qualified",
+   "tool_calls": 13,
+   "spec_musts": {
+    "low_latency_trading": [
+     "low_latency_trading"
+    ],
+    "rust": [
+     "rust",
+     "cpp",
+     "c"
+    ],
+    "kernel_bypass": [
+     "kernel_bypass"
+    ],
+    "years": {
+     "min": 6,
+     "max": null
+    },
+    "location": {
+     "cities": [
+      "chennai"
+     ],
+     "remote_country": "india"
+    }
+   }
+  },
+  "relaxations": [
+   "rust: also accept adjacent ['cpp', 'c']",
+   "location: accept anywhere in India (relocation/remote) instead of ['chennai']"
+  ],
+  "overlap": 2,
+  "only_in_relaxed": [
+   "P120",
+   "P135",
+   "P025",
+   "P174",
+   "P210"
+  ],
+  "tradeoffs": [
+   "Strict finds 2 qualified (0 provisional); relaxed finds 7 (1 provisional).",
+   "Relaxed adds 5 candidate(s) ['P120', 'P135', 'P025', 'P174', 'P210'] who qualify only through: rust: also accept adjacent ['cpp', 'c']; location: accept anywhere in India (relocation/remote) instead of ['chennai'].",
+   "Risk: adjacent-skill hires need ramp-up time, and relocation/remote adds offer and onboarding risk.",
+   "Strict pool is too thin for a competitive process (fewer than 3); consider the relaxed scenario or wider sourcing.",
+   "Cost: strict used 3 steps / 12 tool calls; relaxed 1 / 13."
+  ],
+  "adopt_hint": "To adopt the relaxed scenario, POST /runs/{id}/refine with requirement_changes; a must-have change requires explicit approval (HC-02).",
+  "spec_version_unchanged": 1
+ }
+}

@@ -1,0 +1,188 @@
+{
+ "run_id": "run_d47393d0ee6c",
+ "state": "awaiting_approval",
+ "version": 2,
+ "variant": "improved",
+ "llm_mode": "offline",
+ "brief": {
+  "id": "b5",
+  "text": "MLOps / ML platform engineer, Bengaluru or remote within India, 4+ years. Must have built and operated Kubernetes-based infrastructure and be strong in Python. Prior ML experience is not required: strong SRE, DevOps or infrastructure engineers who want to move into ML platform work are welcome. Experience with ML tooling such as Kubeflow, MLflow or feature stores is a plus."
+ },
+ "spec": {
+  "requirements": [
+   {
+    "id": "python",
+    "kind": "must",
+    "type": "skill",
+    "text": "Python",
+    "terms": [
+     "python"
+    ],
+    "params": {
+     "strong": true,
+     "weight": 1.0
+    },
+    "source_span": "Python"
+   },
+   {
+    "id": "kubernetes",
+    "kind": "must",
+    "type": "skill",
+    "text": "Kubernetes",
+    "terms": [
+     "kubernetes"
+    ],
+    "params": {
+     "strong": true,
+     "weight": 1.0
+    },
+    "source_span": "Kubernetes"
+   },
+   {
+    "id": "ml_tooling",
+    "kind": "preference",
+    "type": "skill",
+    "text": "ML tooling",
+    "terms": [
+     "ml_tooling"
+    ],
+    "params": {
+     "strong": false,
+     "weight": 1.0
+    },
+    "source_span": "ML tooling"
+   },
+   {
+    "id": "years",
+    "kind": "must",
+    "type": "years",
+    "text": "4+ years",
+    "terms": [],
+    "params": {
+     "min": 4,
+     "max": null
+    },
+    "source_span": "4+ years"
+   },
+   {
+    "id": "location",
+    "kind": "must",
+    "type": "location",
+    "text": "Bengaluru",
+    "terms": [],
+    "params": {
+     "cities": [
+      "bengaluru"
+     ],
+     "remote_country": "india"
+    },
+    "source_span": "Bengaluru"
+   },
+   {
+    "id": "transferable_backgrounds",
+    "kind": "inferred",
+    "type": "other",
+    "text": "Prior ML experience is not required: strong SRE, DevOps or infrastructure engineers who want to move into ML platform work are welcome.",
+    "terms": [],
+    "params": {
+     "note": "adjacent backgrounds acceptable; do not require prior domain experience"
+    },
+    "source_span": null
+   },
+   {
+    "id": "welcome_backgrounds",
+    "kind": "preference",
+    "type": "title",
+    "text": "Prior ML experience is not required: strong SRE, DevOps or infrastructure engineers who want to move into ML platform work are welcome.",
+    "terms": [
+     "sre",
+     "devops",
+     "infrastructure",
+     "platform"
+    ],
+    "params": {
+     "weight": 1.0,
+     "roles": [
+      "sre",
+      "devops",
+      "infrastructure",
+      "platform"
+     ]
+    },
+    "source_span": "SRE"
+   }
+  ],
+  "clarifying_questions": [],
+  "unknowns": [],
+  "assumptions": [],
+  "flags": [],
+  "locked": true,
+  "version": 1
+ },
+ "pending_questions": [],
+ "pending_proposal": null,
+ "shortlist_version": 1,
+ "shortlist_ids": [
+  "P133",
+  "P078",
+  "P138",
+  "P082",
+  "P085"
+ ],
+ "provisional_ids": [
+  "P181",
+  "P191",
+  "P228",
+  "P041",
+  "P161"
+ ],
+ "stop_reason": "enough_qualified",
+ "flags": [],
+ "strategy_history": [],
+ "searches": [
+  {
+   "step": 1,
+   "query": "python kubernetes",
+   "mode": "lexical",
+   "cities": null,
+   "min_years": null,
+   "offset": 0,
+   "returned": 20,
+   "new": 20,
+   "total": 55,
+   "strategy": "S0"
+  },
+  {
+   "step": 2,
+   "query": "python kubernetes",
+   "mode": "lexical",
+   "cities": null,
+   "min_years": null,
+   "offset": 20,
+   "returned": 20,
+   "new": 20,
+   "total": 55,
+   "strategy": "S0"
+  }
+ ],
+ "budget_usage": {
+  "steps": 2,
+  "llm_calls": 0,
+  "tokens": 0,
+  "cost_usd": 0.0,
+  "elapsed_s": 0.141,
+  "limits": {
+   "max_steps": 15,
+   "max_llm_calls": 12,
+   "max_tokens": 40000,
+   "max_cost_usd": 0.05,
+   "max_wall_s": 180.0
+  }
+ },
+ "saved": null,
+ "approvals": [],
+ "proposals": [],
+ "error": null,
+ "created_at": 1796391939.9400432,
+ "updated_at": 1796391940.0856023
+}

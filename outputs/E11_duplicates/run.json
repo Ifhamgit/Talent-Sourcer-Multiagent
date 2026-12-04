@@ -1,0 +1,203 @@
+{
+ "run_id": "run_627b7f94f98b",
+ "state": "approved",
+ "version": 4,
+ "variant": "improved",
+ "llm_mode": "offline",
+ "brief": {
+  "id": "b1",
+  "text": "Senior backend engineer in Bengaluru, 5–8 years, strong Java and Kafka, preferably product engineering experience, with experience building scalable distributed systems."
+ },
+ "spec": {
+  "requirements": [
+   {
+    "id": "java",
+    "kind": "must",
+    "type": "skill",
+    "text": "Java",
+    "terms": [
+     "java"
+    ],
+    "params": {
+     "strong": true,
+     "weight": 1.0
+    },
+    "source_span": "Java"
+   },
+   {
+    "id": "kafka",
+    "kind": "must",
+    "type": "skill",
+    "text": "Kafka",
+    "terms": [
+     "kafka"
+    ],
+    "params": {
+     "strong": true,
+     "weight": 1.0
+    },
+    "source_span": "Kafka"
+   },
+   {
+    "id": "product_engineering",
+    "kind": "preference",
+    "type": "domain",
+    "text": "product engineering",
+    "terms": [
+     "product_engineering"
+    ],
+    "params": {
+     "weight": 1.0
+    },
+    "source_span": "product engineering"
+   },
+   {
+    "id": "distributed_systems",
+    "kind": "must",
+    "type": "skill",
+    "text": "scalable distributed",
+    "terms": [
+     "distributed_systems"
+    ],
+    "params": {
+     "strong": false,
+     "weight": 1.0
+    },
+    "source_span": "scalable distributed"
+   },
+   {
+    "id": "years",
+    "kind": "must",
+    "type": "years",
+    "text": "5–8 years",
+    "terms": [],
+    "params": {
+     "min": 5,
+     "max": 8
+    },
+    "source_span": "5–8 years"
+   },
+   {
+    "id": "location",
+    "kind": "must",
+    "type": "location",
+    "text": "Bengaluru",
+    "terms": [],
+    "params": {
+     "cities": [
+      "bengaluru"
+     ],
+     "remote_country": null
+    },
+    "source_span": "Bengaluru"
+   },
+   {
+    "id": "senior",
+    "kind": "preference",
+    "type": "title",
+    "text": "Senior",
+    "terms": [
+     "senior"
+    ],
+    "params": {
+     "weight": 0.5
+    },
+    "source_span": "Senior"
+   }
+  ],
+  "clarifying_questions": [],
+  "unknowns": [],
+  "assumptions": [],
+  "flags": [],
+  "locked": true,
+  "version": 1
+ },
+ "pending_questions": [],
+ "pending_proposal": null,
+ "shortlist_version": 1,
+ "shortlist_ids": [
+  "P004",
+  "P198",
+  "P218",
+  "P038",
+  "P086"
+ ],
+ "provisional_ids": [
+  "P164",
+  "P221",
+  "P027",
+  "P109",
+  "P121"
+ ],
+ "stop_reason": "enough_qualified",
+ "flags": [],
+ "strategy_history": [],
+ "searches": [
+  {
+   "step": 1,
+   "query": "java kafka distributed systems",
+   "mode": "lexical",
+   "cities": [
+    "bengaluru"
+   ],
+   "min_years": null,
+   "offset": 0,
+   "returned": 20,
+   "new": 20,
+   "total": 27,
+   "strategy": "S0"
+  },
+  {
+   "step": 2,
+   "query": "java kafka distributed systems",
+   "mode": "lexical",
+   "cities": [
+    "bengaluru"
+   ],
+   "min_years": null,
+   "offset": 20,
+   "returned": 7,
+   "new": 7,
+   "total": 27,
+   "strategy": "S0"
+  }
+ ],
+ "budget_usage": {
+  "steps": 2,
+  "llm_calls": 0,
+  "tokens": 0,
+  "cost_usd": 0.0,
+  "elapsed_s": 0.421,
+  "limits": {
+   "max_steps": 15,
+   "max_llm_calls": 12,
+   "max_tokens": 40000,
+   "max_cost_usd": 0.05,
+   "max_wall_s": 180.0
+  }
+ },
+ "saved": {
+  "saved": true,
+  "newly_saved": true,
+  "run_id": "run_627b7f94f98b",
+  "shortlist_version": 1,
+  "candidates": 5,
+  "approver": "r",
+  "at": 1796391943.9056532
+ },
+ "approvals": [
+  {
+   "target": "shortlist",
+   "approver": "r",
+   "at": 1796391943.9056532,
+   "shortlist_version": 1,
+   "spec_version": 1,
+   "proposal_id": null,
+   "decision": "approved"
+  }
+ ],
+ "proposals": [],
+ "error": null,
+ "created_at": 1796391942.746248,
+ "updated_at": 1796391943.9056532
+}
