@@ -1,6 +1,0 @@
-pyproject.toml
-hiresense.egg-info/PKG-INFO
-hiresense.egg-info/SOURCES.txt
-hiresense.egg-info/dependency_links.txt
-hiresense.egg-info/requires.txt
-hiresense.egg-info/top_level.txt
