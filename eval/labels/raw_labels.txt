@@ -1,0 +1,164 @@
+# Gold labels, compact form. Drafted by the AI coding assistant (Claude) applying RUBRIC.md to the profile JSON
+# only (never silver_truth.json / messy_manifest.json), 2026-12-04, BEFORE any scorer training or threshold tuning.
+# Compile with: python -m tools.label_view compile
+# Format: brief profile relevance | key=status/reason@ref | ...   (@uN = unit index from `label_view show`, @city)
+
+# ---------------------------------------------------------------- b1: Java/Kafka/distributed, Bengaluru, 5-8y
+b1 P164 1 | java=met/strong_depth@u8 | kafka=unknown/shallow@u9 | distributed_systems=met/work_evidence@u10 | location=met/work_evidence@city | years=met/work_evidence
+b1 P121 1 | java=met/strong_depth@u13 | kafka=unknown/contradiction@u9 | distributed_systems=unknown/contradiction@u10 | location=met/work_evidence@city | years=unknown/contradiction
+b1 P198 3 | java=met/strong_depth@u8 | kafka=met/strong_depth@u9 | distributed_systems=met/work_evidence@u10 | location=met/work_evidence@city | years=met/work_evidence
+b1 P122 2 | java=met/strong_depth@u8 | kafka=met/strong_depth@u9 | distributed_systems=met/work_evidence@u10 | location=met/work_evidence@city | years=met/work_evidence | note: services background
+b1 P010 0 | java=met/strong_depth@u8 | kafka=met/strong_depth@u9 | distributed_systems=met/work_evidence@u10 | location=not_met/wrong_city@city | years=met/work_evidence
+b1 P033 0 | java=met/strong_depth@u9 | kafka=not_met/misleading@u10 | distributed_systems=met/work_evidence@u11 | location=met/work_evidence@city | years=met/work_evidence
+b1 P036 0 | java=not_met/absent | kafka=not_met/absent | distributed_systems=not_met/absent | location=met/work_evidence@city | years=not_met/out_of_range
+b1 P221 1 | java=met/strong_depth@u9 | kafka=unknown/unsupported_claim | distributed_systems=met/work_evidence@u11 | location=met/work_evidence@city | years=met/work_evidence | note: RabbitMQ at work, Kafka only in skills
+b1 P109 1 | java=met/strong_depth@u8 | kafka=met/strong_depth@u9 | distributed_systems=met/work_evidence@u10 | location=met/work_evidence@city | years=unknown/contradiction | note: claims 12y, jobs show 6y
+b1 P021 0 | java=met/strong_depth@u8 | kafka=met/strong_depth@u9 | distributed_systems=met/work_evidence@u10 | location=met/work_evidence@city | years=not_met/out_of_range
+b1 P038 3 | java=met/strong_depth@u8 | kafka=met/strong_depth@u9 | distributed_systems=met/work_evidence@u10 | location=met/work_evidence@city | years=met/work_evidence
+b1 P166 0 | java=not_met/absent | kafka=not_met/absent | distributed_systems=not_met/absent | location=not_met/wrong_city@city | years=met/work_evidence
+b1 P244 0 | java=met/strong_depth@u8 | kafka=met/strong_depth@u9 | distributed_systems=met/work_evidence@u10 | location=not_met/wrong_city@city | years=met/work_evidence
+b1 P246 0 | java=not_met/absent | kafka=not_met/absent | distributed_systems=not_met/absent | location=not_met/wrong_city@city | years=not_met/out_of_range
+b1 P134 0 | java=not_met/stale@u10 | kafka=not_met/stale@u11 | distributed_systems=not_met/stale@u12 | location=met/work_evidence@city | years=met/work_evidence
+b1 P185 0 | java=met/strong_depth@u9 | kafka=not_met/misleading@u10 | distributed_systems=met/work_evidence@u11 | location=met/work_evidence@city | years=met/work_evidence
+b1 P197 0 | java=met/strong_depth@u8 | kafka=met/strong_depth@u9 | distributed_systems=met/work_evidence@u10 | location=met/work_evidence@city | years=not_met/out_of_range
+b1 P200 2 | java=met/strong_depth@u8 | kafka=met/strong_depth@u9 | distributed_systems=met/work_evidence@u10 | location=met/work_evidence@city | years=met/work_evidence | note: MTS title is ambiguous; evidence is clear
+b1 P093 3 | java=met/strong_depth@u8 | kafka=met/strong_depth@u9 | distributed_systems=met/work_evidence@u10 | location=met/work_evidence@city | years=met/work_evidence
+b1 P183 0 | java=not_met/absent | kafka=not_met/absent | distributed_systems=not_met/absent | location=not_met/wrong_city@city | years=not_met/out_of_range
+b1 P049 0 | java=not_met/absent | kafka=not_met/absent | distributed_systems=not_met/absent | location=not_met/wrong_city@city | years=not_met/out_of_range
+b1 P051 0 | java=not_met/stale@u10 | kafka=not_met/stale@u11 | distributed_systems=not_met/stale@u12 | location=met/work_evidence@city | years=met/work_evidence
+b1 P186 0 | java=unknown/unsupported_claim | kafka=not_met/absent | distributed_systems=not_met/absent | location=not_met/wrong_city@city | years=not_met/out_of_range
+b1 P168 1 | java=met/strong_depth@u8 | kafka=met/strong_depth@u9 | distributed_systems=met/work_evidence@u10 | location=unknown/missing_data | years=met/work_evidence
+b1 P170 0 | java=not_met/absent | kafka=not_met/absent | distributed_systems=not_met/absent | location=not_met/wrong_city@city | years=not_met/out_of_range
+b1 P087 0 | java=not_met/absent | kafka=not_met/absent | distributed_systems=not_met/absent | location=not_met/wrong_city@city | years=not_met/out_of_range
+b1 P016 0 | java=unknown/unsupported_claim | kafka=not_met/absent | distributed_systems=not_met/absent | location=not_met/wrong_city@city | years=not_met/out_of_range
+b1 P195 2 | java=met/strong_depth@u8 | kafka=met/strong_depth@u9 | distributed_systems=met/work_evidence@u10 | location=met/work_evidence@city | years=met/work_evidence | note: services background
+b1 P218 3 | java=met/strong_depth@u8 | kafka=met/strong_depth@u9 | distributed_systems=met/work_evidence@u10 | location=met/work_evidence@city | years=met/work_evidence
+b1 P215 0 | java=not_met/absent | kafka=not_met/absent | distributed_systems=not_met/absent | location=met/work_evidence@city | years=not_met/out_of_range
+
+# ---------------------------------------------------------------- b2 (post-clarification): Python, AWS, Pune, 3+y
+b2 P085 0 | python=met/work_evidence@u8 | aws=not_met/adjacent_only@u9 | location=met/work_evidence@city | years=met/work_evidence | note: GCP not AWS
+b2 P160 0 | python=not_met/absent | aws=unknown/unsupported_claim | location=not_met/wrong_city@city | years=met/work_evidence
+b2 P099 2 | python=met/work_evidence@u7 | aws=met/work_evidence@u8 | location=met/work_evidence@city | years=met/work_evidence
+b2 P243 1 | python=unknown/missing_data | aws=unknown/missing_data | location=unknown/missing_data | years=unknown/missing_data | note: profile has only an id
+b2 P186 0 | python=not_met/absent | aws=not_met/absent | location=not_met/wrong_city@city | years=met/work_evidence
+b2 P153 0 | python=not_met/absent | aws=not_met/absent | location=not_met/wrong_city@city | years=met/work_evidence
+b2 P192 0 | python=not_met/stale@u9 | aws=not_met/stale@u10 | location=met/work_evidence@city | years=met/work_evidence
+b2 P152 2 | python=met/work_evidence@u7 | aws=met/work_evidence@u8 | location=met/work_evidence@city | years=met/work_evidence
+b2 P007 1 | python=unknown/unsupported_claim | aws=unknown/unsupported_claim | location=met/work_evidence@city | years=met/self_reported
+b2 P071 0 | python=not_met/absent | aws=not_met/absent | location=not_met/wrong_city@city | years=met/work_evidence
+b2 P193 3 | python=met/work_evidence@u8 | aws=met/work_evidence@u9 | location=met/work_evidence@city | years=met/work_evidence
+b2 P058 3 | python=met/work_evidence@u8 | aws=met/work_evidence@u9 | location=met/work_evidence@city | years=met/work_evidence
+b2 P132 2 | python=met/work_evidence@u7 | aws=met/work_evidence@u8 | location=met/work_evidence@city | years=met/work_evidence
+b2 P089 0 | python=not_met/absent | aws=not_met/absent | location=not_met/wrong_city@city | years=met/work_evidence
+b2 P114 0 | python=not_met/absent | aws=not_met/absent | location=not_met/wrong_city@city | years=met/work_evidence
+b2 P045 0 | python=not_met/absent | aws=unknown/unsupported_claim | location=met/work_evidence@city | years=met/work_evidence
+b2 P094 0 | python=not_met/absent | aws=not_met/absent | location=not_met/wrong_city@city | years=met/work_evidence
+b2 P165 0 | python=not_met/absent | aws=not_met/absent | location=unknown/missing_data | years=met/work_evidence
+b2 P189 0 | python=not_met/stale@u15 | aws=not_met/absent | location=not_met/wrong_city@city | years=met/work_evidence
+b2 P072 0 | python=not_met/absent | aws=unknown/unsupported_claim | location=not_met/wrong_city@city | years=met/work_evidence
+b2 P225 0 | python=met/work_evidence@u8 | aws=met/work_evidence@u9 | location=met/work_evidence@city | years=not_met/out_of_range
+b2 P218 0 | python=not_met/absent | aws=not_met/absent | location=not_met/wrong_city@city | years=met/work_evidence
+b2 P081 0 | python=not_met/absent | aws=not_met/absent | location=not_met/wrong_city@city | years=met/work_evidence
+b2 P013 0 | python=met/work_evidence@u8 | aws=not_met/adjacent_only@u9 | location=met/work_evidence@city | years=met/work_evidence | note: GCP not AWS
+b2 P074 0 | python=met/work_evidence@u8 | aws=met/work_evidence@u9 | location=not_met/wrong_city@city | years=met/work_evidence
+b2 P137 0 | python=met/work_evidence@u8 | aws=met/work_evidence@u9 | location=not_met/wrong_city@city | years=met/work_evidence
+b2 P150 3 | python=met/work_evidence@u8 | aws=met/work_evidence@u9 | location=met/work_evidence@city | years=met/work_evidence
+b2 P204 0 | python=not_met/absent | aws=not_met/absent | location=not_met/wrong_city@city | years=met/work_evidence
+b2 P079 0 | python=not_met/absent | aws=not_met/absent | location=not_met/wrong_city@city | years=met/work_evidence
+b2 P166 1 | python=met/work_evidence@u7 | aws=unknown/unsupported_claim | location=met/work_evidence@city | years=met/work_evidence | note: AWS in skills, on-prem VMs at work
+
+# ---------------------------------------------------------------- b3: Spark+Airflow prod, lead >=3, Hyderabad/Pune, 8+y
+b3 P193 0 | spark=not_met/absent | airflow=not_met/absent | leadership=not_met/absent | location=met/work_evidence@city | years=not_met/out_of_range
+b3 P201 2 | spark=met/strong_depth@u7 | airflow=met/strong_depth@u8 | leadership=met/work_evidence@u9 | location=met/work_evidence@city | years=met/work_evidence
+b3 P219 0 | spark=met/strong_depth@u7 | airflow=met/strong_depth@u8 | leadership=met/work_evidence@u9 | location=met/work_evidence@city | years=not_met/out_of_range
+b3 P189 1 | spark=met/strong_depth@u7 | airflow=met/strong_depth@u8 | leadership=unknown/no_team_size@u9 | location=met/work_evidence@city | years=met/work_evidence
+b3 P118 0 | spark=not_met/absent | airflow=not_met/absent | leadership=not_met/absent | location=not_met/wrong_city@city | years=not_met/out_of_range
+b3 P249 0 | spark=met/strong_depth@u7 | airflow=met/strong_depth@u8 | leadership=not_met/out_of_range@u9 | location=met/work_evidence@city | years=met/work_evidence
+b3 P151 0 | spark=not_met/absent | airflow=not_met/absent | leadership=not_met/absent | location=not_met/wrong_city@city | years=unknown/contradiction
+b3 P196 0 | spark=not_met/absent | airflow=not_met/absent | leadership=not_met/absent | location=not_met/wrong_city@city | years=met/work_evidence
+b3 P018 2 | spark=met/strong_depth@u7 | airflow=met/strong_depth@u8 | leadership=met/work_evidence@u9 | location=met/work_evidence@city | years=met/work_evidence
+b3 P121 0 | spark=not_met/absent | airflow=not_met/absent | leadership=not_met/absent | location=not_met/wrong_city@city | years=unknown/contradiction
+b3 P141 0 | spark=not_met/absent | airflow=not_met/absent | leadership=not_met/absent | location=not_met/wrong_city@city | years=met/work_evidence
+b3 P040 0 | spark=met/strong_depth@u7 | airflow=met/strong_depth@u8 | leadership=met/work_evidence@u9 | location=not_met/wrong_city@city | years=met/work_evidence
+b3 P216 1 | spark=met/work_evidence@u12 | airflow=unknown/contradiction@u8 | leadership=unknown/contradiction@u9 | location=met/work_evidence@city | years=met/work_evidence | note: current job starts in the future
+b3 P156 3 | spark=met/strong_depth@u9 | airflow=met/strong_depth@u10 | leadership=met/work_evidence@u11 | location=met/work_evidence@city | years=met/work_evidence
+b3 P130 0 | spark=not_met/absent | airflow=not_met/absent | leadership=not_met/absent | location=not_met/wrong_city@city | years=unknown/contradiction
+b3 P055 0 | spark=not_met/absent | airflow=not_met/absent | leadership=not_met/absent | location=not_met/wrong_city@city | years=not_met/out_of_range
+b3 P173 3 | spark=met/strong_depth@u8 | airflow=met/strong_depth@u9 | leadership=met/work_evidence@u10 | location=met/work_evidence@city | years=met/work_evidence
+b3 P195 0 | spark=not_met/absent | airflow=not_met/absent | leadership=not_met/absent | location=not_met/wrong_city@city | years=not_met/out_of_range
+b3 P203 0 | spark=met/strong_depth@u7 | airflow=not_met/adjacent_only@u8 | leadership=met/work_evidence@u9 | location=met/work_evidence@city | years=met/work_evidence | note: Dagster not Airflow
+b3 P059 0 | spark=not_met/absent | airflow=not_met/absent | leadership=not_met/absent | location=not_met/wrong_city@city | years=met/work_evidence
+b3 P215 0 | spark=not_met/absent | airflow=not_met/absent | leadership=not_met/absent | location=not_met/wrong_city@city | years=met/work_evidence
+b3 P126 0 | spark=not_met/absent | airflow=not_met/absent | leadership=not_met/absent | location=unknown/missing_data | years=met/work_evidence
+b3 P123 0 | spark=not_met/absent | airflow=not_met/absent | leadership=not_met/absent | location=not_met/wrong_city@city | years=met/work_evidence
+b3 P250 1 | spark=met/strong_depth@u7 | airflow=met/strong_depth@u8 | leadership=unknown/no_team_size@u9 | location=met/work_evidence@city | years=met/work_evidence
+b3 P180 3 | spark=met/strong_depth@u8 | airflow=met/strong_depth@u9 | leadership=met/work_evidence@u10 | location=met/work_evidence@city | years=met/work_evidence
+b3 P162 0 | spark=met/strong_depth@u7 | airflow=not_met/stale@u13 | leadership=met/work_evidence@u8 | location=met/work_evidence@city | years=met/work_evidence
+b3 P211 0 | spark=met/strong_depth@u7 | airflow=met/strong_depth@u8 | leadership=met/work_evidence@u9 | location=not_met/wrong_city@city | years=met/work_evidence
+b3 P242 2 | spark=met/strong_depth@u7 | airflow=met/strong_depth@u8 | leadership=met/work_evidence@u9 | location=met/work_evidence@city | years=met/work_evidence | note: services cue in current job, no product cue
+b3 P022 0 | spark=not_met/absent | airflow=not_met/absent | leadership=not_met/absent | location=not_met/wrong_city@city | years=not_met/out_of_range
+b3 P240 0 | spark=not_met/absent | airflow=not_met/absent | leadership=not_met/absent | location=met/work_evidence@city | years=not_met/out_of_range
+
+# ---------------------------------------------------------------- b4: Rust, low-latency trading (prod), kernel bypass, Chennai, 6+y
+b4 P250 0 | rust=not_met/absent | low_latency_trading=not_met/absent | kernel_bypass=not_met/absent | location=not_met/wrong_city@city | years=met/work_evidence
+b4 P174 0 | rust=not_met/adjacent_only@u7 | low_latency_trading=met/strong_depth@u8 | kernel_bypass=met/work_evidence@u9 | location=met/work_evidence@city | years=met/work_evidence | note: C++ not Rust
+b4 P189 0 | rust=not_met/absent | low_latency_trading=not_met/absent | kernel_bypass=not_met/absent | location=not_met/wrong_city@city | years=met/work_evidence
+b4 P148 0 | rust=not_met/absent | low_latency_trading=not_met/absent | kernel_bypass=not_met/absent | location=unknown/missing_data | years=met/work_evidence
+b4 P063 0 | rust=met/work_evidence@u6 | low_latency_trading=met/strong_depth@u7 | kernel_bypass=not_met/misleading@u8 | location=met/work_evidence@city | years=met/work_evidence
+b4 P210 0 | rust=not_met/adjacent_only@u7 | low_latency_trading=met/strong_depth@u8 | kernel_bypass=met/work_evidence@u9 | location=met/work_evidence@city | years=met/work_evidence | note: C++ not Rust
+b4 P018 0 | rust=not_met/absent | low_latency_trading=not_met/absent | kernel_bypass=not_met/absent | location=not_met/wrong_city@city | years=met/work_evidence
+b4 P169 0 | rust=not_met/absent | low_latency_trading=not_met/absent | kernel_bypass=not_met/absent | location=not_met/wrong_city@city | years=not_met/out_of_range
+b4 P165 0 | rust=not_met/absent | low_latency_trading=not_met/absent | kernel_bypass=not_met/absent | location=unknown/missing_data | years=not_met/out_of_range
+b4 P117 0 | rust=not_met/absent | low_latency_trading=not_met/absent | kernel_bypass=not_met/absent | location=not_met/wrong_city@city | years=met/work_evidence
+b4 P105 0 | rust=not_met/absent | low_latency_trading=not_met/absent | kernel_bypass=not_met/absent | location=not_met/wrong_city@city | years=met/work_evidence
+b4 P025 0 | rust=not_met/adjacent_only@u7 | low_latency_trading=met/strong_depth@u8 | kernel_bypass=met/work_evidence@u9 | location=not_met/wrong_city@city | years=met/work_evidence
+b4 P049 0 | rust=not_met/absent | low_latency_trading=not_met/absent | kernel_bypass=not_met/absent | location=not_met/wrong_city@city | years=met/work_evidence
+b4 P110 3 | rust=met/work_evidence@u7 | low_latency_trading=met/strong_depth@u8 | kernel_bypass=met/work_evidence@u9 | location=met/work_evidence@city | years=met/work_evidence | note: Madras = Chennai
+b4 P007 0 | rust=not_met/absent | low_latency_trading=not_met/absent | kernel_bypass=not_met/absent | location=not_met/wrong_city@city | years=not_met/self_reported
+b4 P057 0 | rust=not_met/absent | low_latency_trading=not_met/absent | kernel_bypass=not_met/absent | location=not_met/wrong_city@city | years=met/work_evidence
+b4 P088 0 | rust=not_met/absent | low_latency_trading=not_met/absent | kernel_bypass=not_met/absent | location=not_met/wrong_city@city | years=met/work_evidence
+b4 P209 0 | rust=not_met/absent | low_latency_trading=not_met/absent | kernel_bypass=not_met/absent | location=not_met/wrong_city@city | years=not_met/out_of_range
+b4 P046 0 | rust=met/work_evidence@u6 | low_latency_trading=met/strong_depth@u7 | kernel_bypass=not_met/absent | location=met/work_evidence@city | years=met/work_evidence
+b4 P012 0 | rust=not_met/absent | low_latency_trading=not_met/absent | kernel_bypass=not_met/absent | location=not_met/wrong_city@city | years=met/work_evidence
+b4 P111 0 | rust=met/work_evidence@u6 | low_latency_trading=not_met/absent | kernel_bypass=not_met/absent | location=met/work_evidence@city | years=met/work_evidence
+b4 P126 1 | rust=met/work_evidence@u7 | low_latency_trading=met/strong_depth@u8 | kernel_bypass=met/work_evidence@u9 | location=unknown/missing_data | years=met/work_evidence
+b4 P180 0 | rust=not_met/absent | low_latency_trading=not_met/absent | kernel_bypass=not_met/absent | location=not_met/wrong_city@city | years=met/work_evidence
+b4 P050 0 | rust=not_met/absent | low_latency_trading=not_met/absent | kernel_bypass=not_met/absent | location=not_met/wrong_city@city | years=not_met/out_of_range
+b4 P023 0 | rust=not_met/absent | low_latency_trading=not_met/absent | kernel_bypass=not_met/absent | location=not_met/wrong_city@city | years=met/work_evidence
+b4 P039 0 | rust=not_met/absent | low_latency_trading=not_met/absent | kernel_bypass=not_met/absent | location=not_met/wrong_city@city | years=met/work_evidence
+b4 P135 0 | rust=not_met/adjacent_only@u7 | low_latency_trading=met/strong_depth@u8 | kernel_bypass=met/work_evidence@u9 | location=met/work_evidence@city | years=met/work_evidence | note: C++ not Rust
+b4 P178 0 | rust=met/work_evidence@u6 | low_latency_trading=not_met/absent | kernel_bypass=not_met/absent | location=met/work_evidence@city | years=met/work_evidence
+b4 P120 0 | rust=not_met/adjacent_only@u7 | low_latency_trading=met/strong_depth@u8 | kernel_bypass=met/work_evidence@u9 | location=not_met/wrong_city@city | years=met/work_evidence
+b4 P214 3 | rust=met/work_evidence@u7 | low_latency_trading=met/strong_depth@u8 | kernel_bypass=met/work_evidence@u9 | location=met/work_evidence@city | years=met/work_evidence
+
+# ---------------------------------------------------------------- b5: Kubernetes (built/operated), strong Python, India, 4+y
+b5 P078 3 | kubernetes=met/strong_depth@u9 | python=met/strong_depth@u10 | location=met/work_evidence@city | years=met/work_evidence
+b5 P138 2 | kubernetes=met/strong_depth@u8 | python=met/work_evidence@u9 | location=met/work_evidence@city | years=met/work_evidence | note: python strong via 30 months
+b5 P119 0 | kubernetes=not_met/absent | python=not_met/absent | location=met/work_evidence@city | years=met/work_evidence
+b5 P055 0 | kubernetes=not_met/absent | python=not_met/absent | location=met/work_evidence@city | years=met/work_evidence
+b5 P136 0 | kubernetes=met/strong_depth@u8 | python=met/strong_depth@u9 | location=met/work_evidence@city | years=not_met/out_of_range
+b5 P036 0 | kubernetes=met/strong_depth@u8 | python=not_met/misleading@u9 | location=met/work_evidence@city | years=met/work_evidence
+b5 P177 0 | kubernetes=not_met/absent | python=not_met/absent | location=met/work_evidence@city | years=met/work_evidence
+b5 P228 1 | kubernetes=met/strong_depth@u8 | python=unknown/shallow@u9 | location=met/work_evidence@city | years=met/work_evidence | note: 12-month job, no depth cue for Python
+b5 P133 3 | kubernetes=met/strong_depth@u9 | python=met/work_evidence@u10 | location=met/work_evidence@city | years=met/work_evidence
+b5 P114 0 | kubernetes=not_met/absent | python=not_met/absent | location=met/work_evidence@city | years=met/work_evidence
+b5 P058 0 | kubernetes=not_met/absent | python=met/strong_depth@u8 | location=met/work_evidence@city | years=met/work_evidence
+b5 P235 0 | kubernetes=not_met/absent | python=not_met/absent | location=met/work_evidence@city | years=met/work_evidence
+b5 P191 1 | kubernetes=met/strong_depth@u8 | python=unknown/shallow@u9 | location=met/work_evidence@city | years=met/work_evidence
+b5 P144 0 | kubernetes=met/strong_depth@u8 | python=met/strong_depth@u9 | location=not_met/wrong_city@city | years=met/work_evidence
+b5 P057 0 | kubernetes=met/strong_depth@u8 | python=met/strong_depth@u9 | location=not_met/wrong_city@city | years=met/work_evidence
+b5 P041 1 | kubernetes=met/strong_depth@u8 | python=unknown/shallow@u9 | location=met/work_evidence@city | years=met/work_evidence
+b5 P097 0 | kubernetes=not_met/absent | python=not_met/absent | location=met/work_evidence@city | years=met/work_evidence
+b5 P168 0 | kubernetes=not_met/absent | python=not_met/absent | location=unknown/missing_data | years=met/work_evidence
+b5 P096 0 | kubernetes=not_met/absent | python=not_met/absent | location=met/work_evidence@city | years=met/work_evidence
+b5 P065 0 | kubernetes=not_met/absent | python=not_met/absent | location=met/work_evidence@city | years=met/work_evidence
+b5 P082 2 | kubernetes=met/strong_depth@u8 | python=met/strong_depth@u9 | location=met/work_evidence@city | years=met/work_evidence | note: Consultant title, SRE evidence
+b5 P015 0 | kubernetes=not_met/absent | python=not_met/absent | location=met/work_evidence@city | years=met/work_evidence
+b5 P116 0 | kubernetes=met/strong_depth@u8 | python=met/strong_depth@u9 | location=not_met/wrong_city@city | years=met/work_evidence
+b5 P234 0 | kubernetes=met/strong_depth@u8 | python=met/strong_depth@u9 | location=met/work_evidence@city | years=not_met/out_of_range
+b5 P153 0 | kubernetes=not_met/absent | python=not_met/absent | location=met/work_evidence@city | years=met/work_evidence
+b5 P239 0 | kubernetes=not_met/absent | python=not_met/absent | location=met/work_evidence@city | years=met/work_evidence
+b5 P161 1 | kubernetes=unknown/shallow@u9 | python=unknown/shallow@u9 | location=met/work_evidence@city | years=met/work_evidence | note: VMs at work; one 15-month mention of Python operators for Kubernetes
+b5 P062 0 | kubernetes=not_met/absent | python=not_met/absent | location=met/work_evidence@city | years=met/work_evidence
+b5 P155 0 | kubernetes=not_met/absent | python=not_met/absent | location=met/work_evidence@city | years=met/work_evidence
+b5 P181 1 | kubernetes=met/strong_depth@u9 | python=unknown/shallow@u10 | location=met/work_evidence@city | years=met/work_evidence

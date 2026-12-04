@@ -35,8 +35,8 @@ Rules:
    2. genuine work evidence, but all of it stale → **not_met/stale**;
    3. work mentions exist but all are misleading → **not_met/misleading**;
    4. a claim only in skills or summary → **unknown/unsupported_claim**;
-   5. absent everywhere, and the profile has ≥1 job description of ≥8 words →
-      **not_met/absent**;
+   5. absent everywhere, and the profile has a non-empty skills list **or** ≥1 job
+      description of ≥8 words → **not_met/absent** (the same applies to leadership cues);
    6. otherwise → **unknown/missing_data**.
 
    Amended before labelling started (2026-12-04), to make "if in doubt" operational.

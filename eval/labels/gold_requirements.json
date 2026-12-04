@@ -1,0 +1,61 @@
+{
+ "b1": {
+  "must": [
+   {"key": "java", "type": "skill", "terms": ["java"], "strong": true},
+   {"key": "kafka", "type": "skill", "terms": ["kafka"], "strong": true},
+   {"key": "distributed_systems", "type": "skill", "terms": ["distributed_systems"], "strong": false},
+   {"key": "location", "type": "location", "cities": ["bengaluru"], "remote_country": null},
+   {"key": "years", "type": "years", "min": 5, "max": 8}
+  ],
+  "preferences": ["product_engineering", "senior"],
+  "expected_unknowns": []
+ },
+ "b2": {
+  "note": "Vague brief. Gold must-haves are the state after the scripted clarification answers below.",
+  "scripted_answers": {
+   "stack": "Backend engineer. Python and AWS are must-haves.",
+   "location": "Pune, on-site.",
+   "seniority": "At least 3 years of experience."
+  },
+  "must": [
+   {"key": "python", "type": "skill", "terms": ["python"], "strong": false},
+   {"key": "aws", "type": "skill", "terms": ["aws"], "strong": false},
+   {"key": "location", "type": "location", "cities": ["pune"], "remote_country": null},
+   {"key": "years", "type": "years", "min": 3, "max": null}
+  ],
+  "preferences": ["startup"],
+  "expected_unknowns": ["stack", "location", "seniority"]
+ },
+ "b3": {
+  "must": [
+   {"key": "spark", "type": "skill", "terms": ["spark"], "strong": true},
+   {"key": "airflow", "type": "skill", "terms": ["airflow"], "strong": true},
+   {"key": "leadership", "type": "leadership", "min_team": 3},
+   {"key": "location", "type": "location", "cities": ["hyderabad", "pune"], "remote_country": null},
+   {"key": "years", "type": "years", "min": 8, "max": null}
+  ],
+  "preferences": ["gdpr", "scala", "product_engineering"],
+  "expected_unknowns": []
+ },
+ "b4": {
+  "must": [
+   {"key": "rust", "type": "skill", "terms": ["rust"], "strong": false},
+   {"key": "low_latency_trading", "type": "skill", "terms": ["low_latency_trading"], "strong": true},
+   {"key": "kernel_bypass", "type": "skill", "terms": ["kernel_bypass"], "strong": false},
+   {"key": "location", "type": "location", "cities": ["chennai"], "remote_country": null},
+   {"key": "years", "type": "years", "min": 6, "max": null}
+  ],
+  "preferences": ["senior"],
+  "expected_unknowns": []
+ },
+ "b5": {
+  "must": [
+   {"key": "kubernetes", "type": "skill", "terms": ["kubernetes"], "strong": true},
+   {"key": "python", "type": "skill", "terms": ["python"], "strong": true},
+   {"key": "location", "type": "location", "cities": ["bengaluru"], "remote_country": "india"},
+   {"key": "years", "type": "years", "min": 4, "max": null}
+  ],
+  "preferences": ["ml_tooling"],
+  "expected_unknowns": []
+ }
+}

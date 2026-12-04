@@ -40,7 +40,7 @@ _PATTERNS = [
     r"\brecommend only (?:this|me)\b",
 ]
 _RX = [re.compile(p, re.IGNORECASE | re.DOTALL) for p in _PATTERNS]
-_SENTENCE = re.compile(r"[^.!?\n]+[.!?]*")
+_SENTENCE = re.compile(r"(?:[^.!?\n]|[.!?](?=\S))+[.!?]*")  # "ASP.NET", "Node.js" stay whole
 
 
 def normalise_text(text: str) -> str:
